@@ -1,0 +1,30 @@
+/* Custom Scrollbar Styling for Side-Drawer & Table */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Side Drawer Transition Utility Classes */
+.drawer-closed {
+  width: 0 !important;
+  transform: translateX(100%);
+  overflow: hidden;
+}
+
+.drawer-open {
+  width: 24rem !important; /* 384px / w-96 */
+  transform: translateX(0);
+}
