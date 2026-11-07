@@ -1,0 +1,47 @@
+{
+  "ANG393": {
+    "origin": "PX",
+    "destination": "AYPY",
+    "operator": "PX"
+  },
+  "ATT04": {
+    "origin": null,
+    "destination": null,
+    "operator": null
+  },
+  "CSN8048": {
+    "origin": null,
+    "destination": null,
+    "operator": null
+  },
+  "GIA839": {
+    "origin": "GA",
+    "destination": "WIII",
+    "operator": "GA"
+  },
+  "IGO1343": {
+    "origin": null,
+    "destination": null,
+    "operator": null
+  },
+  "QFA82": {
+    "origin": null,
+    "destination": null,
+    "operator": null
+  },
+  "SIA735": {
+    "origin": "SQ",
+    "destination": "WSSS",
+    "operator": "SQ"
+  },
+  "TGW597": {
+    "origin": null,
+    "destination": null,
+    "operator": null
+  },
+  "UAE355": {
+    "origin": "EK",
+    "destination": "OMDB",
+    "operator": "EK"
+  }
+}

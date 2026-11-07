@@ -13,7 +13,7 @@ except (ImportError, Exception):
     SSL_CONTEXT = ssl._create_unverified_context()
 
 # Reads from raw_flights.json and creates a separate enriched_flights.json
-INPUT_FILE = "data/raw_flights.json"
+INPUT_FILE = "data/flights.json"
 OUTPUT_FILE = "data/enriched_flights.json"
 CACHE_FILE = "data/routes_cache.json"
 
