@@ -181,18 +181,18 @@ def save_to_json(data: list, output_filepath: str) -> None:
 
 
 if __name__ == "__main__":
-    SZB_BBOX = {
-        "lamin": "3.1150",   # South
-        "lomin": "101.5350",  # West
-        "lamax": "3.1450",   # North
-        "lomax": "101.5650",  # East
-}
+    LGK_BBOX = {
+       "lamin": "6.3200",   # South
+        "lomin": "99.7150",  # West
+        "lamax": "6.3550",   # North
+        "lomax": "99.7450",  # East
+    }   
 
     OUTPUT_PATH = "data/airport_services.json"  
 
     print("Fetching airport layout and services...")
     try:
-        raw_response = fetch_airport_services(SZB_BBOX)
+        raw_response = fetch_airport_services(LGK_BBOX)
         parsed_items = parse_services(raw_response)
         save_to_json(parsed_items, OUTPUT_PATH)
     except Exception as err:
