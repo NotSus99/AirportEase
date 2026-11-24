@@ -18,8 +18,9 @@ except (ImportError, Exception):
 # Public Overpass API mirror endpoints
 OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
-    "https://overpass.kumi.systems/api/interpreter",
     "https://overpass.private.coffee/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
     "https://overpass.nchc.org.tw/api/interpreter",
 ]
 
@@ -66,8 +67,8 @@ def fetch_airport_services(bbox: dict) -> dict:
 
     # Overpass QL query targeting gates, terminals, shops, amenities, and lounges
     query = f"""
-    [out:json][timeout:30];
-    (
+    [out:json][timeout:40];
+     (
       // Standard Lounges & Gates
       node["aeroway"="gate"]({bbox_str});
       node["aeroway"="lounge"]({bbox_str});
@@ -180,18 +181,18 @@ def save_to_json(data: list, output_filepath: str) -> None:
 
 
 if __name__ == "__main__":
-    SUBANG_BBOX = {
-    "lamin": "3.1150",   # South
+    SZB_BBOX = {
+        "lamin": "3.1150",   # South
         "lomin": "101.5350",  # West
         "lamax": "3.1450",   # North
         "lomax": "101.5650",  # East
 }
 
-    OUTPUT_PATH = "data/airport_services.json"
+    OUTPUT_PATH = "data/airport_services.json"  
 
     print("Fetching airport layout and services...")
     try:
-        raw_response = fetch_airport_services(SUBANG_BBOX)
+        raw_response = fetch_airport_services(SZB_BBOX)
         parsed_items = parse_services(raw_response)
         save_to_json(parsed_items, OUTPUT_PATH)
     except Exception as err:
