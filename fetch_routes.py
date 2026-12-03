@@ -1,25 +1,67 @@
+"""Enrich the OpenSky snapshot with route info (origin / destination / operator).
+
+Reads data/flights.json (written by fetch_opensky.py) and writes
+data/enriched_flights.json. Lookups are cached in data/routes_cache.json.
+
+Caching rules:
+  * A found route is cached and reused.
+  * A 404 ("no route known") is cached for EMPTY_TTL_HOURS, then retried.
+  * Timeouts / rate limits / other errors are NOT cached, so they retry next run.
+
+Environment overrides:
+    INPUT_PATH, OUTPUT_PATH, CACHE_PATH
+    MAX_NEW_LOOKUPS      max route requests per run (default 30)
+    ALLOW_INSECURE_SSL=1 skip certificate checks
+"""
+
 import json
 import os
 import ssl
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
-# Unverified SSL context fallback for Windows/MSYS2 environments
-try:
-    import certifi
-    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
-except (ImportError, Exception):
-    SSL_CONTEXT = ssl._create_unverified_context()
 
-# Reads from raw_flights.json and creates a separate enriched_flights.json
-INPUT_FILE = "data/flights.json"
-OUTPUT_FILE = "data/enriched_flights.json"
-CACHE_FILE = "data/routes_cache.json"
+def make_ssl_context() -> ssl.SSLContext:
+    """Build the SSL context.
+
+    Order: explicit opt-out -> OS certificate store via truststore (if installed)
+    -> default context plus certifi's bundle. Trusting the OS store as well lets
+    this work behind antivirus/proxies that re-sign HTTPS traffic.
+    """
+    if os.getenv("ALLOW_INSECURE_SSL") == "1":
+        print("Warning: SSL verification disabled.", file=sys.stderr)
+        return ssl._create_unverified_context()
+    try:
+        import truststore
+
+        return truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    except Exception:
+        pass
+    ctx = ssl.create_default_context()
+    try:
+        import certifi
+
+        ctx.load_verify_locations(cafile=certifi.where())
+    except Exception:
+        pass
+    return ctx
+
+
+SSL_CONTEXT = make_ssl_context()
+
+INPUT_FILE = os.getenv("INPUT_PATH", "data/flights.json")
+OUTPUT_FILE = os.getenv("OUTPUT_PATH", "data/enriched_flights.json")
+CACHE_FILE = os.getenv("CACHE_PATH", "data/routes_cache.json")
+
+EMPTY_TTL_HOURS = 12
+MAX_NEW_LOOKUPS = int(os.getenv("MAX_NEW_LOOKUPS", "30"))
+LOOKUP_DELAY_SEC = 0.5
 
 
 def load_cache() -> dict:
-    """Load cached callsign-to-route mappings from disk."""
     if os.path.exists(CACHE_FILE):
         try:
             with open(CACHE_FILE, "r", encoding="utf-8") as f:
@@ -30,14 +72,31 @@ def load_cache() -> dict:
 
 
 def save_cache(cache: dict) -> None:
-    """Persist route mappings to disk."""
     os.makedirs(os.path.dirname(CACHE_FILE) or ".", exist_ok=True)
     with open(CACHE_FILE, "w", encoding="utf-8") as f:
-        json.dump(cache, f, indent=2)
+        json.dump(cache, f, separators=(",", ":"))
 
 
-def fetch_route_from_opensky(callsign: str) -> dict:
-    """Query OpenSky /api/routes endpoint with key fallbacks."""
+def has_route(entry: dict) -> bool:
+    return bool(entry and (entry.get("origin") or entry.get("destination")))
+
+
+def cache_entry_fresh(entry) -> bool:
+    """True if we should NOT query again for this callsign."""
+    if not entry:
+        return False
+    if has_route(entry):
+        return True
+    age_hours = (time.time() - entry.get("checked", 0)) / 3600
+    return age_hours < EMPTY_TTL_HOURS
+
+
+def fetch_route_from_opensky(callsign: str):
+    """Query OpenSky /api/routes.
+
+    Returns a dict (possibly with all-None values for 404), or None when the
+    lookup failed for a transient reason and should be retried next run.
+    """
     url = f"https://opensky-network.org/api/routes?callsign={urllib.parse.quote(callsign.strip())}"
     req = urllib.request.Request(url)
     req.add_header("User-Agent", "opensky-github-pages-demo/1.0")
@@ -45,43 +104,33 @@ def fetch_route_from_opensky(callsign: str) -> dict:
     try:
         with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=10) as resp:
             data = json.load(resp)
-            route_list = data.get("route", [])
-            
-            origin = (
-                data.get("estDepartureAirport")
-                or data.get("operatorIata")
-                or (route_list[0] if len(route_list) > 0 else None)
-            )
-            destination = (
-                data.get("estArrivalAirport")
-                or (route_list[-1] if len(route_list) > 1 else None)
-            )
+    except urllib.error.HTTPError as e:
+        if e.code == 404:
+            return {"origin": None, "destination": None, "operator": None}
+        print(f"  Route lookup for {callsign} failed: HTTP {e.code}", file=sys.stderr)
+        return None
+    except (OSError, ValueError) as e:
+        print(f"  Route lookup for {callsign} failed: {e}", file=sys.stderr)
+        return None
 
-            return {
-                "origin": origin,
-                "destination": destination,
-                "operator": data.get("operatorIata") or data.get("operatorIcao"),
-            }
-    except Exception:
-        return {"origin": None, "destination": None, "operator": None}
+    route_list = data.get("route") or []
+    return {
+        "origin": route_list[0] if len(route_list) >= 1 else None,
+        "destination": route_list[-1] if len(route_list) >= 2 else None,
+        "operator": data.get("operatorIata") or data.get("operatorIcao"),
+    }
 
 
 def print_table(flights: list, limit: int = 10) -> None:
-    """Print a terminal table matching the fetch_opensky format with routes."""
     header = f"{'Callsign':<10} {'Country':<18} {'Route':<12} {'Alt (m)':>7} {'km/h':>5}  Pos"
     print(header)
     print("-" * len(header))
     for f in flights[:limit]:
         callsign = f.get("callsign") or f.get("icao24") or "-"
         country = (f.get("country") or "")[:18]
-        
-        origin = f.get("origin") or "???"
-        dest = f.get("destination") or "???"
-        route_str = f"{origin}->{dest}"
-
+        route_str = f"{f.get('origin') or '???'}->{f.get('destination') or '???'}"
         alt = "-" if f.get("altitude_m") is None else f["altitude_m"]
         spd = "-" if f.get("speed_kmh") is None else f["speed_kmh"]
-        
         print(
             f"{callsign:<10} {country:<18} {route_str:<12} "
             f"{alt:>7} {spd:>5}  {f.get('lat')}, {f.get('lon')}"
@@ -90,7 +139,7 @@ def print_table(flights: list, limit: int = 10) -> None:
         print(f"... and {len(flights) - limit} more")
 
 
-def main():
+def main() -> int:
     if not os.path.exists(INPUT_FILE):
         print(f"Error: '{INPUT_FILE}' not found. Run fetch_opensky.py first.", file=sys.stderr)
         return 1
@@ -99,56 +148,54 @@ def main():
         snapshot = json.load(f)
 
     cache = load_cache()
-    new_cache_entries = 0
     raw_flights = snapshot.get("flights", [])
+    lookups = 0
+    cache_changed = False
 
-    print(f"Reading from '{INPUT_FILE}'...")
-    print(f"Enriching {len(raw_flights)} flights into '{OUTPUT_FILE}'...")
+    print(f"Reading '{INPUT_FILE}' ({len(raw_flights)} flights)...")
 
-    enriched_flights = []
+    enriched = []
     for flight in raw_flights:
-        flight_copy = dict(flight)  # Keep raw plane values intact
-        callsign = flight_copy.get("callsign")
+        item = dict(flight)
+        callsign = item.get("callsign")
+        entry = cache.get(callsign) if callsign else None
 
-        if callsign:
-            if callsign not in cache:
-                print(f"Fetching route for {callsign}...")
-                cache[callsign] = fetch_route_from_opensky(callsign)
-                new_cache_entries += 1
-            
-            route = cache[callsign]
-            flight_copy["origin"] = route.get("origin")
-            flight_copy["destination"] = route.get("destination")
-            flight_copy["operator"] = route.get("operator")
-        else:
-            flight_copy["origin"] = None
-            flight_copy["destination"] = None
-            flight_copy["operator"] = None
+        if callsign and not cache_entry_fresh(entry) and lookups < MAX_NEW_LOOKUPS:
+            print(f"Fetching route for {callsign}...")
+            result = fetch_route_from_opensky(callsign)
+            lookups += 1
+            time.sleep(LOOKUP_DELAY_SEC)
+            if result is not None:
+                result["checked"] = int(time.time())
+                cache[callsign] = result
+                entry = result
+                cache_changed = True
 
-        enriched_flights.append(flight_copy)
+        entry = entry or {}
+        item["origin"] = entry.get("origin")
+        item["destination"] = entry.get("destination")
+        item["operator"] = entry.get("operator")
+        enriched.append(item)
 
-    # Save route lookup cache if new entries were added
-    if new_cache_entries > 0:
+    if cache_changed:
         save_cache(cache)
-        print(f"Added {new_cache_entries} new callsign lookup(s) to '{CACHE_FILE}'")
+        print(f"Cache updated ({lookups} lookup(s) this run) -> '{CACHE_FILE}'")
 
-    # Build full snapshot mirroring raw_flights.json structure
-    enriched_snapshot = {
+    out = {
         "updated": snapshot.get("updated"),
         "source_time": snapshot.get("source_time"),
         "bbox": snapshot.get("bbox"),
-        "total_in_box": snapshot.get("count") or snapshot.get("total_in_box", len(enriched_flights)),
+        "total_in_box": snapshot.get("total_in_box", len(enriched)),
         "quota": snapshot.get("quota", {}),
-        "flights": enriched_flights,
+        "flights": enriched,
     }
 
-    # Write out to NEW JSON file
     os.makedirs(os.path.dirname(OUTPUT_FILE) or ".", exist_ok=True)
     with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(enriched_snapshot, f, indent=2, ensure_ascii=False)
+        json.dump(out, f, separators=(",", ":"), ensure_ascii=False)
 
-    print(f"Successfully created brand-new file: '{OUTPUT_FILE}'\n")
-    print_table(enriched_flights, limit=10)
+    print(f"Wrote '{OUTPUT_FILE}'\n")
+    print_table(enriched)
     return 0
 
 

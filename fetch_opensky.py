@@ -1,14 +1,22 @@
-"""Fetch live flight data from OpenSky and save a cleaned JSON snapshot.
+"""Fetch live flight data from OpenSky and save a compact JSON snapshot.
 
 Usage:
     export OPENSKY_CLIENT_ID=...
     export OPENSKY_CLIENT_SECRET=...
     python fetch_opensky.py
 
-Without credentials it falls back to anonymous access (400 credits/day).
+Credentials can also come from credentials.json (see load_credentials).
+Without credentials it falls back to anonymous access (limited daily credits).
+
+Environment overrides:
+    LAMIN / LOMIN / LAMAX / LOMAX   bounding box (default: KLIA area)
+    OUTPUT_PATH                     default data/flights.json
+    ALLOW_INSECURE_SSL=1            skip certificate checks (only if your
+                                    Python has no usable CA store)
 """
 
 import json
+import certifi
 import os
 import ssl
 import sys
@@ -17,23 +25,42 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-# Optional certifi fallback
-try:
-    import certifi
-    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
-except (ImportError, Exception):
-    SSL_CONTEXT = ssl._create_unverified_context()
 
-# Token endpoint for OpenSky authentication
+def make_ssl_context() -> ssl.SSLContext:
+    """Build the SSL context.
+
+    Order: explicit opt-out -> OS certificate store via truststore (if installed)
+    -> default context plus certifi's bundle. Trusting the OS store as well lets
+    this work behind antivirus/proxies that re-sign HTTPS traffic.
+    """
+    if os.getenv("ALLOW_INSECURE_SSL") == "1":
+        print("Warning: SSL verification disabled.", file=sys.stderr)
+        return ssl._create_unverified_context()
+    try:
+        import truststore
+
+        return truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    except Exception:
+        pass
+    ctx = ssl.create_default_context()
+    try:
+        ctx.load_verify_locations(cafile=certifi.where())
+    except Exception:
+        pass
+    return ctx
+
+
+SSL_CONTEXT = make_ssl_context()
+
 TOKEN_URL = "https://auth.opensky-network.org/auth/realms/b2c/protocol/openid-connect/token"
 STATES_URL = "https://opensky-network.org/api/states/all"
 
-# Bounding box (degrees). Default covers Peninsular Malaysia / Singapore area.
+# Bounding box (degrees). Default covers the KLIA (WMKK) area.
 BBOX = {
-    "lamin": os.getenv("LAMIN", "1.3400"),
-    "lomin": os.getenv("LOMIN", "103.9700"),
-    "lamax": os.getenv("LAMAX", "1.3700"),
-    "lomax": os.getenv("LOMAX", "104.0000"),
+    "lamin": os.getenv("LAMIN", "2.4000"),
+    "lomin": os.getenv("LOMIN", "101.4000"),
+    "lamax": os.getenv("LAMAX", "3.1000"),
+    "lomax": os.getenv("LOMAX", "102.0000"),
 }
 
 OUTPUT_PATH = os.getenv("OUTPUT_PATH", "data/flights.json")
@@ -70,11 +97,14 @@ def parse_states(raw: dict) -> list:
     """Turn OpenSky's positional arrays into readable dictionaries."""
     flights = []
     for s in raw.get("states") or []:
+        if len(s) < 11:
+            continue
         lon, lat = s[5], s[6]
         if lon is None or lat is None:
             continue
         velocity = s[9]
-        altitude = s[7] if s[7] is not None else s[13]
+        geo_alt = s[13] if len(s) > 13 else None
+        altitude = s[7] if s[7] is not None else geo_alt
         flights.append(
             {
                 "icao24": s[0],
@@ -92,12 +122,12 @@ def parse_states(raw: dict) -> list:
     return flights
 
 
-def print_table(flights: list) -> None:
-    """Print a clean formatted terminal table limited to 10 flights."""
+def print_table(flights: list, limit: int = 10) -> None:
+    """Print a formatted terminal table (first `limit` flights only)."""
     header = f"{'Callsign':<10} {'Country':<20} {'Alt (m)':>8} {'km/h':>6} {'Hdg':>4}  Pos"
     print(header)
     print("-" * len(header))
-    for f in flights:
+    for f in flights[:limit]:
         alt = "-" if f["altitude_m"] is None else f["altitude_m"]
         spd = "-" if f["speed_kmh"] is None else f["speed_kmh"]
         hdg = "-" if f["heading_deg"] is None else f["heading_deg"]
@@ -105,11 +135,41 @@ def print_table(flights: list) -> None:
             f"{(f['callsign'] or f['icao24']):<10} {(f['country'] or ''):<20} "
             f"{alt:>8} {spd:>6} {hdg:>4}  {f['lat']}, {f['lon']}"
         )
+    if len(flights) > limit:
+        print(f"... and {len(flights) - limit} more")
+
+
+def load_credentials():
+    """Return (client_id, client_secret) from env vars, else from a JSON file.
+
+    The file defaults to credentials.json in the folder you run the script from
+    (override with CREDENTIALS_PATH). Accepted keys: clientId/clientSecret,
+    client_id/client_secret, or OPENSKY_CLIENT_ID/OPENSKY_CLIENT_SECRET.
+    """
+    client_id = os.getenv("OPENSKY_CLIENT_ID")
+    client_secret = os.getenv("OPENSKY_CLIENT_SECRET")
+    if client_id and client_secret:
+        return client_id, client_secret
+
+    path = os.getenv("CREDENTIALS_PATH", "credentials.json")
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            client_id = data.get("clientId") or data.get("client_id") or data.get("OPENSKY_CLIENT_ID")
+            client_secret = (
+                data.get("clientSecret") or data.get("client_secret") or data.get("OPENSKY_CLIENT_SECRET")
+            )
+            if client_id and client_secret:
+                return client_id, client_secret
+            print(f"Warning: '{path}' has no clientId/clientSecret keys.", file=sys.stderr)
+        except Exception as e:
+            print(f"Warning: could not read '{path}' ({e}).", file=sys.stderr)
+    return None, None
 
 
 def main() -> int:
-    client_id = os.getenv("OPENSKY_CLIENT_ID")
-    client_secret = os.getenv("OPENSKY_CLIENT_SECRET")
+    client_id, client_secret = load_credentials()
     token = None
 
     if client_id and client_secret:
@@ -119,45 +179,42 @@ def main() -> int:
         except Exception as e:
             print(f"Warning: Auth failed ({e}). Falling back to anonymous.", file=sys.stderr)
     else:
-        print("Using anonymous access (400 daily credits limit)...", file=sys.stderr)
+        print("Using anonymous access (limited daily credits)...", file=sys.stderr)
 
     try:
         raw, remaining = fetch_states(token)
     except urllib.error.HTTPError as e:
         if e.code == 429:
-            retry = e.headers.get("X-Rate-Limit-Remaining", "unknown")
+            retry = e.headers.get("X-Rate-Limit-Retry-After-Seconds", "unknown")
             print(f"Out of API credits (429). Retry after: {retry} s", file=sys.stderr)
         else:
             print(f"HTTP error {e.code}: {e.reason}", file=sys.stderr)
         return 1
-    except (urllib.error.URLError, KeyError, TimeoutError) as e:
+    except (OSError, KeyError, ValueError) as e:
         print(f"Request failed: {e}", file=sys.stderr)
         return 1
 
-    # Extract all matching flights and take only the first 10
-    all_flights = parse_states(raw)
-    top_10_flights = all_flights[:10]
+    # Keep ALL flights so the website search can find any of them.
+    flights = parse_states(raw)
 
     snapshot = {
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "source_time": raw.get("time"),
         "bbox": BBOX,
-        "total_in_box": len(all_flights),
-        "quota": {
-            "credits_remaining": remaining
-        },
-        "flights": top_10_flights,
+        "total_in_box": len(flights),
+        "quota": {"credits_remaining": remaining},
+        "flights": flights,
     }
 
     os.makedirs(os.path.dirname(OUTPUT_PATH) or ".", exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as fh:
-        json.dump(snapshot, fh, indent=2, ensure_ascii=False)
+        json.dump(snapshot, fh, separators=(",", ":"), ensure_ascii=False)
 
-    print(f"Found {len(all_flights)} total aircraft in box. Saved top 10 to '{OUTPUT_PATH}'")
+    print(f"Saved {len(flights)} aircraft to '{OUTPUT_PATH}'")
     if remaining is not None:
         print(f"API credits remaining: {remaining}")
     print()
-    print_table(top_10_flights)
+    print_table(flights)
     return 0
 
 
