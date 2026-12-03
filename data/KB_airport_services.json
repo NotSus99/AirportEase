@@ -1,0 +1,621 @@
+{
+  "total_count": 76,
+  "services": [
+    {
+      "id": 4792309250,
+      "name": "Masjid Jamek Kurnia Jaya",
+      "category": "place_of_worship",
+      "opening_hours": null,
+      "lat": 6.1602,
+      "lon": 102.3076
+    },
+    {
+      "id": 5352027021,
+      "name": "Nasi Berlauk Serati",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 6.175,
+      "lon": 102.2867
+    },
+    {
+      "id": 6442328896,
+      "name": "O'Briens",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 6.1701,
+      "lon": 102.2927
+    },
+    {
+      "id": 6442328989,
+      "name": "KFC",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 6.1701,
+      "lon": 102.2928
+    },
+    {
+      "id": 6442330488,
+      "name": "Hot & Roll",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 6.17,
+      "lon": 102.293
+    },
+    {
+      "id": 6442381487,
+      "name": "Bank Islam",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 6.17,
+      "lon": 102.2924
+    },
+    {
+      "id": 6442381488,
+      "name": "Deli 'n Meals",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1701,
+      "lon": 102.2925
+    },
+    {
+      "id": 6442407385,
+      "name": "Maybank",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 6.1701,
+      "lon": 102.2925
+    },
+    {
+      "id": 6442407386,
+      "name": "CIMB Bank",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 6.17,
+      "lon": 102.2924
+    },
+    {
+      "id": 8931501922,
+      "name": "Pusat Aktiviti Warga Emas Kemumin",
+      "category": "community_centre",
+      "opening_hours": null,
+      "lat": 6.1572,
+      "lon": 102.2896
+    },
+    {
+      "id": 8931501923,
+      "name": "Rumah Tunas Harapan Pakatan Kasih",
+      "category": "social_facility",
+      "opening_hours": null,
+      "lat": 6.1575,
+      "lon": 102.2897
+    },
+    {
+      "id": 8931501982,
+      "name": "Masjid As-Salam Pengkalan Chepa",
+      "category": "place_of_worship",
+      "opening_hours": null,
+      "lat": 6.1614,
+      "lon": 102.2876
+    },
+    {
+      "id": 8931502096,
+      "name": "7-Eleven",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2806
+    },
+    {
+      "id": 8931502097,
+      "name": "Secret Recipe",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2805
+    },
+    {
+      "id": 8931502098,
+      "name": "Pizza Hut",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2813
+    },
+    {
+      "id": 8931502105,
+      "name": "MR.DIY",
+      "category": "shop:doityourself",
+      "opening_hours": null,
+      "lat": 6.1643,
+      "lon": 102.281
+    },
+    {
+      "id": 8962240366,
+      "name": "Bank Simpanan Nasional",
+      "category": "bank",
+      "opening_hours": null,
+      "lat": 6.1645,
+      "lon": 102.2811
+    },
+    {
+      "id": 8962240367,
+      "name": "Tealive",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2807
+    },
+    {
+      "id": 8962240368,
+      "name": "Guardian",
+      "category": "pharmacy",
+      "opening_hours": null,
+      "lat": 6.1639,
+      "lon": 102.2808
+    },
+    {
+      "id": 8962240403,
+      "name": "Unnamed Feature",
+      "category": "police",
+      "opening_hours": null,
+      "lat": 6.1637,
+      "lon": 102.2839
+    },
+    {
+      "id": 8962240404,
+      "name": "Ar-Rahnu",
+      "category": "bank",
+      "opening_hours": null,
+      "lat": 6.1639,
+      "lon": 102.2833
+    },
+    {
+      "id": 8962240405,
+      "name": "smobookstores",
+      "category": "shop:books",
+      "opening_hours": null,
+      "lat": 6.1639,
+      "lon": 102.2832
+    },
+    {
+      "id": 8962240406,
+      "name": "Restoran Mee Chin",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2835
+    },
+    {
+      "id": 9014631000,
+      "name": "Unnamed Feature",
+      "category": "waste_disposal",
+      "opening_hours": null,
+      "lat": 6.1685,
+      "lon": 102.2947
+    },
+    {
+      "id": 9014682323,
+      "name": "Klinik Zahiah",
+      "category": "clinic",
+      "opening_hours": null,
+      "lat": 6.1709,
+      "lon": 102.2929
+    },
+    {
+      "id": 9014682324,
+      "name": "Nawi Che Amat Kedai Runcit",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 6.1709,
+      "lon": 102.2929
+    },
+    {
+      "id": 9014829517,
+      "name": "Unnamed Feature",
+      "category": "shop:ticket",
+      "opening_hours": null,
+      "lat": 6.1706,
+      "lon": 102.2916
+    },
+    {
+      "id": 10046621515,
+      "name": "Harian Kanak-kanak Sepastik (Pusakas)",
+      "category": "social_facility",
+      "opening_hours": null,
+      "lat": 6.1559,
+      "lon": 102.2933
+    },
+    {
+      "id": 10046648420,
+      "name": "Rumah Seri Kenangan Taman Kemumin",
+      "category": "social_facility",
+      "opening_hours": null,
+      "lat": 6.1573,
+      "lon": 102.2913
+    },
+    {
+      "id": 10046685010,
+      "name": "Restoran Mawar Nasi Ayam",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1632,
+      "lon": 102.2848
+    },
+    {
+      "id": 10046685014,
+      "name": "Chik Noor Laundry",
+      "category": "shop:laundry",
+      "opening_hours": null,
+      "lat": 6.1634,
+      "lon": 102.2847
+    },
+    {
+      "id": 10046750164,
+      "name": "Infinity Computer",
+      "category": "shop:computer",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2836
+    },
+    {
+      "id": 10046750166,
+      "name": "TMS World Gadget",
+      "category": "shop:telecommunication",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2835
+    },
+    {
+      "id": 10046750167,
+      "name": "DNS Barbershop",
+      "category": "shop:hairdresser",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2837
+    },
+    {
+      "id": 10046750168,
+      "name": "Prima Photo Studio",
+      "category": "photo_booth",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2824
+    },
+    {
+      "id": 10046750169,
+      "name": "Azreen Optometrist",
+      "category": "shop:optician",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2815
+    },
+    {
+      "id": 10046750170,
+      "name": "Fix Mobile",
+      "category": "shop:telecommunication",
+      "opening_hours": null,
+      "lat": 6.1639,
+      "lon": 102.2834
+    },
+    {
+      "id": 10046750171,
+      "name": "Elite Network",
+      "category": "shop:telecommunication",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2829
+    },
+    {
+      "id": 10046750172,
+      "name": "Elite Network",
+      "category": "shop:telecommunication",
+      "opening_hours": null,
+      "lat": 6.1639,
+      "lon": 102.2831
+    },
+    {
+      "id": 10046750173,
+      "name": "M Ice Cream (Gula Apong)",
+      "category": "ice_cream",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2816
+    },
+    {
+      "id": 10046750174,
+      "name": "Klinik Gigi Siddiq",
+      "category": "dentist",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2825
+    },
+    {
+      "id": 10046750175,
+      "name": "Eddlee Fried Chicken",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2818
+    },
+    {
+      "id": 10046750176,
+      "name": "SM Barber Shop Centre",
+      "category": "shop:hairdresser",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2826
+    },
+    {
+      "id": 10046750178,
+      "name": "Analicious Cakes",
+      "category": "shop:bakery",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2828
+    },
+    {
+      "id": 10046750179,
+      "name": "Lotti Tiam",
+      "category": "shop:bakery",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2814
+    },
+    {
+      "id": 10046750180,
+      "name": "BM Farmasi",
+      "category": "pharmacy",
+      "opening_hours": null,
+      "lat": 6.1641,
+      "lon": 102.2819
+    },
+    {
+      "id": 10046750181,
+      "name": "True View Optical",
+      "category": "shop:optician",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2827
+    },
+    {
+      "id": 10046750182,
+      "name": "Farmasi Ehsan",
+      "category": "pharmacy",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2816
+    },
+    {
+      "id": 10046750183,
+      "name": "Cool Blog",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1641,
+      "lon": 102.2822
+    },
+    {
+      "id": 10046750184,
+      "name": "D’Mee Kelate",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2824
+    },
+    {
+      "id": 10046750185,
+      "name": "Jia Ai Trading",
+      "category": "shop:gift",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2814
+    },
+    {
+      "id": 10046750186,
+      "name": "Rosmadi Optometrist",
+      "category": "shop:optician",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2823
+    },
+    {
+      "id": 10046750187,
+      "name": "Klinik Pergigian Afini",
+      "category": "dentist",
+      "opening_hours": null,
+      "lat": 6.1641,
+      "lon": 102.2822
+    },
+    {
+      "id": 10046750188,
+      "name": "Kaunter Tiket Bas Mutiara",
+      "category": "shop:ticket",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2815
+    },
+    {
+      "id": 10046750189,
+      "name": "Restoran Nasi Kukus Luqman",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1641,
+      "lon": 102.282
+    },
+    {
+      "id": 10046750190,
+      "name": "Kasut-U",
+      "category": "shop:shoes",
+      "opening_hours": null,
+      "lat": 6.164,
+      "lon": 102.2827
+    },
+    {
+      "id": 10046750191,
+      "name": "Kedai Runcit SRM Trading",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2817
+    },
+    {
+      "id": 10046750192,
+      "name": "UN Hair Saloon",
+      "category": "shop:hairdresser",
+      "opening_hours": null,
+      "lat": 6.1643,
+      "lon": 102.2813
+    },
+    {
+      "id": 10046750193,
+      "name": "DAZ Signature",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2816
+    },
+    {
+      "id": 10046750194,
+      "name": "Farmasi Lautan",
+      "category": "pharmacy",
+      "opening_hours": null,
+      "lat": 6.1641,
+      "lon": 102.2818
+    },
+    {
+      "id": 10046750195,
+      "name": "Q Beauty Saloon",
+      "category": "shop:hairdresser",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2815
+    },
+    {
+      "id": 10046750196,
+      "name": "Internet Cafe",
+      "category": "shop:computer",
+      "opening_hours": null,
+      "lat": 6.1641,
+      "lon": 102.2823
+    },
+    {
+      "id": 10046750197,
+      "name": "Muhibah Donuts & Coffee",
+      "category": "shop:bakery",
+      "opening_hours": null,
+      "lat": 6.1639,
+      "lon": 102.283
+    },
+    {
+      "id": 10046750198,
+      "name": "Restoran Hayati",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2817
+    },
+    {
+      "id": 10046750199,
+      "name": "QQ Mudah Dobi",
+      "category": "shop:laundry",
+      "opening_hours": null,
+      "lat": 6.1642,
+      "lon": 102.2813
+    },
+    {
+      "id": 10046750201,
+      "name": "Fotostat Perantau Timur Resources",
+      "category": "shop:stationery",
+      "opening_hours": null,
+      "lat": 6.1638,
+      "lon": 102.2837
+    },
+    {
+      "id": 10046758735,
+      "name": "Zaza Skin Studio",
+      "category": "shop:beauty",
+      "opening_hours": null,
+      "lat": 6.1653,
+      "lon": 102.2819
+    },
+    {
+      "id": 10046771184,
+      "name": "Elly Food (citarasa Thailand)",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1653,
+      "lon": 102.282
+    },
+    {
+      "id": 10046771186,
+      "name": "Koperasi UMK Berhad",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 6.1653,
+      "lon": 102.2822
+    },
+    {
+      "id": 10046771187,
+      "name": "Persatuan Keturunan Foo Kelantan",
+      "category": "social_centre",
+      "opening_hours": null,
+      "lat": 6.1651,
+      "lon": 102.2829
+    },
+    {
+      "id": 10046771188,
+      "name": "Tasly (health Product Supplier)",
+      "category": "shop:medical_supply",
+      "opening_hours": null,
+      "lat": 6.1652,
+      "lon": 102.2825
+    },
+    {
+      "id": 10046771189,
+      "name": "Restoran D’Mat Spicy",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 6.1653,
+      "lon": 102.2821
+    },
+    {
+      "id": 10046771190,
+      "name": "Mawar Shoppe",
+      "category": "shop:clothes",
+      "opening_hours": null,
+      "lat": 6.1652,
+      "lon": 102.2827
+    },
+    {
+      "id": 13706614824,
+      "name": "Unnamed Feature",
+      "category": "place_of_worship",
+      "opening_hours": null,
+      "lat": 6.1614,
+      "lon": 102.2955
+    },
+    {
+      "id": 14197880215,
+      "name": "Runway 10 Steak & House",
+      "category": "shop:coffee",
+      "opening_hours": null,
+      "lat": 6.1662,
+      "lon": 102.2829
+    },
+    {
+      "id": 244643602,
+      "name": "Sultan Ismail Petra Airport Terminal",
+      "category": "other",
+      "opening_hours": null,
+      "lat": 6.1699,
+      "lon": 102.2918
+    },
+    {
+      "id": "manual_kbr_1",
+      "name": "Karya Executive Lounge",
+      "category": "lounge",
+      "opening_hours": "07:30-22:30",
+      "lat": 6.1672,
+      "lon": 102.2932
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "total_count": 57,
+  "services": [
+    {
+      "id": 1907066530,
+      "name": "Senai Airport Basement Parking Lot",
+      "category": "parking",
+      "opening_hours": null,
+      "lat": 1.636,
+      "lon": 103.6664
+    },
+    {
+      "id": 2003563220,
+      "name": "Gate 1",
+      "category": "gate",
+      "opening_hours": null,
+      "lat": 1.6367,
+      "lon": 103.6669
+    },
+    {
+      "id": 2003564922,
+      "name": "Gate 2",
+      "category": "gate",
+      "opening_hours": null,
+      "lat": 1.6362,
+      "lon": 103.667
+    },
+    {
+      "id": 2003565999,
+      "name": "Gate 3",
+      "category": "gate",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6672
+    },
+    {
+      "id": 2003567311,
+      "name": "Gate 4",
+      "category": "gate",
+      "opening_hours": null,
+      "lat": 1.6352,
+      "lon": 103.6674
+    },
+    {
+      "id": 2003569672,
+      "name": "Unnamed Feature",
+      "category": "toilets",
+      "opening_hours": null,
+      "lat": 1.6366,
+      "lon": 103.6666
+    },
+    {
+      "id": 2003570000,
+      "name": "Unnamed Feature",
+      "category": "toilets",
+      "opening_hours": null,
+      "lat": 1.6355,
+      "lon": 103.6671
+    },
+    {
+      "id": 2003576233,
+      "name": "KFC",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 1.6356,
+      "lon": 103.6664
+    },
+    {
+      "id": 3933438984,
+      "name": "Masjid Yayasan Al-Bukhary",
+      "category": "place_of_worship",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.6612
+    },
+    {
+      "id": 3933440648,
+      "name": "KFC",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 1.6339,
+      "lon": 103.662
+    },
+    {
+      "id": 4571237090,
+      "name": "OldTown White Coffee",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6661
+    },
+    {
+      "id": 4571244691,
+      "name": "Al Ikhsan",
+      "category": "shop:sports",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.6664
+    },
+    {
+      "id": 4571245690,
+      "name": "Bank Islam",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.6666
+    },
+    {
+      "id": 4571245692,
+      "name": "Guardian",
+      "category": "pharmacy",
+      "opening_hours": null,
+      "lat": 1.6362,
+      "lon": 103.6665
+    },
+    {
+      "id": 4891858023,
+      "name": "Poliklinik Penawar",
+      "category": "clinic",
+      "opening_hours": "Mo-Fr 09:00-22:00",
+      "lat": 1.6356,
+      "lon": 103.6632
+    },
+    {
+      "id": 4891864821,
+      "name": "7-Eleven",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 1.6359,
+      "lon": 103.6631
+    },
+    {
+      "id": 4892373321,
+      "name": "Tea Garden",
+      "category": "restaurant",
+      "opening_hours": "Mo-Su 07:30-22:00",
+      "lat": 1.6356,
+      "lon": 103.6643
+    },
+    {
+      "id": 5573529424,
+      "name": "CIMB Bank",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.6667
+    },
+    {
+      "id": 5573529426,
+      "name": "Marrybrown",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 1.6365,
+      "lon": 103.6664
+    },
+    {
+      "id": 6151650292,
+      "name": "Airplane",
+      "category": "clock",
+      "opening_hours": null,
+      "lat": 1.6349,
+      "lon": 103.6632
+    },
+    {
+      "id": 7563884781,
+      "name": "Unnamed Feature",
+      "category": "parking_entrance",
+      "opening_hours": null,
+      "lat": 1.6299,
+      "lon": 103.663
+    },
+    {
+      "id": 7563884782,
+      "name": "Unnamed Feature",
+      "category": "parking_entrance",
+      "opening_hours": null,
+      "lat": 1.6308,
+      "lon": 103.6631
+    },
+    {
+      "id": 7693676887,
+      "name": "99 Speedmart",
+      "category": "shop:supermarket",
+      "opening_hours": null,
+      "lat": 1.6319,
+      "lon": 103.6816
+    },
+    {
+      "id": 7693676888,
+      "name": "Restoran Hao 66",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6319,
+      "lon": 103.6816
+    },
+    {
+      "id": 7841438785,
+      "name": "Maybank",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 1.634,
+      "lon": 103.6623
+    },
+    {
+      "id": 9574103342,
+      "name": "Subway",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6667
+    },
+    {
+      "id": 9574103343,
+      "name": "Starbucks",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.636,
+      "lon": 103.666
+    },
+    {
+      "id": 9574103345,
+      "name": "Gong Cha",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6362,
+      "lon": 103.6666
+    },
+    {
+      "id": 9574103346,
+      "name": "Tealive",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6665
+    },
+    {
+      "id": 9574103347,
+      "name": "Burger King",
+      "category": "fast_food",
+      "opening_hours": null,
+      "lat": 1.6356,
+      "lon": 103.667
+    },
+    {
+      "id": 9574103348,
+      "name": "Pizza Hut",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6362,
+      "lon": 103.6663
+    },
+    {
+      "id": 9574103349,
+      "name": "FamilyMart",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 1.6356,
+      "lon": 103.6632
+    },
+    {
+      "id": 9574103350,
+      "name": "CU",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 1.6355,
+      "lon": 103.6633
+    },
+    {
+      "id": 9836156655,
+      "name": "Maybank",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.6667
+    },
+    {
+      "id": 9840423361,
+      "name": "KK Super Mart",
+      "category": "shop:convenience",
+      "opening_hours": "24/7",
+      "lat": 1.6354,
+      "lon": 103.6635
+    },
+    {
+      "id": 9840423401,
+      "name": "RHB Bank",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 1.634,
+      "lon": 103.6623
+    },
+    {
+      "id": 11388828704,
+      "name": "Restaurants #7beradik Senai",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6361,
+      "lon": 103.663
+    },
+    {
+      "id": 11388828705,
+      "name": "Restoran Omak Den",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6361,
+      "lon": 103.663
+    },
+    {
+      "id": 11388828706,
+      "name": "Chamek Kopitiam",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6632
+    },
+    {
+      "id": 11388847686,
+      "name": "KUU Kopitiam",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6662
+    },
+    {
+      "id": 11388876548,
+      "name": "Aviate Lounge",
+      "category": "lounge",
+      "opening_hours": null,
+      "lat": 1.6364,
+      "lon": 103.6634
+    },
+    {
+      "id": 11388876549,
+      "name": "Poliklinik Rozikin & Surger",
+      "category": "clinic",
+      "opening_hours": null,
+      "lat": 1.6354,
+      "lon": 103.6634
+    },
+    {
+      "id": 11388907821,
+      "name": "Rotiboy",
+      "category": "shop:pastry",
+      "opening_hours": null,
+      "lat": 1.6356,
+      "lon": 103.6665
+    },
+    {
+      "id": 11388907822,
+      "name": "Chutneys & Chai",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6356,
+      "lon": 103.6663
+    },
+    {
+      "id": 11436672821,
+      "name": "Bask Bear Coffee",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6354,
+      "lon": 103.6634
+    },
+    {
+      "id": 11518965813,
+      "name": "Gentari",
+      "category": "charging_station",
+      "opening_hours": null,
+      "lat": 1.635,
+      "lon": 103.666
+    },
+    {
+      "id": 11545743334,
+      "name": "Maybank ATM",
+      "category": "atm",
+      "opening_hours": null,
+      "lat": 1.6365,
+      "lon": 103.6666
+    },
+    {
+      "id": 11617188240,
+      "name": "Babaron Cafe",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6355,
+      "lon": 103.667
+    },
+    {
+      "id": 11617188241,
+      "name": "McCafé",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6357,
+      "lon": 103.6639
+    },
+    {
+      "id": 11617188242,
+      "name": "Balai Polis Lapangan Terbang Senai",
+      "category": "police",
+      "opening_hours": null,
+      "lat": 1.6359,
+      "lon": 103.6666
+    },
+    {
+      "id": 11617188247,
+      "name": "Tokyo Thrift Store",
+      "category": "shop:clothes",
+      "opening_hours": null,
+      "lat": 1.6362,
+      "lon": 103.663
+    },
+    {
+      "id": 11617192179,
+      "name": "Restoran AKRD",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.6631
+    },
+    {
+      "id": 12167447004,
+      "name": "Miyakori Coffee",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6362,
+      "lon": 103.6661
+    },
+    {
+      "id": 12167447005,
+      "name": "ZUS Coffee",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 1.6363,
+      "lon": 103.6661
+    },
+    {
+      "id": 12987459985,
+      "name": "Fu Dong Sheng",
+      "category": "restaurant",
+      "opening_hours": null,
+      "lat": 1.6353,
+      "lon": 103.6836
+    },
+    {
+      "id": 158003233,
+      "name": "Bangunan Terminal Utama Lapangan Terbang Senai",
+      "category": "other",
+      "opening_hours": null,
+      "lat": 1.6351,
+      "lon": 103.6672
+    },
+    {
+      "id": 614724675,
+      "name": "Aeromall",
+      "category": "other",
+      "opening_hours": null,
+      "lat": 1.6358,
+      "lon": 103.666
+    },
+    {
+      "id": "manual_jhb_1",
+      "name": "Plaza Premium Lounge (Near Gate 2)",
+      "category": "lounge",
+      "opening_hours": "05:00-23:00",
+      "lat": 1.6406,
+      "lon": 103.6696
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "total_count": 6,
+  "services": [
+    {
+      "id": 12376003219,
+      "name": "Beans & Bites",
+      "category": "cafe",
+      "opening_hours": null,
+      "lat": 3.7803,
+      "lon": 103.215
+    },
+    {
+      "id": 13074270540,
+      "name": "NSR Trading",
+      "category": "shop:convenience",
+      "opening_hours": null,
+      "lat": 3.7805,
+      "lon": 103.2151
+    },
+    {
+      "id": 14344470037,
+      "name": "Unnamed Feature",
+      "category": "shelter",
+      "opening_hours": null,
+      "lat": 3.7751,
+      "lon": 103.2173
+    },
+    {
+      "id": 14410935150,
+      "name": "TMG Mart",
+      "category": "shop:supermarket",
+      "opening_hours": null,
+      "lat": 3.774,
+      "lon": 103.2269
+    },
+    {
+      "id": 14410935151,
+      "name": "RAKAN",
+      "category": "shop:wholesale",
+      "opening_hours": null,
+      "lat": 3.7736,
+      "lon": 103.2268
+    },
+    {
+      "id": 859394562,
+      "name": "Unnamed Feature",
+      "category": "other",
+      "opening_hours": null,
+      "lat": 3.7807,
+      "lon": 103.215
+    }
+  ]
+}
