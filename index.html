@@ -277,6 +277,86 @@ function buildAirportList() {
   });
 }
 
+// ---------- weather (Open-Meteo: free, no key, called from the visitor's browser) ----------
+const WMO = {
+  0:"Clear sky", 1:"Mainly clear", 2:"Partly cloudy", 3:"Overcast", 45:"Fog", 48:"Rime fog",
+  51:"Light drizzle", 53:"Drizzle", 55:"Heavy drizzle", 56:"Freezing drizzle", 57:"Freezing drizzle",
+  61:"Light rain", 63:"Rain", 65:"Heavy rain", 66:"Freezing rain", 67:"Freezing rain",
+  71:"Light snow", 73:"Snow", 75:"Heavy snow", 77:"Snow grains",
+  80:"Light showers", 81:"Showers", 82:"Violent showers", 85:"Snow showers", 86:"Heavy snow showers",
+  95:"Thunderstorm", 96:"Thunderstorm with hail", 99:"Thunderstorm with hail"
+};
+const weatherCache = {};   // IATA -> {t, data}; reused for 10 minutes
+const weatherText = code => WMO[code] !== undefined ? WMO[code] : "-";
+
+async function loadWeather(ap) {
+  const c = weatherCache[ap.iata];
+  if (c && Date.now() - c.t < 10 * 60 * 1000) return c.data;
+  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + ap.lat + "&longitude=" + ap.lon +
+    "&current=temperature_2m,apparent_temperature,relative_humidity_2m,precipitation,weather_code,wind_speed_10m,wind_gusts_10m" +
+    "&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m" +
+    "&forecast_days=2&timezone=auto";
+  try {
+    const r = await fetch(url);
+    if (!r.ok) return null;
+    const data = await r.json();
+    if (!data || !data.current || !data.hourly) return null;
+    weatherCache[ap.iata] = { t: Date.now(), data };
+    return data;
+  } catch (e) { return null; }
+}
+
+function gmtLabel(seconds) {
+  if (typeof seconds !== "number") return "";
+  const sign = seconds < 0 ? "-" : "+";
+  const h = Math.floor(Math.abs(seconds) / 3600), m = Math.round((Math.abs(seconds) % 3600) / 60);
+  return "GMT" + sign + h + (m ? ":" + String(m).padStart(2, "0") : "");
+}
+
+async function showWeather(code, box, isCurrent, heading) {
+  box.appendChild(el("h3", heading));
+  if (!code) { box.appendChild(el("p", "Airport unknown.")); return; }
+  const ap = findAirport(code);
+  if (!ap || typeof ap.lat !== "number" || typeof ap.lon !== "number") {
+    box.appendChild(el("p", code + ": no coordinates in airports.json, so no weather."));
+    return;
+  }
+  const title = (ap.name || ap.iata) + " (" + ap.iata + ")";
+  const note = el("p", title + ": loading weather...");
+  box.appendChild(note);
+
+  const d = await loadWeather(ap);
+  if (!isCurrent()) return;
+  if (!d) { note.textContent = title + ": weather unavailable right now."; return; }
+
+  const c = d.current, h = d.hourly;
+  const r = v => (typeof v === "number" ? Math.round(v) : "-");
+  note.textContent = title + " - local time " + String(c.time).substring(11, 16) +
+    " " + gmtLabel(d.utc_offset_seconds);
+  box.appendChild(el("p", "Now: " + r(c.temperature_2m) + " °C (feels like " + r(c.apparent_temperature) +
+    "), " + weatherText(c.weather_code) + ", wind " + r(c.wind_speed_10m) + " km/h (gusts " +
+    r(c.wind_gusts_10m) + "), humidity " + r(c.relative_humidity_2m) + "%, rain " +
+    (typeof c.precipitation === "number" ? c.precipitation : "-") + " mm"));
+
+  // next ~12 hours, every 3 hours, starting from the first hour after "now"
+  const times = h.time || [];
+  let i = times.findIndex(x => x >= c.time);
+  if (i < 0) i = 0;
+  const today = String(c.time).substring(0, 10);
+  const rows = [];
+  for (let k = i; k < times.length && rows.length < 5; k += 3) {
+    const day = times[k].substring(0, 10);
+    rows.push([
+      times[k].substring(11, 16) + (day !== today ? " (next day)" : ""),
+      r(h.temperature_2m[k]) + " °C",
+      weatherText(h.weather_code[k]),
+      (typeof h.precipitation_probability[k] === "number" ? h.precipitation_probability[k] + "%" : "-"),
+      r(h.wind_speed_10m[k]) + " km/h",
+    ]);
+  }
+  if (rows.length) box.appendChild(table(["Local time", "Temp", "Conditions", "Rain chance", "Wind"], rows));
+}
+
 // ---------- search ----------
 function search() {
   const out = $("out"), msg = $("msg");
@@ -342,8 +422,22 @@ function search() {
     out.appendChild(el("p", "Not currently detected near the airport."));
   }
 
-  // Amenities of the departure airport (schedule origin first, else the live route origin)
+  // Departure / arrival airports (schedule first, else the live route)
   const depCode = (sched.find(s => s.origin) || {}).origin || (live.find(f => f.origin) || {}).origin;
+  const arrCode = (sched.find(s => s.destination) || {}).destination || (live.find(f => f.destination) || {}).destination;
+
+  // Weather at both ends
+  const wbox = el("div");
+  wbox.appendChild(el("h2", "Weather"));
+  const wDep = el("div"), wArr = el("div");
+  wbox.appendChild(wDep);
+  wbox.appendChild(wArr);
+  out.appendChild(wbox);
+  const cur = () => seq === searchSeq;
+  showWeather(depCode, wDep, cur, "Departure: " + (depCode || "unknown"));
+  showWeather(arrCode, wArr, cur, "Arrival: " + (arrCode || "unknown"));
+
+  // Amenities of the departure airport
   const box = el("div");
   out.appendChild(box);
   showAmenities(depCode, box, () => seq === searchSeq, "Departure airport");
