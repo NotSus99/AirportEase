@@ -1,200 +1,278 @@
+"""Fetch airport amenities (gates, terminals, lounges, dining, shops...) from
+OpenStreetMap via Overpass, one file per airport: data/airports/<IATA>.json
+(or the airport's own 'file' path from airports.json)
+
+Airports come from airports.json (the same file the website reads), so an airport
+is always identified by its IATA/ICAO code, whatever it is called locally
+(KUL = KLIA, SIN = Changi).
+
+Usage:
+    python fetch_overpass.py                 every airport in airports.json
+                                             (skips files fetched in the last 7 days)
+    python fetch_overpass.py KUL SIN         only these (IATA, ICAO or local name)
+    python fetch_overpass.py --force KUL     refetch even if the file is recent
+
+Amenities rarely change, so run this once and then only occasionally.
+
+Environment overrides: AIRPORTS_PATH, AIRPORTS_OUT_DIR, ALLOW_INSECURE_SSL=1
+"""
+
+import argparse
 import json
 import os
 import re
 import ssl
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timezone
 
-# Create SSL context with unverified fallback for Windows certificate issues
-try:
-    import certifi
 
-    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
-except (ImportError, Exception):
-    SSL_CONTEXT = ssl._create_unverified_context()
+def make_ssl_context() -> ssl.SSLContext:
+    """Opt-out -> OS certificate store (truststore) -> default + certifi."""
+    if os.getenv("ALLOW_INSECURE_SSL") == "1":
+        print("Warning: SSL verification disabled.", file=sys.stderr)
+        return ssl._create_unverified_context()
+    try:
+        import truststore
 
-# Public Overpass API mirror endpoints
+        return truststore.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+    except Exception:
+        pass
+    ctx = ssl.create_default_context()
+    try:
+        import certifi
+
+        ctx.load_verify_locations(cafile=certifi.where())
+    except Exception:
+        pass
+    return ctx
+
+
+SSL_CONTEXT = make_ssl_context()
+
 OVERPASS_ENDPOINTS = [
     "https://overpass-api.de/api/interpreter",
-    "https://overpass.private.coffee/api/interpreter",
     "https://overpass.kumi.systems/api/interpreter",
-    "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+    "https://overpass.private.coffee/api/interpreter",
     "https://overpass.nchc.org.tw/api/interpreter",
 ]
-
 STATUS_URL = "https://overpass-api.de/api/status"
 
+REGISTRY_PATH = os.getenv("AIRPORTS_PATH", "airports.json")
+OUT_DIR = os.getenv("AIRPORTS_OUT_DIR", "data/airports")
+MAX_AGE_DAYS = 7
+PAUSE_BETWEEN_AIRPORTS_SEC = 5
 
+# Named amenities that are just street furniture, not useful on a flight page.
+SKIP_AMENITIES = {"bench", "waste_basket", "bicycle_parking", "parking_space"}
+
+
+# ---------- registry ----------
+def norm(text: str) -> str:
+    return re.sub(r"[^A-Z0-9]", "", (text or "").upper())
+
+
+def load_registry() -> list:
+    with open(REGISTRY_PATH, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data if isinstance(data, list) else data.get("airports", [])
+
+
+def find_airport(registry: list, code: str):
+    key = norm(code)
+    for ap in registry:
+        names = [ap.get("iata"), ap.get("icao")] + list(ap.get("aliases") or [])
+        if key in {norm(n) for n in names if n}:
+            return ap
+    return None
+
+
+# ---------- Overpass ----------
 def get_slot_wait_time() -> int:
     """Check Overpass API status and return required wait time in seconds."""
     req = urllib.request.Request(STATUS_URL)
     req.add_header("User-Agent", "Python-Airport-Fetcher/1.0")
-
     try:
-        with urllib.request.urlopen(
-            req, context=SSL_CONTEXT, timeout=10
-        ) as resp:
+        with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=10) as resp:
             text = resp.read().decode("utf-8")
-
-        # Parse text for lines like: "Slot available after: ..., in 12 seconds."
         match = re.search(r"in (\d+)\s+seconds", text)
         if match:
             return int(match.group(1))
-
-        # Check if slots are currently available
-        if "available now" in text or "0 slots available" not in text:
-            return 0
     except Exception as e:
-        print(
-            f"Warning: Could not fetch status page ({e}). Defaulting wait to 0s.",
-            file=sys.stderr,
-        )
-
+        print(f"Warning: could not fetch status page ({e}). Assuming no wait.", file=sys.stderr)
     return 0
 
 
-def fetch_airport_services(bbox: dict) -> dict:
-    """Fetch gates, terminals, shops, lounges, and amenities within a bounding box."""
-    # Check status and wait if slots are cooling down
-    wait_time = get_slot_wait_time()
-    if wait_time > 0:
-        print(f"Overpass slot busy. Pausing for {wait_time}s before running query...")
-        time.sleep(wait_time + 1)  # Buffer by 1 second
+def build_query(ap: dict) -> str:
+    around = f"(around:{int(ap.get('radius', 3000))},{ap['lat']},{ap['lon']})"
+    return f"""
+[out:json][timeout:60];
+(
+  nwr["aeroway"~"^(gate|lounge|terminal)$"]{around};
+  nwr["amenity"]["name"]{around};
+  nwr["shop"]["name"]{around};
+  nwr["name"~"[Ll]ounge"]{around};
+);
+out body center;
+"""
 
-    bbox_str = f"{bbox['lamin']},{bbox['lomin']},{bbox['lamax']},{bbox['lomax']}"
 
-    # Overpass QL query targeting gates, terminals, shops, amenities, and lounges
-    query = f"""
-    [out:json][timeout:40];
-     (
-      // Standard Lounges & Gates
-      node["aeroway"="gate"]({bbox_str});
-      node["aeroway"="lounge"]({bbox_str});
-      way["aeroway"="lounge"]({bbox_str});
-      relation["aeroway"="lounge"]({bbox_str});
-      
-      // Amenity Lounges
-      node["amenity"="lounge"]({bbox_str});
-      way["amenity"="lounge"]({bbox_str});
-      relation["amenity"="lounge"]({bbox_str});
-
-      // Catch Lounges Mapped by Name (e.g., "SilverKris Lounge", "Plaza Premium")
-      node["name"~"[Ll]ounge"]({bbox_str});
-      way["name"~"[Ll]ounge"]({bbox_str});
-
-      // Other Amenities & Terminals
-      node["amenity"]({bbox_str});
-      node["shop"]({bbox_str});
-      way["aeroway"="terminal"]({bbox_str});
-    );
-    out body center;
-    """
-
+def run_query(query: str) -> dict:
     data = urllib.parse.urlencode({"data": query}).encode("utf-8")
-
     for url in OVERPASS_ENDPOINTS:
-        try:
-            req = urllib.request.Request(url, data=data, method="POST")
-            req.add_header("User-Agent", "Python-Airport-Fetcher/1.0")
-            print(f"Querying Overpass server: {url}...")
-
-            with urllib.request.urlopen(
-                req, context=SSL_CONTEXT, timeout=35
-            ) as resp:
-                return json.load(resp)
-        except urllib.error.HTTPError as e:
-            if e.code == 429:
-                print(
-                    "Received HTTP 429 (Rate Limit). Retrying in 10s...",
-                    file=sys.stderr,
-                )
-                time.sleep(10)
-            else:
-                print(
-                    f"Warning: {url} HTTP Error {e.code}. Trying next mirror...",
-                    file=sys.stderr,
-                )
-        except (urllib.error.URLError, TimeoutError) as e:
-            print(
-                f"Warning: {url} failed or timed out ({e}). Trying next mirror...",
-                file=sys.stderr,
-            )
-
-    raise TimeoutError("All Overpass API endpoints failed or timed out.")
+        for attempt in (1, 2):
+            try:
+                req = urllib.request.Request(url, data=data, method="POST")
+                req.add_header("User-Agent", "Python-Airport-Fetcher/1.0")
+                print(f"  Querying {url} ...")
+                with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=90) as resp:
+                    return json.load(resp)
+            except urllib.error.HTTPError as e:
+                if e.code in (429, 504) and attempt == 1:
+                    print(f"  HTTP {e.code}, retrying this server in 10s...", file=sys.stderr)
+                    time.sleep(10)
+                    continue
+                print(f"  Warning: {url} HTTP {e.code}. Trying next mirror...", file=sys.stderr)
+                break
+            except (OSError, ValueError) as e:
+                print(f"  Warning: {url} failed ({e}). Trying next mirror...", file=sys.stderr)
+                break
+    raise RuntimeError("All Overpass endpoints failed or timed out.")
 
 
-def parse_services(raw_data: dict) -> list:
-    """Extract and format clean airport elements."""
-    results = []
-    for element in raw_data.get("elements", []):
-        tags = element.get("tags", {})
-        name = tags.get("name") or tags.get("ref") or "Unnamed Feature"
-        amenity = tags.get("amenity")
+# ---------- parsing ----------
+def categorize(tags: dict, name: str) -> str:
+    amenity, aeroway, shop = tags.get("amenity"), tags.get("aeroway"), tags.get("shop")
+    if amenity == "lounge" or aeroway == "lounge" or "lounge" in name.lower():
+        return "lounge"
+    if aeroway == "gate":
+        return "gate"
+    if aeroway == "terminal":
+        return "terminal"
+    if shop:
+        return f"shop:{shop}"
+    if amenity:
+        return amenity
+    return "other"
+
+
+def parse_services(raw: dict) -> list:
+    """Extract clean, de-duplicated airport elements."""
+    results, seen = [], set()
+    for el in raw.get("elements", []):
+        tags = el.get("tags") or {}
+        if tags.get("amenity") in SKIP_AMENITIES:
+            continue
+
+        lat = el.get("lat", (el.get("center") or {}).get("lat"))
+        lon = el.get("lon", (el.get("center") or {}).get("lon"))
+        if lat is None or lon is None:
+            continue
+
         aeroway = tags.get("aeroway")
-        shop = tags.get("shop")
+        name = tags.get("name")
+        if not name and aeroway == "gate" and tags.get("ref"):
+            name = f"Gate {tags['ref']}"
+        if not name:
+            continue  # unnamed features are not useful to show
 
-        # Explicit check: If category is lounge OR name contains 'lounge'
-        if amenity == "lounge" or aeroway == "lounge" or "lounge" in name.lower():
-            category = "lounge"
-        elif aeroway == "gate":
-            category = "gate"
-        elif shop:
-            category = f"shop:{shop}"
-        elif amenity:
-            category = amenity
-        else:
-            category = "other"
+        category = categorize(tags, name)
+        key = (name.lower(), category, round(lat, 3), round(lon, 3))
+        if key in seen:
+            continue
+        seen.add(key)
 
-        opening_hours = tags.get("opening_hours")
-        lat = element.get("lat") or element.get("center", {}).get("lat")
-        lon = element.get("lon") or element.get("center", {}).get("lon")
+        item = {
+            "id": f"{(el.get('type') or 'x')[0]}{el.get('id')}",  # n123 / w456 / r789
+            "name": name,
+            "category": category,
+            "opening_hours": tags.get("opening_hours"),
+            "lat": round(lat, 4),
+            "lon": round(lon, 4),
+        }
+        if tags.get("level"):
+            item["level"] = tags["level"]
+        results.append(item)
 
-        if lat and lon:
-            results.append(
-                {
-                    "id": element.get("id"),
-                    "name": name,
-                    "category": category,
-                    "opening_hours": opening_hours,
-                    "lat": round(lat, 4),
-                    "lon": round(lon, 4),
-                }
-            )
+    results.sort(key=lambda r: (r["category"], r["name"].lower()))
     return results
 
 
-def save_to_json(data: list, output_filepath: str) -> None:
-    """Save parsed data payload into a formatted JSON file."""
-    os.makedirs(os.path.dirname(output_filepath) or ".", exist_ok=True)
+# ---------- main ----------
+def is_fresh(path: str) -> bool:
+    if not os.path.exists(path):
+        return False
+    return (time.time() - os.path.getmtime(path)) / 86400 < MAX_AGE_DAYS
 
+
+def fetch_one(ap: dict, force: bool) -> bool:
+    iata = ap["iata"]
+    path = ap.get("file") or os.path.join(OUT_DIR, f"{iata}.json")
+    if is_fresh(path) and not force:
+        print(f"{iata}: file is less than {MAX_AGE_DAYS} days old, skipping (use --force).")
+        return True
+
+    print(f"{iata}: fetching amenities for {ap.get('name', iata)}...")
+    wait = get_slot_wait_time()
+    if wait > 0:
+        print(f"  Overpass slot busy, waiting {wait}s...")
+        time.sleep(wait + 1)
+
+    try:
+        raw = run_query(build_query(ap))
+    except RuntimeError as e:
+        print(f"{iata}: {e}", file=sys.stderr)
+        return False
+
+    services = parse_services(raw)
     payload = {
-        "total_count": len(data),
-        "services": data,
+        "iata": iata,
+        "icao": ap.get("icao"),
+        "name": ap.get("name"),
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "total_count": len(services),
+        "services": services,
     }
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(payload, f, separators=(",", ":"), ensure_ascii=False)
+    print(f"{iata}: saved {len(services)} items to '{path}'")
+    return True
 
-    with open(output_filepath, "w", encoding="utf-8") as f:
-        json.dump(payload, f, indent=2, ensure_ascii=False)
 
-    print(f"Successfully saved {len(data)} items to '{output_filepath}'")
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("airports", nargs="*", help="IATA/ICAO/local name; default = all in airports.json")
+    parser.add_argument("--force", action="store_true", help="refetch even if the file is recent")
+    args = parser.parse_args()
+
+    try:
+        registry = load_registry()
+    except Exception as e:
+        print(f"Could not read '{REGISTRY_PATH}': {e}", file=sys.stderr)
+        return 1
+
+    if args.airports:
+        targets = []
+        for code in args.airports:
+            ap = find_airport(registry, code)
+            if ap:
+                targets.append(ap)
+            else:
+                print(f"'{code}' is not in {REGISTRY_PATH}; add it there first.", file=sys.stderr)
+    else:
+        targets = registry
+
+    ok = True
+    for i, ap in enumerate(targets):
+        if i > 0:
+            time.sleep(PAUSE_BETWEEN_AIRPORTS_SEC)
+        ok = fetch_one(ap, args.force) and ok
+    return 0 if ok else 1
 
 
 if __name__ == "__main__":
-    LGK_BBOX = {
-       "lamin": "6.3200",   # South
-        "lomin": "99.7150",  # West
-        "lamax": "6.3550",   # North
-        "lomax": "99.7450",  # East
-    }   
-
-    OUTPUT_PATH = "data/airport_services.json"  
-
-    print("Fetching airport layout and services...")
-    try:
-        raw_response = fetch_airport_services(LGK_BBOX)
-        parsed_items = parse_services(raw_response)
-        save_to_json(parsed_items, OUTPUT_PATH)
-    except Exception as err:
-        print(f"Execution failed: {err}", file=sys.stderr)
-        sys.exit(1)
+    sys.exit(main())

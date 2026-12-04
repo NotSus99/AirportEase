@@ -22,6 +22,15 @@
 <p id="status"></p>
 <div id="out"></div>
 
+<hr>
+<h2>Browse airport amenities</h2>
+<p>
+  <label>Airport:
+    <select id="airportSel"><option value="">- choose airport -</option></select>
+  </label>
+</p>
+<div id="browse"></div>
+
 <script>
 // ---------- carriers: [IATA, ICAO callsign prefix, name] ----------
 const CARRIERS = [
@@ -104,13 +113,18 @@ function buildCarrierList() {
 
 // ---------- data ----------
 let DATA = null;
+let AIRPORTS = [];            // from airports.json: IATA/ICAO/local names per airport
+const amenityCache = {};      // IATA -> loaded amenities file (or null)
+let searchSeq = 0;            // guards against slow loads from an older search
 
 async function init() {
-  const [sched, live, liveFallback] = await Promise.all([
+  const [sched, live, liveFallback, registry] = await Promise.all([
     load("data/schedules.json"),
     load("data/enriched_flights.json"),
     load("data/flights.json"),
+    load("airports.json"),
   ]);
+  AIRPORTS = Array.isArray(registry) ? registry : ((registry && registry.airports) || []);
   DATA = {
     schedules: (sched && sched.schedules) || [],
     airport: sched && sched.airport,
@@ -124,6 +138,7 @@ async function init() {
     (DATA.schedUpdated ? " (updated " + fmtTime(DATA.schedUpdated) + ")" : "") +
     " | Live aircraft: " + DATA.flights.length +
     (DATA.liveUpdated ? " (updated " + fmtTime(DATA.liveUpdated) + ")" : "");
+  buildAirportList();
 }
 
 // ---------- input -> lookup keys ----------
@@ -151,11 +166,123 @@ function readInput() {
   return { iata, icao, num, keys };
 }
 
+// ---------- airports & amenities ----------
+// Resolve any code or local name (KUL, WMKK, KLIA...) to its airports.json record.
+function findAirport(code) {
+  const c = norm(code);
+  if (!c) return null;
+  return AIRPORTS.find(a =>
+    [a.iata, a.icao, ...(a.aliases || [])].some(x => x && norm(x) === c)) || null;
+}
+
+const GROUPS = [
+  ["Terminals", c => c === "terminal"],
+  ["Gates", c => c === "gate"],
+  ["Lounges", c => c === "lounge"],
+  ["Dining", c => ["restaurant", "cafe", "fast_food", "food_court", "bar", "pub", "ice_cream"].includes(c)],
+  ["Shops", c => c.startsWith("shop:")],
+  ["Money & services", c => ["atm", "bank", "bureau_de_change", "pharmacy", "post_office", "clinic", "doctors"].includes(c)],
+  ["Other", () => true],
+];
+
+function groupServices(services) {
+  const groups = GROUPS.map(([label, test]) => ({ label, test, items: [] }));
+  (services || []).forEach(s => {
+    const g = groups.find(x => x.test(s.category || "other"));
+    g.items.push(s);
+  });
+  groups.forEach(g => g.items.sort((a, b) =>
+    (a.name || "").localeCompare(b.name || "", undefined, { numeric: true })));
+  return groups.filter(g => g.items.length);
+}
+
+// Shows one airport's amenities inside `box`.
+// isCurrent() lets a slow load be discarded if the user has moved on.
+async function showAmenities(code, box, isCurrent, heading) {
+  if (heading) box.appendChild(el("h2", heading));
+  if (!code) { box.appendChild(el("p", "Airport unknown.")); return; }
+
+  const ap = findAirport(code);
+  const iata = ap ? ap.iata : norm(code);
+  const title = (ap && ap.name ? ap.name + " " : "") + "(" + iata + ")";
+
+  if (!ap) {
+    box.appendChild(el("p", title + ": not in airports.json, so no amenity data. Add it there and run fetch_overpass.py."));
+    return;
+  }
+
+  let data = amenityCache[iata];
+  if (data === undefined) {
+    data = await load(ap.file || ("data/airports/" + iata + ".json"));
+    amenityCache[iata] = data;
+  }
+  if (!isCurrent()) return;   // a newer search/selection replaced this one
+
+  if (!data || !(data.services || []).length) {
+    box.appendChild(el("p", title + ": no amenity data saved yet. Run: python fetch_overpass.py " + iata));
+    return;
+  }
+
+  box.appendChild(el("p", title + ": " + data.services.length + " places" +
+    (data.updated ? " (updated " + fmtTime(data.updated) + ")" : "")));
+
+  const filter = el("input");
+  filter.placeholder = "Filter, e.g. cafe or lounge";
+  filter.size = 28;
+  const lab = el("p", "Filter: ");
+  lab.appendChild(filter);
+  box.appendChild(lab);
+
+  const list = el("div");
+  box.appendChild(list);
+
+  const draw = () => {
+    list.innerHTML = "";
+    const q = filter.value.trim().toLowerCase();
+    const services = data.services.filter(s =>
+      !q || (s.name || "").toLowerCase().includes(q) || (s.category || "").toLowerCase().includes(q));
+    if (!services.length) { list.appendChild(el("p", "No matches.")); return; }
+    groupServices(services).forEach(g => {
+      const d = el("details");
+      if (q) d.open = true;          // expand groups while filtering
+      d.appendChild(el("summary", g.label + " (" + g.items.length + ")"));
+      d.appendChild(table(
+        ["Name", "Type", "Opening hours", "Level"],
+        g.items.map(s => [s.name, (s.category || "").replace(/^shop:/, ""), s.opening_hours, s.level])
+      ));
+      list.appendChild(d);
+    });
+  };
+  filter.addEventListener("input", draw);
+  draw();
+}
+
+// ---------- browse without a flight ----------
+let browseSeq = 0;
+
+function buildAirportList() {
+  const sel = $("airportSel");
+  [...AIRPORTS]
+    .sort((a, b) => (a.name || a.iata).localeCompare(b.name || b.iata))
+    .forEach(a => {
+      const o = el("option", (a.name || a.iata) + " (" + a.iata + ")");
+      o.value = a.iata;
+      sel.appendChild(o);
+    });
+  sel.addEventListener("change", () => {
+    const box = $("browse");
+    box.innerHTML = "";
+    const seq = ++browseSeq;
+    if (sel.value) showAmenities(sel.value, box, () => seq === browseSeq, null);
+  });
+}
+
 // ---------- search ----------
 function search() {
   const out = $("out"), msg = $("msg");
   out.innerHTML = "";
   msg.textContent = "";
+  const seq = ++searchSeq;
 
   const inp = readInput();
   if (inp.error) { msg.textContent = inp.error; return; }
@@ -202,9 +329,10 @@ function search() {
   out.appendChild(el("h2", "Live position"));
   if (live.length) {
     out.appendChild(table(
-      ["Callsign", "ICAO24", "Country", "Altitude (m)", "Speed (km/h)", "Heading", "On ground", "Position"],
+      ["Callsign", "ICAO24", "Country", "Route", "Altitude (m)", "Speed (km/h)", "Heading", "On ground", "Position"],
       live.map(f => [
         f.callsign, f.icao24, f.country,
+        (f.origin || "?") + " -> " + (f.destination || "?"),
         f.altitude_m, f.speed_kmh, f.heading_deg,
         f.on_ground ? "Yes" : "No",
         f.lat + ", " + f.lon,
@@ -213,6 +341,12 @@ function search() {
   } else {
     out.appendChild(el("p", "Not currently detected near the airport."));
   }
+
+  // Amenities of the departure airport (schedule origin first, else the live route origin)
+  const depCode = (sched.find(s => s.origin) || {}).origin || (live.find(f => f.origin) || {}).origin;
+  const box = el("div");
+  out.appendChild(box);
+  showAmenities(depCode, box, () => seq === searchSeq, "Departure airport");
 }
 
 buildCarrierList();
