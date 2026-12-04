@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Flight Lookup</title>
+<title>AirportEase</title>
 </head>
 <body>
-<h1>Flight lookup</h1>
+<h1>AirportEase</h1>
 <p>
   <label>Airline:
     <select id="carrier"></select>
@@ -14,7 +14,7 @@
     <label>Code: <input id="other" size="5" maxlength="3" placeholder="IATA/ICAO"></label>
   </span>
   <label>Flight number:
-    <input id="num" size="8" maxlength="5" placeholder="e.g. 370" inputmode="numeric">
+    <input id="num" size="8" maxlength="5" placeholder="366" inputmode="numeric">
   </label>
   <button id="go">Search</button>
 </p>
@@ -58,7 +58,7 @@ const IATA_TO_ICAO = {}, ICAO_TO_IATA = {};
 CARRIERS.forEach(([iata, icao]) => { IATA_TO_ICAO[iata] = icao; ICAO_TO_IATA[icao] = iata; });
 
 // ---------- helpers ----------
-// "mh 370" -> "MH370", "MAS0370" -> "MAS370"
+// "mh 366" -> "MH366", "MAS0366" -> "MAS366"
 const norm = s => (s || "").toUpperCase().replace(/[^A-Z0-9]/g, "").replace(/^([A-Z]+)0+(?=\d)/, "$1");
 const $ = id => document.getElementById(id);
 
@@ -158,7 +158,7 @@ function readInput() {
   }
 
   const num = ($("num").value || "").toUpperCase().replace(/[^0-9A-Z]/g, "").replace(/^0+(?=\d)/, "");
-  if (!/^\d{1,4}[A-Z]?$/.test(num)) return { error: "Enter the flight number digits, e.g. 370." };
+  if (!/^\d{1,4}[A-Z]?$/.test(num)) return { error: "Enter the flight number digits, 366." };
 
   const keys = new Set();
   if (iata) keys.add(norm(iata + num));
@@ -227,7 +227,7 @@ async function showAmenities(code, box, isCurrent, heading) {
     (data.updated ? " (updated " + fmtTime(data.updated) + ")" : "")));
 
   const filter = el("input");
-  filter.placeholder = "Filter, e.g. cafe or lounge";
+  filter.placeholder = "Filter,  cafe or lounge";
   filter.size = 28;
   const lab = el("p", "Filter: ");
   lab.appendChild(filter);

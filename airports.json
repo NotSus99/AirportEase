@@ -11,8 +11,7 @@
    ],
    "lat": 2.7456,
    "lon": 101.7099,
-   "radius": 3500,
-   "file": "data/KLIA_airport_services.json"
+   "radius": 3500
   },
   {
    "iata": "SIN",
@@ -23,8 +22,7 @@
    ],
    "lat": 1.3644,
    "lon": 103.9915,
-   "radius": 3500,
-   "file": "data/CHANGI_airport_services.json"
+   "radius": 3500
   },
   {
    "iata": "PEN",
@@ -42,8 +40,7 @@
    "aliases": [],
    "lat": 6.3297,
    "lon": 99.7287,
-   "radius": 1500,
-   "file": "data/LGK_airport_services.json"
+   "radius": 1500
   },
   {
    "iata": "JHB",
@@ -54,8 +51,7 @@
    ],
    "lat": 1.6413,
    "lon": 103.6697,
-   "radius": 2000,
-   "file": "data/JB_airport_services.json"
+   "radius": 2000
   },
   {
    "iata": "BKI",
@@ -213,8 +209,7 @@
    ],
    "lat": 3.7753,
    "lon": 103.209,
-   "radius": 1500,
-   "file": "data/KUA_airport_services.json"
+   "radius": 1500
   },
   {
    "iata": "SZB",
@@ -225,8 +220,7 @@
    ],
    "lat": 3.1306,
    "lon": 101.549,
-   "radius": 1800,
-   "file": "data/SZB_airport_services.json"
+   "radius": 1800
   },
   {
    "iata": "TGG",
@@ -237,8 +231,7 @@
    ],
    "lat": 5.3826,
    "lon": 103.103,
-   "radius": 1500,
-   "file": "data/tgg_airport_services.json"
+   "radius": 1500
   }
  ]
 }
