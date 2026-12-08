@@ -16,7 +16,6 @@ Environment overrides:
 """
 
 import json
-import certifi
 import os
 import ssl
 import sys
@@ -44,6 +43,8 @@ def make_ssl_context() -> ssl.SSLContext:
         pass
     ctx = ssl.create_default_context()
     try:
+        import certifi
+
         ctx.load_verify_locations(cafile=certifi.where())
     except Exception:
         pass
@@ -52,7 +53,11 @@ def make_ssl_context() -> ssl.SSLContext:
 
 SSL_CONTEXT = make_ssl_context()
 
-TOKEN_URL = "https://auth.opensky-network.org/auth/realms/b2c/protocol/openid-connect/token"
+# OpenSky OAuth2 token endpoint (realm is "opensky-network"; an older copy of this script had "b2c")
+TOKEN_URL = os.getenv(
+    "OPENSKY_TOKEN_URL",
+    "https://auth.opensky-network.org/auth/realms/opensky-network/protocol/openid-connect/token",
+)
 STATES_URL = "https://opensky-network.org/api/states/all"
 
 # Bounding box (degrees). Default covers the KLIA (WMKK) area.
@@ -77,8 +82,16 @@ def get_token(client_id: str, client_secret: str) -> str:
     ).encode()
     req = urllib.request.Request(TOKEN_URL, data=body, method="POST")
     req.add_header("Content-Type", "application/x-www-form-urlencoded")
-    with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=30) as resp:
-        return json.load(resp)["access_token"]
+    try:
+        with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=30) as resp:
+            return json.load(resp)["access_token"]
+    except urllib.error.HTTPError as e:
+        detail = ""
+        try:
+            detail = e.read().decode("utf-8", "replace")[:200]
+        except Exception:
+            pass
+        raise RuntimeError(f"HTTP {e.code} from the token server. {detail}".strip()) from None
 
 
 def fetch_states(token=None):
@@ -143,25 +156,27 @@ def load_credentials():
     """Return (client_id, client_secret) from env vars, else from a JSON file.
 
     The file defaults to credentials.json in the folder you run the script from
-    (override with CREDENTIALS_PATH). Accepted keys: clientId/clientSecret,
+    (override with CREDENTIALS_PATH). Accepted keys (any capitalisation): clientId/clientSecret,
     client_id/client_secret, or OPENSKY_CLIENT_ID/OPENSKY_CLIENT_SECRET.
     """
     client_id = os.getenv("OPENSKY_CLIENT_ID")
     client_secret = os.getenv("OPENSKY_CLIENT_SECRET")
     if client_id and client_secret:
-        return client_id, client_secret
+        return client_id.strip(), client_secret.strip()
 
-    path = os.getenv("CREDENTIALS_PATH", "credentials.json")
+    path = os.getenv("CREDENTIALS_PATH", "credentials (3).json")
     if os.path.exists(path):
         try:
-            with open(path, "r", encoding="utf-8") as f:
+            with open(path, "r", encoding="utf-8-sig") as f:   # utf-8-sig also accepts a BOM
                 data = json.load(f)
-            client_id = data.get("clientId") or data.get("client_id") or data.get("OPENSKY_CLIENT_ID")
+            keys = {str(k).lower(): v for k, v in data.items()}   # key names are matched ignoring case
+            client_id = keys.get("clientid") or keys.get("client_id") or keys.get("opensky_client_id")
             client_secret = (
-                data.get("clientSecret") or data.get("client_secret") or data.get("OPENSKY_CLIENT_SECRET")
+                keys.get("clientsecret") or keys.get("client_secret") or keys.get("opensky_client_secret")
             )
             if client_id and client_secret:
-                return client_id, client_secret
+                # stray spaces/newlines from copy-paste make the server reject a correct secret
+                return str(client_id).strip(), str(client_secret).strip()
             print(f"Warning: '{path}' has no clientId/clientSecret keys.", file=sys.stderr)
         except Exception as e:
             print(f"Warning: could not read '{path}' ({e}).", file=sys.stderr)
@@ -176,6 +191,7 @@ def main() -> int:
         try:
             print("Authenticating with OpenSky...", file=sys.stderr)
             token = get_token(client_id, client_secret)
+            print("Authenticated with OpenSky.", file=sys.stderr)
         except Exception as e:
             print(f"Warning: Auth failed ({e}). Falling back to anonymous.", file=sys.stderr)
     else:
