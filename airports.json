@@ -1,237 +1,253 @@
 {
- "_note": "Center points are approximate; adjust lat/lon/radius (meters) if amenities look incomplete. Optional 'file' = path of an existing amenities file for that airport; otherwise data/airports/<IATA>.json is used.",
- "airports": [
-  {
-   "iata": "KUL",
-   "icao": "WMKK",
-   "name": "Kuala Lumpur International Airport (KLIA)",
-   "aliases": [
-    "KLIA",
-    "KLIA2"
-   ],
-   "lat": 2.7456,
-   "lon": 101.7099,
-   "radius": 3500
-  },
-  {
-   "iata": "SIN",
-   "icao": "WSSS",
-   "name": "Singapore Changi Airport",
-   "aliases": [
-    "Changi"
-   ],
-   "lat": 1.3644,
-   "lon": 103.9915,
-   "radius": 3500
-  },
-  {
-   "iata": "PEN",
-   "icao": "WMKP",
-   "name": "Penang International Airport",
-   "aliases": [],
-   "lat": 5.2971,
-   "lon": 100.277,
-   "radius": 2000
-  },
-  {
-   "iata": "LGK",
-   "icao": "WMKL",
-   "name": "Langkawi International Airport",
-   "aliases": [],
-   "lat": 6.3297,
-   "lon": 99.7287,
-   "radius": 1500
-  },
-  {
-   "iata": "JHB",
-   "icao": "WMKJ",
-   "name": "Senai International Airport",
-   "aliases": [
-    "JB"
-   ],
-   "lat": 1.6413,
-   "lon": 103.6697,
-   "radius": 2000
-  },
-  {
-   "iata": "BKI",
-   "icao": "WBKK",
-   "name": "Kota Kinabalu International Airport",
-   "aliases": [],
-   "lat": 5.9372,
-   "lon": 116.051,
-   "radius": 2000
-  },
-  {
-   "iata": "KCH",
-   "icao": "WBGG",
-   "name": "Kuching International Airport",
-   "aliases": [],
-   "lat": 1.4847,
-   "lon": 110.3469,
-   "radius": 2000
-  },
-  {
-   "iata": "BWN",
-   "icao": "WBSB",
-   "name": "Brunei International Airport",
-   "aliases": [],
-   "lat": 4.9442,
-   "lon": 114.9283,
-   "radius": 2000
-  },
-  {
-   "iata": "BKK",
-   "icao": "VTBS",
-   "name": "Suvarnabhumi Airport",
-   "aliases": [],
-   "lat": 13.69,
-   "lon": 100.7501,
-   "radius": 3500
-  },
-  {
-   "iata": "DMK",
-   "icao": "VTBD",
-   "name": "Don Mueang International Airport",
-   "aliases": [],
-   "lat": 13.9126,
-   "lon": 100.6067,
-   "radius": 2500
-  },
-  {
-   "iata": "HKT",
-   "icao": "VTSP",
-   "name": "Phuket International Airport",
-   "aliases": [],
-   "lat": 8.1132,
-   "lon": 98.3169,
-   "radius": 2000
-  },
-  {
-   "iata": "CGK",
-   "icao": "WIII",
-   "name": "Soekarno-Hatta International Airport",
-   "aliases": [],
-   "lat": -6.1256,
-   "lon": 106.6559,
-   "radius": 3500
-  },
-  {
-   "iata": "DPS",
-   "icao": "WADD",
-   "name": "Ngurah Rai International Airport",
-   "aliases": [],
-   "lat": -8.7482,
-   "lon": 115.1675,
-   "radius": 2500
-  },
-  {
-   "iata": "MNL",
-   "icao": "RPLL",
-   "name": "Ninoy Aquino International Airport",
-   "aliases": [],
-   "lat": 14.5086,
-   "lon": 121.0194,
-   "radius": 3000
-  },
-  {
-   "iata": "CEB",
-   "icao": "RPVM",
-   "name": "Mactan-Cebu International Airport",
-   "aliases": [],
-   "lat": 10.3075,
-   "lon": 123.9794,
-   "radius": 2000
-  },
-  {
-   "iata": "SGN",
-   "icao": "VVTS",
-   "name": "Tan Son Nhat International Airport",
-   "aliases": [],
-   "lat": 10.8188,
-   "lon": 106.652,
-   "radius": 2500
-  },
-  {
-   "iata": "HAN",
-   "icao": "VVNB",
-   "name": "Noi Bai International Airport",
-   "aliases": [],
-   "lat": 21.2212,
-   "lon": 105.8072,
-   "radius": 2500
-  },
-  {
-   "iata": "PNH",
-   "icao": "VDPP",
-   "name": "Phnom Penh International Airport",
-   "aliases": [],
-   "lat": 11.5466,
-   "lon": 104.8441,
-   "radius": 2000
-  },
-  {
-   "iata": "RGN",
-   "icao": "VYYY",
-   "name": "Yangon International Airport",
-   "aliases": [],
-   "lat": 16.9073,
-   "lon": 96.1332,
-   "radius": 2000
-  },
-  {
-   "iata": "VTE",
-   "icao": "VLVT",
-   "name": "Wattay International Airport",
-   "aliases": [],
-   "lat": 17.9883,
-   "lon": 102.5633,
-   "radius": 1500
-  },
-  {
-   "iata": "KBR",
-   "icao": "WMKC",
-   "name": "Sultan Ismail Petra Airport (Kota Bharu)",
-   "aliases": [
-    "KB"
-   ],
-   "lat": 6.1668,
-   "lon": 102.2929,
-   "radius": 1500,
-   "file": "data/KB_airport_services.json"
-  },
-  {
-   "iata": "KUA",
-   "icao": "WMKD",
-   "name": "Sultan Haji Ahmad Shah Airport (Kuantan)",
-   "aliases": [
-    "Kuantan"
-   ],
-   "lat": 3.7753,
-   "lon": 103.209,
-   "radius": 1500
-  },
-  {
-   "iata": "SZB",
-   "icao": "WMSA",
-   "name": "Sultan Abdul Aziz Shah Airport (Subang)",
-   "aliases": [
-    "Subang"
-   ],
-   "lat": 3.1306,
-   "lon": 101.549,
-   "radius": 1800
-  },
-  {
-   "iata": "TGG",
-   "icao": "WMKN",
-   "name": "Sultan Mahmud Airport (Kuala Terengganu)",
-   "aliases": [
-    "Terengganu"
-   ],
-   "lat": 5.3826,
-   "lon": 103.103,
-   "radius": 1500
-  }
- ]
+    "_note": "Center points are approximate; adjust lat/lon/radius (meters) if amenities look incomplete. Optional 'file' = path of an existing amenities file for that airport; otherwise data/airports/<IATA>.json is used.",
+    "airports": [
+        {
+            "iata": "KUL",
+            "icao": "WMKK",
+            "name": "Kuala Lumpur International Airport (KLIA)",
+            "aliases": [
+                "KLIA",
+                "KLIA2"
+            ],
+            "lat": 2.7456,
+            "lon": 101.7099,
+            "radius": 3500,
+            "schedules": true
+        },
+        {
+            "iata": "SIN",
+            "icao": "WSSS",
+            "name": "Singapore Changi Airport",
+            "aliases": [
+                "Changi"
+            ],
+            "lat": 1.3644,
+            "lon": 103.9915,
+            "radius": 3500,
+            "schedules": true
+        },
+        {
+            "iata": "PEN",
+            "icao": "WMKP",
+            "name": "Penang International Airport",
+            "aliases": [],
+            "lat": 5.2971,
+            "lon": 100.277,
+            "radius": 2000
+        },
+        {
+            "iata": "LGK",
+            "icao": "WMKL",
+            "name": "Langkawi International Airport",
+            "aliases": [],
+            "lat": 6.3297,
+            "lon": 99.7287,
+            "radius": 1500
+        },
+        {
+            "iata": "JHB",
+            "icao": "WMKJ",
+            "name": "Senai International Airport",
+            "aliases": [
+                "JB"
+            ],
+            "lat": 1.6413,
+            "lon": 103.6697,
+            "radius": 2000
+        },
+        {
+            "iata": "BKI",
+            "icao": "WBKK",
+            "name": "Kota Kinabalu International Airport",
+            "aliases": [],
+            "lat": 5.9372,
+            "lon": 116.051,
+            "radius": 2000
+        },
+        {
+            "iata": "KCH",
+            "icao": "WBGG",
+            "name": "Kuching International Airport",
+            "aliases": [],
+            "lat": 1.4847,
+            "lon": 110.3469,
+            "radius": 2000
+        },
+        {
+            "iata": "BWN",
+            "icao": "WBSB",
+            "name": "Brunei International Airport",
+            "aliases": [],
+            "lat": 4.9442,
+            "lon": 114.9283,
+            "radius": 2000,
+            "schedules": true
+        },
+        {
+            "iata": "BKK",
+            "icao": "VTBS",
+            "name": "Suvarnabhumi Airport",
+            "aliases": [],
+            "lat": 13.69,
+            "lon": 100.7501,
+            "radius": 3500,
+            "schedules": true
+        },
+        {
+            "iata": "DMK",
+            "icao": "VTBD",
+            "name": "Don Mueang International Airport",
+            "aliases": [],
+            "lat": 13.9126,
+            "lon": 100.6067,
+            "radius": 2500
+        },
+        {
+            "iata": "HKT",
+            "icao": "VTSP",
+            "name": "Phuket International Airport",
+            "aliases": [],
+            "lat": 8.1132,
+            "lon": 98.3169,
+            "radius": 2000
+        },
+        {
+            "iata": "CGK",
+            "icao": "WIII",
+            "name": "Soekarno-Hatta International Airport",
+            "aliases": [],
+            "lat": -6.1256,
+            "lon": 106.6559,
+            "radius": 3500
+        },
+        {
+            "iata": "DPS",
+            "icao": "WADD",
+            "name": "Ngurah Rai International Airport",
+            "aliases": [],
+            "lat": -8.7482,
+            "lon": 115.1675,
+            "radius": 2500
+        },
+        {
+            "iata": "MNL",
+            "icao": "RPLL",
+            "name": "Ninoy Aquino International Airport",
+            "aliases": [],
+            "lat": 14.5086,
+            "lon": 121.0194,
+            "radius": 3000,
+            "schedules": true
+        },
+        {
+            "iata": "CEB",
+            "icao": "RPVM",
+            "name": "Mactan-Cebu International Airport",
+            "aliases": [],
+            "lat": 10.3075,
+            "lon": 123.9794,
+            "radius": 2000
+        },
+        {
+            "iata": "SGN",
+            "icao": "VVTS",
+            "name": "Tan Son Nhat International Airport",
+            "aliases": [],
+            "lat": 10.8188,
+            "lon": 106.652,
+            "radius": 2500
+        },
+        {
+            "iata": "HAN",
+            "icao": "VVNB",
+            "name": "Noi Bai International Airport",
+            "aliases": [],
+            "lat": 21.2212,
+            "lon": 105.8072,
+            "radius": 2500
+        },
+        {
+            "iata": "PNH",
+            "icao": "VDPP",
+            "name": "Phnom Penh International Airport",
+            "aliases": [],
+            "lat": 11.5466,
+            "lon": 104.8441,
+            "radius": 2000
+        },
+        {
+            "iata": "RGN",
+            "icao": "VYYY",
+            "name": "Yangon International Airport",
+            "aliases": [],
+            "lat": 16.9073,
+            "lon": 96.1332,
+            "radius": 2000
+        },
+        {
+            "iata": "VTE",
+            "icao": "VLVT",
+            "name": "Wattay International Airport",
+            "aliases": [],
+            "lat": 17.9883,
+            "lon": 102.5633,
+            "radius": 1500
+        },
+        {
+            "iata": "KBR",
+            "icao": "WMKC",
+            "name": "Sultan Ismail Petra Airport (Kota Bharu)",
+            "aliases": [
+                "KB"
+            ],
+            "lat": 6.1668,
+            "lon": 102.2929,
+            "radius": 1500
+        },
+        {
+            "iata": "KUA",
+            "icao": "WMKD",
+            "name": "Sultan Haji Ahmad Shah Airport (Kuantan)",
+            "aliases": [
+                "Kuantan"
+            ],
+            "lat": 3.7753,
+            "lon": 103.209,
+            "radius": 1500
+        },
+        {
+            "iata": "SZB",
+            "icao": "WMSA",
+            "name": "Sultan Abdul Aziz Shah Airport (Subang)",
+            "aliases": [
+                "Subang"
+            ],
+            "lat": 3.1306,
+            "lon": 101.549,
+            "radius": 1800
+        },
+        {
+            "iata": "TGG",
+            "icao": "WMKN",
+            "name": "Sultan Mahmud Airport (Kuala Terengganu)",
+            "aliases": [
+                "Terengganu"
+            ],
+            "lat": 5.3826,
+            "lon": 103.103,
+            "radius": 1500
+        },
+        {
+            "iata": "HKG",
+            "icao": "VHHH",
+            "name": "Hong Kong International Airport",
+            "aliases": [
+                "Chek Lap Kok"
+            ],
+            "lat": 22.308,
+            "lon": 113.9185,
+            "radius": 3500,
+            "schedules": true
+        }
+    ]
 }
