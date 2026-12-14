@@ -1,0 +1,62 @@
+/* AirportEase design tokens
+   Extracted from the Figma "Route mode" frame (RoutePage.txt, 1280 px desktop).
+   Values are exactly what the frame uses; names are mine. */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap");
+
+:root {
+  /* ---- colours ---- */
+  --bg:            #090E1A;  /* page background; also text on accent */
+  --surface:       #101726;  /* cards: search panel, directory, map, flight cards */
+  --surface-2:     #152034;  /* switch track, swap button, chips, map land */
+  --surface-sel:   #182131;  /* selected flight card */
+  --input:         #0C1322;  /* inputs, comboboxes, collapsed groups */
+  --border:        #2B394F;
+  --text:          #F1F5F9;
+  --text-muted:    #A2AFC2;
+  --accent:        #F59E0B;  /* primary button, active switch, selected outline, aircraft */
+  --on-accent:     #090E1A;
+  --route:         #38BDF8;  /* route line, progress %, map outlines */
+  --status-ok:     #72E0AC;  /* On time / En route chip text */
+  --status-delay:  #C9B4FF;  /* Delayed / "Estimated" text */
+  /* TODO: --status-cancelled is not used in the Route frame; take it from the Board components frame */
+
+  /* ---- fonts ---- */
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* ---- radii ---- */
+  --r-chip: 6px;      /* status chips, small controls */
+  --r-control: 8px;   /* inputs, buttons, swap button */
+  --r-card-sm: 12px;  /* flight cards, map viewport */
+  --r-card: 16px;     /* panels */
+  --r-pill: 20px;     /* active switch segment */
+  --r-track: 24px;    /* switch track */
+
+  /* ---- spacing ---- */
+  --gap-xs: 6px;
+  --gap-sm: 8px;
+  --gap-md: 12px;
+  --gap-lg: 16px;
+  --gap-xl: 24px;
+  --page-pad: 24px 16px;
+  --panel-pad: 16px;
+  --content-max: 1184px;   /* width of every full-width card at 1280 px */
+  --control-h: 48px;       /* inputs, search button, swap button */
+  --switch-h: 42px;        /* switch track (36 px segments + 3 px padding) */
+}
+
+/* ---- type styles (Inter / JetBrains Mono as in Figma) ---- */
+.t-title   { font: 600 36px/44px var(--font-sans); letter-spacing: -1.2px; }
+.t-heading { font: 600 18px/24px var(--font-sans); }
+.t-body    { font: 500 13px/20px var(--font-sans); }
+.t-small   { font: 400 12px/16px var(--font-sans); }
+.t-small-m { font: 500 12px/16px var(--font-sans); }
+.t-chip    { font: 600 12px/18px var(--font-sans); }
+.t-label   { font: 500 12px/16px var(--font-mono); letter-spacing: 0.75px; }  /* ORIGIN, DESTINATION, ... */
+.t-time    { font: 500 13px/19px var(--font-mono); }                         /* 14:15 MYT */
+.t-time-lg { font: 500 16px/21px var(--font-mono); }
+.t-metric  { font: 500 18px/24px var(--font-mono); letter-spacing: -0.25px; }
+.t-temp    { font: 500 34px/39px var(--font-mono); letter-spacing: -1px; }
+.t-code    { font: 500 47px/49px var(--font-mono); letter-spacing: -2px; }   /* KUL / HND */
+.t-map     { font: 500 10px/13px var(--font-mono); letter-spacing: 1.15px; } /* map region labels */

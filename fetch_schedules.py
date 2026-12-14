@@ -1,28 +1,39 @@
-"""Fetch airport departure and arrival schedules from AeroDataBox (via RapidAPI).
+"""Fetch airport departure and arrival schedules from AeroDataBox (via RapidAPI),
+for several airports, one file each: data/schedules/<IATA>.json
 
-Includes flight times, delays, terminals, gates, and baggage claim belts.
+Which airports?  Those marked  "schedules": true  in airports.json, or the ones
+you name on the command line.
+
+Why several airports?  A route search such as KUL -> SIN only needs ONE of the two
+airports to be covered: KUL's departures list the destination, and SIN's arrivals
+list the origin. Cover your busiest airports and most routes become searchable.
 
 Usage:
-    export RAPIDAPI_KEY="your_api_key_here"   # or put it in aerodata.json
-    python fetch_schedules.py
+    python fetch_schedules.py                 airports flagged in airports.json
+    python fetch_schedules.py KUL SIN PEN     only these (IATA, ICAO or local name)
+    python fetch_schedules.py --force KUL     fetch even if the file is recent
 
-Without a key the script skips (AeroDataBox has no anonymous access) and
-leaves any existing data/schedules.json untouched.
-
-Saves output to data/schedules.json.
+Every airport costs at least one API call, and the free tier is small, so files
+younger than MIN_AGE_HOURS (default 20,
+so at most one refresh per day; 20 rather than 24 so a daily run is never skipped by a few minutes) are skipped unless you use --force.
 
 Environment overrides:
-    AIRPORT_ICAO   default WMKK (KLIA)
-    AIRPORT_IATA   optional, used to label the queried airport (e.g. KUL)
-    OUTPUT_PATH    default data/schedules.json
-    DEBUG_RAW=1    print the first raw departure item so you can check field names
-    ALLOW_INSECURE_SSL=1  skip certificate checks
+    RAPIDAPI_KEY / aerodata.json   your AeroDataBox key (no anonymous mode exists)
+    AIRPORTS_PATH                  default airports.json
+    SCHEDULES_OUT_DIR              default data/schedules
+    MIN_AGE_HOURS                  default 20
+    AIRPORT_ICAO                   used only if no airport is flagged or named
+    DEBUG_RAW=1                    print the first raw item of each airport
+    ALLOW_INSECURE_SSL=1           skip certificate checks
 """
 
+import argparse
 import json
 import os
+import re
 import ssl
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -30,12 +41,7 @@ from datetime import datetime, timezone
 
 
 def make_ssl_context() -> ssl.SSLContext:
-    """Build the SSL context.
-
-    Order: explicit opt-out -> OS certificate store via truststore (if installed)
-    -> default context plus certifi's bundle. Trusting the OS store as well lets
-    this work behind antivirus/proxies that re-sign HTTPS traffic.
-    """
+    """Opt-out -> OS certificate store (truststore) -> default + certifi."""
     if os.getenv("ALLOW_INSECURE_SSL") == "1":
         print("Warning: SSL verification disabled.", file=sys.stderr)
         return ssl._create_unverified_context()
@@ -57,7 +63,8 @@ def make_ssl_context() -> ssl.SSLContext:
 
 SSL_CONTEXT = make_ssl_context()
 
-# ---------- config ----------
+
+# ---------- API key ----------
 def load_api_key():
     """Return (key, searched_paths). Env var first, then aerodata.json.
 
@@ -97,25 +104,59 @@ def load_api_key():
 
 RAPIDAPI_KEY, KEY_SEARCHED = load_api_key()
 RAPIDAPI_HOST = "aerodatabox.p.rapidapi.com"
-AIRPORT_ICAO = os.getenv("AIRPORT_ICAO", "WMKK").upper()
-OUTPUT_FILE = os.getenv("OUTPUT_PATH", "data/schedules.json")
 
-ENDPOINT_URL = f"https://{RAPIDAPI_HOST}/flights/airports/icao/{AIRPORT_ICAO}"
+# ---------- config ----------
+REGISTRY_PATH = os.getenv("AIRPORTS_PATH", "airports.json")
+OUT_DIR = os.getenv("SCHEDULES_OUT_DIR", "data/schedules")
+MIN_AGE_HOURS = float(os.getenv("MIN_AGE_HOURS", "20"))
+FALLBACK_ICAO = os.getenv("AIRPORT_ICAO", "WMKK").upper()
+CALL_DELAY_SEC = 1.5
 
-# Small lookup so the queried airport can be shown as IATA, matching the other end.
-IATA_HINTS = {
-    "WMKK": "KUL", "WMKP": "PEN", "WMKL": "LGK", "WMKJ": "JHB", "WMSA": "SZB",
-    "WBKK": "BKI", "WBGG": "KCH", "WSSS": "SIN", "VTBS": "BKK", "VTBD": "DMK",
-    "VTSP": "HKT", "WIII": "CGK", "WADD": "DPS", "RPLL": "MNL", "RPVM": "CEB",
-    "VVNB": "HAN", "VVTS": "SGN", "VDPP": "PNH", "VLVT": "VTE", "VYYY": "RGN",
-    "WBSB": "BWN",
-}
-QUERIED_CODE = os.getenv("AIRPORT_IATA") or IATA_HINTS.get(AIRPORT_ICAO) or AIRPORT_ICAO
-QUERIED_CODES = {AIRPORT_ICAO, QUERIED_CODE}
+
+# ---------- airport registry ----------
+def norm(text: str) -> str:
+    return re.sub(r"[^A-Z0-9]", "", (text or "").upper())
+
+
+def load_registry() -> list:
+    try:
+        with open(REGISTRY_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data if isinstance(data, list) else data.get("airports", [])
+    except Exception as e:
+        print(f"Warning: could not read '{REGISTRY_PATH}' ({e}).", file=sys.stderr)
+        return []
+
+
+def find_airport(registry: list, code: str):
+    key = norm(code)
+    for ap in registry:
+        names = [ap.get("iata"), ap.get("icao")] + list(ap.get("aliases") or [])
+        if key in {norm(n) for n in names if n}:
+            return ap
+    return None
+
+
+def resolve_targets(registry: list, codes: list) -> list:
+    if codes:
+        targets = []
+        for code in codes:
+            ap = find_airport(registry, code)
+            if ap:
+                targets.append(ap)
+            else:
+                # unknown names are refused so a typo never spends an API call
+                print(f"'{code}' is not in {REGISTRY_PATH}; add it there first.", file=sys.stderr)
+        return targets
+    flagged = [a for a in registry if a.get("schedules")]
+    if flagged:
+        return flagged
+    ap = find_airport(registry, FALLBACK_ICAO)
+    return [ap or {"icao": FALLBACK_ICAO, "iata": FALLBACK_ICAO}]
 
 
 # ---------- API ----------
-def fetch_airport_fids(api_key: str):
+def fetch_airport_fids(icao: str, api_key: str):
     """Query AeroDataBox FIDS endpoint. Returns (json, quota_headers)."""
     params = {
         "direction": "Both",
@@ -125,14 +166,13 @@ def fetch_airport_fids(api_key: str):
         "withCargo": "false",
         "withPrivate": "false",
     }
-    url = f"{ENDPOINT_URL}?{urllib.parse.urlencode(params)}"
+    url = f"https://{RAPIDAPI_HOST}/flights/airports/icao/{icao}?{urllib.parse.urlencode(params)}"
 
     req = urllib.request.Request(url)
     req.add_header("X-RapidAPI-Key", api_key)
     req.add_header("X-RapidAPI-Host", RAPIDAPI_HOST)
     req.add_header("User-Agent", "Python-Airport-Fetcher/1.0")
 
-    print(f"Querying AeroDataBox API for airport '{AIRPORT_ICAO}'...")
     with urllib.request.urlopen(req, context=SSL_CONTEXT, timeout=20) as resp:
         quota = {k.lower(): v for k, v in resp.headers.items() if k.lower().startswith("x-ratelimit")}
         return json.load(resp), quota
@@ -168,15 +208,15 @@ def calculate_delay_minutes(scheduled, revised) -> int:
         return 0
 
 
-def airport_code(block) -> str:
+def airport_code(block):
     airport = (block or {}).get("airport") or {}
     return airport.get("iata") or airport.get("icao")
 
 
-def other_airport_code(block):
-    """Airport code of a block, but only if it is NOT the queried airport."""
+def other_airport_code(block, own_codes: set):
+    """Airport code of a block, but only if it is NOT the airport being queried."""
     code = airport_code(block)
-    return None if code in QUERIED_CODES else code
+    return None if code in own_codes else code
 
 
 def build_callsign(item: dict):
@@ -192,8 +232,12 @@ def build_callsign(item: dict):
     return number.replace(" ", "") or None
 
 
-def parse_schedule_items(raw_flights: list, flight_type: str) -> list:
-    """Format departure or arrival entries into structured dictionaries."""
+def parse_schedule_items(raw_flights: list, flight_type: str, own_code: str, own_codes: set) -> list:
+    """Format departure or arrival entries into structured dictionaries.
+
+    own_code / own_codes describe the airport that was queried, used when the API
+    only gives the OTHER end of the flight.
+    """
     parsed = []
     for item in raw_flights or []:
         callsign = build_callsign(item)
@@ -207,12 +251,12 @@ def parse_schedule_items(raw_flights: list, flight_type: str) -> list:
 
         if flight_type == "departure":
             side = dep or movement  # the side at the queried airport
-            origin = airport_code(dep) or QUERIED_CODE
-            destination = airport_code(arr) or other_airport_code(movement)
+            origin = airport_code(dep) or own_code
+            destination = airport_code(arr) or other_airport_code(movement, own_codes)
         else:
             side = arr or movement
-            origin = airport_code(dep) or other_airport_code(movement)
-            destination = airport_code(arr) or QUERIED_CODE
+            origin = airport_code(dep) or other_airport_code(movement, own_codes)
+            destination = airport_code(arr) or own_code
 
         scheduled_utc = pick_time(side, "scheduledTime")
         revised_utc = pick_time(side, "revisedTime", "actualTime", "predictedTime")
@@ -236,7 +280,7 @@ def parse_schedule_items(raw_flights: list, flight_type: str) -> list:
     return parsed
 
 
-def print_table(schedules: list, limit: int = 10) -> None:
+def print_table(schedules: list, limit: int = 5) -> None:
     header = f"{'Type':<5} {'Callsign':<9} {'Route':<11} {'Status':<11} {'Delay':<7} {'Gate':<6} {'Belt'}"
     print(header)
     print("-" * len(header))
@@ -253,7 +297,73 @@ def print_table(schedules: list, limit: int = 10) -> None:
         print(f"... and {len(schedules) - limit} more entries")
 
 
+# ---------- per-airport fetch ----------
+def is_fresh(path: str) -> bool:
+    if not os.path.exists(path):
+        return False
+    return (time.time() - os.path.getmtime(path)) / 3600 < MIN_AGE_HOURS
+
+
+def fetch_one(ap: dict, force: bool) -> str:
+    """Returns 'ok', 'skipped', 'failed' or 'quota' (stop the whole run)."""
+    icao = ap["icao"]
+    iata = ap.get("iata") or icao
+    path = os.path.join(OUT_DIR, f"{iata}.json")
+
+    if is_fresh(path) and not force:
+        print(f"{iata}: file is less than {MIN_AGE_HOURS:g} h old, skipping (use --force).")
+        return "skipped"
+
+    print(f"{iata}: querying AeroDataBox for '{icao}'...")
+    try:
+        raw, quota = fetch_airport_fids(icao, RAPIDAPI_KEY)
+    except urllib.error.HTTPError as e:
+        print(f"{iata}: HTTP Error {e.code}: {e.reason}", file=sys.stderr)
+        if e.code == 429:
+            print("Rate limit / monthly quota reached - stopping.", file=sys.stderr)
+            return "quota"
+        return "failed"
+    except (OSError, ValueError) as e:
+        print(f"{iata}: failed to fetch schedule data: {e}", file=sys.stderr)
+        return "failed"
+
+    if os.getenv("DEBUG_RAW") == "1":
+        sample = (raw.get("departures") or raw.get("arrivals") or [None])[0]
+        print("--- raw first item ---")
+        print(json.dumps(sample, indent=2))
+        print("--- end raw ---")
+
+    own_codes = {icao, iata}
+    departures = parse_schedule_items(raw.get("departures"), "departure", iata, own_codes)
+    arrivals = parse_schedule_items(raw.get("arrivals"), "arrival", iata, own_codes)
+    schedules = sorted(departures + arrivals, key=lambda s: s["scheduled_utc"] or "")
+
+    snapshot = {
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "airport": icao,
+        "iata": iata,
+        "total_departures": len(departures),
+        "total_arrivals": len(arrivals),
+        "quota": quota,
+        "schedules": schedules,
+    }
+    os.makedirs(os.path.dirname(path) or ".", exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(snapshot, f, separators=(",", ":"), ensure_ascii=False)
+
+    print(f"{iata}: saved {len(schedules)} entries ({len(departures)} dep / {len(arrivals)} arr) to '{path}'")
+    if quota:
+        print(f"{iata}: quota headers: {quota}")
+    print_table(schedules)
+    return "ok"
+
+
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("airports", nargs="*", help="IATA/ICAO/local name; default = flagged in airports.json")
+    parser.add_argument("--force", action="store_true", help="fetch even if the file is recent")
+    args = parser.parse_args()
+
     if not RAPIDAPI_KEY:
         # AeroDataBox has no anonymous mode, so skip instead of failing.
         print("No AeroDataBox key found - skipping schedules (no anonymous access exists).")
@@ -262,52 +372,29 @@ def main() -> int:
             for p in KEY_SEARCHED:
                 print(f"  {p}", file=sys.stderr)
         print("Or set the RAPIDAPI_KEY environment variable.", file=sys.stderr)
-        if os.path.exists(OUTPUT_FILE):
-            print(f"Keeping existing '{OUTPUT_FILE}'.")
-        else:
-            print("No schedules file written; the site will show live flights only.")
+        print(f"Keeping any existing files in '{OUT_DIR}'.")
         return 0
 
-    try:
-        raw_data, quota = fetch_airport_fids(RAPIDAPI_KEY)
-    except urllib.error.HTTPError as e:
-        print(f"HTTP Error {e.code}: {e.reason}", file=sys.stderr)
-        if e.code == 429:
-            print("Rate limit / monthly quota reached.", file=sys.stderr)
-        return 1
-    except (OSError, ValueError) as e:
-        print(f"Failed to fetch schedule data: {e}", file=sys.stderr)
+    registry = load_registry()
+    targets = resolve_targets(registry, args.airports)
+    if not targets:
+        print("Nothing to fetch.", file=sys.stderr)
         return 1
 
-    if os.getenv("DEBUG_RAW") == "1":
-        sample = (raw_data.get("departures") or raw_data.get("arrivals") or [None])[0]
-        print("--- raw first item ---")
-        print(json.dumps(sample, indent=2))
-        print("--- end raw ---")
+    print(f"Airports: {', '.join(t.get('iata') or t['icao'] for t in targets)}")
+    results = []
+    for i, ap in enumerate(targets):
+        if i > 0 and results and results[-1] == "ok":
+            time.sleep(CALL_DELAY_SEC)
+        status = fetch_one(ap, args.force)
+        results.append(status)
+        print()
+        if status == "quota":
+            break
 
-    departures = parse_schedule_items(raw_data.get("departures"), "departure")
-    arrivals = parse_schedule_items(raw_data.get("arrivals"), "arrival")
-    all_schedules = sorted(departures + arrivals, key=lambda s: s["scheduled_utc"] or "")
-
-    snapshot = {
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "airport": AIRPORT_ICAO,
-        "total_departures": len(departures),
-        "total_arrivals": len(arrivals),
-        "quota": quota,
-        "schedules": all_schedules,
-    }
-
-    os.makedirs(os.path.dirname(OUTPUT_FILE) or ".", exist_ok=True)
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        json.dump(snapshot, f, separators=(",", ":"), ensure_ascii=False)
-
-    print(f"Saved {len(all_schedules)} schedule entries to '{OUTPUT_FILE}'")
-    if quota:
-        print(f"Quota headers: {quota}")
-    print()
-    print_table(all_schedules)
-    return 0
+    ok = results.count("ok")
+    print(f"Done: {ok} fetched, {results.count('skipped')} skipped, {results.count('failed')} failed.")
+    return 1 if "failed" in results or "quota" in results else 0
 
 
 if __name__ == "__main__":

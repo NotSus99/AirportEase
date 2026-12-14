@@ -62,10 +62,10 @@ STATES_URL = "https://opensky-network.org/api/states/all"
 
 # Bounding box (degrees). Default covers the KLIA (WMKK) area.
 BBOX = {
-    "lamin": os.getenv("LAMIN", "2.4000"),
-    "lomin": os.getenv("LOMIN", "101.4000"),
-    "lamax": os.getenv("LAMAX", "3.1000"),
-    "lomax": os.getenv("LOMAX", "102.0000"),
+    "lamin": os.getenv("LAMIN", "-11.0000"),
+    "lomin": os.getenv("LOMIN", "28.5000"),
+    "lamax": os.getenv("LAMAX", "92.0000"),
+    "lomax": os.getenv("LOMAX", "141.0000"),
 }
 
 OUTPUT_PATH = os.getenv("OUTPUT_PATH", "data/flights.json")
