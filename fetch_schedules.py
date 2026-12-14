@@ -106,7 +106,7 @@ RAPIDAPI_KEY, KEY_SEARCHED = load_api_key()
 RAPIDAPI_HOST = "aerodatabox.p.rapidapi.com"
 
 # ---------- config ----------
-REGISTRY_PATH = os.getenv("AIRPORTS_PATH", "airports.json")
+REGISTRY_PATH = os.getenv("AIRPORTS_PATH", "data/airports.json")
 OUT_DIR = os.getenv("SCHEDULES_OUT_DIR", "data/schedules")
 MIN_AGE_HOURS = float(os.getenv("MIN_AGE_HOURS", "20"))
 FALLBACK_ICAO = os.getenv("AIRPORT_ICAO", "WMKK").upper()

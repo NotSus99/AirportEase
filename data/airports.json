@@ -80,8 +80,7 @@
             "aliases": [],
             "lat": 4.9442,
             "lon": 114.9283,
-            "radius": 2000,
-            "schedules": true
+            "radius": 2000
         },
         {
             "iata": "BKK",
@@ -100,7 +99,8 @@
             "aliases": [],
             "lat": 13.9126,
             "lon": 100.6067,
-            "radius": 2500
+            "radius": 2500,
+            "schedules": true
         },
         {
             "iata": "HKT",
@@ -118,7 +118,8 @@
             "aliases": [],
             "lat": -6.1256,
             "lon": 106.6559,
-            "radius": 3500
+            "radius": 3500,
+            "schedules": true
         },
         {
             "iata": "DPS",
@@ -127,7 +128,8 @@
             "aliases": [],
             "lat": -8.7482,
             "lon": 115.1675,
-            "radius": 2500
+            "radius": 2500,
+            "schedules": true
         },
         {
             "iata": "MNL",
@@ -155,7 +157,8 @@
             "aliases": [],
             "lat": 10.8188,
             "lon": 106.652,
-            "radius": 2500
+            "radius": 2500,
+            "schedules": true
         },
         {
             "iata": "HAN",
@@ -164,7 +167,8 @@
             "aliases": [],
             "lat": 21.2212,
             "lon": 105.8072,
-            "radius": 2500
+            "radius": 2500,
+            "schedules": true
         },
         {
             "iata": "PNH",
@@ -182,7 +186,8 @@
             "aliases": [],
             "lat": 16.9073,
             "lon": 96.1332,
-            "radius": 2000
+            "radius": 2000,
+            "schedules": true
         },
         {
             "iata": "VTE",
@@ -224,7 +229,8 @@
             ],
             "lat": 3.1306,
             "lon": 101.549,
-            "radius": 1800
+            "radius": 1800,
+            "schedules": true
         },
         {
             "iata": "TGG",
@@ -248,6 +254,212 @@
             "lon": 113.9185,
             "radius": 3500,
             "schedules": true
+        },
+        {
+            "iata": "PQC",
+            "icao": "VVPQ",
+            "name": "Phu Quoc International Airport",
+            "aliases": [],
+            "lat": 10.1703,
+            "lon": 103.9938,
+            "radius": 3000
+        },
+        {
+            "iata": "ICN",
+            "icao": "RKSI",
+            "name": "Incheon International Airport",
+            "aliases": [
+                "Seoul Incheon"
+            ],
+            "lat": 37.4691,
+            "lon": 126.451,
+            "radius": 4500,
+            "schedules": true
+        },
+        {
+            "iata": "NRT",
+            "icao": "RJAA",
+            "name": "Narita International Airport",
+            "aliases": [
+                "Tokyo Narita"
+            ],
+            "lat": 35.7686,
+            "lon": 140.3887,
+            "radius": 4000,
+            "schedules": true
+        },
+        {
+            "iata": "KIX",
+            "icao": "RJBB",
+            "name": "Kansai International Airport",
+            "aliases": [
+                "Osaka Kansai"
+            ],
+            "lat": 34.4273,
+            "lon": 135.244,
+            "radius": 3500,
+            "schedules": true
+        },
+        {
+            "iata": "HND",
+            "icao": "RJTT",
+            "name": "Tokyo Haneda International Airport",
+            "aliases": [
+                "Tokyo International Airport",
+                "Haneda"
+            ],
+            "lat": 35.5522,
+            "lon": 139.7797,
+            "radius": 3500,
+            "schedules": true
+        },
+        {
+            "iata": "PVG",
+            "icao": "ZSPD",
+            "name": "Shanghai Pudong International Airport",
+            "aliases": [
+                "Shanghai Pudong"
+            ],
+            "lat": 31.1434,
+            "lon": 121.805,
+            "radius": 4500,
+            "schedules": true
+        },
+        {
+            "iata": "SZX",
+            "icao": "ZGSZ",
+            "name": "Shenzhen Bao'an International Airport",
+            "aliases": [
+                "Shenzhen Bao'an"
+            ],
+            "lat": 22.6393,
+            "lon": 113.8107,
+            "radius": 3500,
+            "schedules": true
+        },
+        {
+            "iata": "TPE",
+            "icao": "RCTP",
+            "name": "Taiwan Taoyuan International Airport",
+            "aliases": [
+                "Taipei Taoyuan",
+                "CKS Airport"
+            ],
+            "lat": 25.0777,
+            "lon": 121.233,
+            "radius": 4000,
+            "schedules": true
+        },
+        {
+            "iata": "KMG",
+            "icao": "ZPPP",
+            "name": "Kunming Changshui International Airport",
+            "aliases": [
+                "Kunming Changshui"
+            ],
+            "lat": 25.1019,
+            "lon": 102.9292,
+            "radius": 4000,
+            "schedules": true
+        },
+        {
+            "iata": "DAD",
+            "icao": "VVDN",
+            "name": "Da Nang International Airport",
+            "aliases": [],
+            "lat": 16.0439,
+            "lon": 108.1994,
+            "radius": 3000
+        },
+        {
+            "iata": "KNO",
+            "icao": "WIMM",
+            "name": "Kualanamu International Airport",
+            "aliases": [
+                "Medan Kualanamu"
+            ],
+            "lat": 3.6422,
+            "lon": 98.8853,
+            "radius": 3500
+        },
+        {
+            "iata": "CAN",
+            "icao": "ZGGG",
+            "name": "Guangzhou Baiyun International Airport",
+            "aliases": [
+                "Guangzhou Baiyun",
+                "Canton"
+            ],
+            "lat": 23.3924,
+            "lon": 113.299,
+            "radius": 4500,
+            "schedules": true
+        },
+        {
+            "iata": "XMN",
+            "icao": "ZSAM",
+            "name": "Xiamen Gaoqi International Airport",
+            "aliases": [
+                "Xiamen Gaoqi"
+            ],
+            "lat": 24.5442,
+            "lon": 118.1278,
+            "radius": 3000
+        },
+        {
+            "iata": "HDY",
+            "icao": "VTSS",
+            "name": "Hat Yai International Airport",
+            "aliases": [],
+            "lat": 6.9331,
+            "lon": 100.3928,
+            "radius": 3000
+        },
+        {
+            "iata": "BTH",
+            "icao": "WIDD",
+            "name": "Hang Nadim International Airport",
+            "aliases": [
+                "Batam Hang Nadim"
+            ],
+            "lat": 1.1208,
+            "lon": 104.1186,
+            "radius": 3000
+        },
+        {
+            "iata": "TWU",
+            "icao": "WBKW",
+            "name": "Tawau Airport",
+            "aliases": [
+                "Lapangan Terbang Tawau"
+            ],
+            "lat": 4.3134,
+            "lon": 118.1215,
+            "radius": 2500
+        },
+        {
+            "iata": "CMB",
+            "icao": "VCBI",
+            "name": "Bandaranaike International Airport",
+            "aliases": [
+                "Colombo Bandaranaike",
+                "Katunayake"
+            ],
+            "lat": 7.1808,
+            "lon": 79.8841,
+            "radius": 3500
+        },
+        {
+            "iata": "KTI",
+            "icao": "VDTI",
+            "name": "Techo International Airport",
+            "aliases": [
+                "Phnom Penh Techo",
+                "Techo Takhmao"
+            ],
+            "lat": 11.36,
+            "lon": 104.9213,
+            "radius": 4000
         }
     ]
 }

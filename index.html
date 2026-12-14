@@ -865,7 +865,7 @@
         }
 
         async function init() {
-            const [live, fb, reg, legacy] = await Promise.all([load("data/enriched_flights.json"), load("data/flights.json"), load("airports.json"), load("data/schedules.json")]);
+            const [live, fb, reg, legacy] = await Promise.all([load("data/enriched_flights.json"), load("data/flights.json"), load("data/airports.json"), load("data/schedules.json")]);
             AP = Array.isArray(reg) ? reg : ((reg && reg.airports) || []);
             const files = (await Promise.all(AP.filter(a => a.schedules).map(a => load("data/schedules/" + a.iata + ".json")))).filter(Boolean);
             if (legacy) files.push(legacy);
