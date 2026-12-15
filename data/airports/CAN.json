@@ -1,0 +1,194 @@
+{
+    "iata": "CAN",
+    "icao": "ZGGG",
+    "name": "Guangzhou Baiyun International Airport",
+    "total_count": 21,
+    "services": [
+        {
+            "id": "n_can_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 23.3895,
+            "lon": 113.2988
+        },
+        {
+            "id": "n_can_term_02",
+            "name": "Terminal 2",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 23.3962,
+            "lon": 113.3016
+        },
+        {
+            "id": "n_can_gate_01",
+            "name": "Terminal 1 Gates (A101-A133, B201-B235)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 23.3895,
+            "lon": 113.2988,
+            "level": "2"
+        },
+        {
+            "id": "n_can_gate_02",
+            "name": "Terminal 2 Gates (A51-A72, B51-B72)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 23.3962,
+            "lon": 113.3016,
+            "level": "2"
+        },
+        {
+            "id": "n_can_atm_01",
+            "name": "Bank of China & ICBC ATMs (T2)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 23.396,
+            "lon": 113.3017,
+            "level": "1"
+        },
+        {
+            "id": "n_can_fx_01",
+            "name": "Travelex Currency Exchange (T2)",
+            "category": "bureau_de_change",
+            "opening_hours": "06:30-23:30",
+            "lat": 23.3963,
+            "lon": 113.3015,
+            "level": "3"
+        },
+        {
+            "id": "n_can_cafe_01",
+            "name": "Starbucks Coffee (T2 Departures)",
+            "category": "cafe",
+            "opening_hours": "06:00-23:00",
+            "lat": 23.3964,
+            "lon": 113.3016,
+            "level": "3"
+        },
+        {
+            "id": "n_can_ff_01",
+            "name": "McDonald's (T2)",
+            "category": "fast_food",
+            "opening_hours": "24/7",
+            "lat": 23.3961,
+            "lon": 113.3018,
+            "level": "1"
+        },
+        {
+            "id": "n_can_rest_01",
+            "name": "Tao Tao Ju Cantonese Dining (T2)",
+            "category": "restaurant",
+            "opening_hours": "07:00-22:30",
+            "lat": 23.3965,
+            "lon": 113.3017,
+            "level": "3"
+        },
+        {
+            "id": "n_can_shop_01",
+            "name": "China Duty Free (T2 International)",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-00:30",
+            "lat": 23.3966,
+            "lon": 113.3019,
+            "level": "2"
+        },
+        {
+            "id": "n_can_conv_01",
+            "name": "7-Eleven (T2 Arrivals)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 23.3959,
+            "lon": 113.3016,
+            "level": "1"
+        },
+        {
+            "id": "n_can_bus_01",
+            "name": "Baiyun Airport Express Bus Center",
+            "category": "bus_station",
+            "opening_hours": "06:00-01:30",
+            "lat": 23.3956,
+            "lon": 113.3015,
+            "level": "1"
+        },
+        {
+            "id": "n_can_park_01",
+            "name": "P1-P8 Parking Garages",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 23.3925,
+            "lon": 113.3
+        },
+        {
+            "id": "n_can_lounge_01",
+            "name": "China Southern Airlines Sky Pearl VIP Lounge (T2 Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:30-23:30",
+            "lat": 23.3962,
+            "lon": 113.3015,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_02",
+            "name": "China Southern Airlines Sky Pearl VIP Lounge (T2 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-01:00",
+            "lat": 23.3965,
+            "lon": 113.3018,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_03",
+            "name": "Air China First & Business Class Lounge (T1)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 23.3898,
+            "lon": 113.2991,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_04",
+            "name": "China Eastern Airlines Lounge (T1)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 23.3892,
+            "lon": 113.2985,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_05",
+            "name": "Hainan Airlines Haiyue Wing Lounge (T1)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 23.389,
+            "lon": 113.2982,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_06",
+            "name": "Easy Boarding VIP Lounge (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-23:00",
+            "lat": 23.3896,
+            "lon": 113.299,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_07",
+            "name": "Premium Lounge (T1 International)",
+            "category": "lounge",
+            "opening_hours": "06:30-01:00",
+            "lat": 23.3899,
+            "lon": 113.2994,
+            "level": "3"
+        },
+        {
+            "id": "n_can_lounge_08",
+            "name": "Guangzhou Baiyun Airport VIP Lounge (T2)",
+            "category": "lounge",
+            "opening_hours": "06:00-00:00",
+            "lat": 23.396,
+            "lon": 113.3014,
+            "level": "3"
+        }
+    ]
+}

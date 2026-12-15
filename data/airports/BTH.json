@@ -1,0 +1,96 @@
+{
+    "iata": "BTH",
+    "icao": "WIDD",
+    "name": "Hang Nadim International Airport",
+    "total_count": 10,
+    "services": [
+        {
+            "id": "n_bth_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "04:30-22:00",
+            "lat": 1.121,
+            "lon": 104.1188
+        },
+        {
+            "id": "n_bth_gate_01",
+            "name": "Departure Gates A1-A8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 1.1213,
+            "lon": 104.1184,
+            "level": "2"
+        },
+        {
+            "id": "n_bth_atm_01",
+            "name": "Bank Mandiri & BCA ATM Center",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 1.1209,
+            "lon": 104.1189,
+            "level": "1"
+        },
+        {
+            "id": "n_bth_fx_01",
+            "name": "BNI Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "06:00-20:00",
+            "lat": 1.121,
+            "lon": 104.119,
+            "level": "1"
+        },
+        {
+            "id": "n_bth_cafe_01",
+            "name": "Starbucks Coffee",
+            "category": "cafe",
+            "opening_hours": "05:30-21:00",
+            "lat": 1.1211,
+            "lon": 104.1187,
+            "level": "1"
+        },
+        {
+            "id": "n_bth_ff_01",
+            "name": "A&W Restaurant",
+            "category": "fast_food",
+            "opening_hours": "06:00-21:00",
+            "lat": 1.1208,
+            "lon": 104.1188,
+            "level": "1"
+        },
+        {
+            "id": "n_bth_conv_01",
+            "name": "Indomaret Point",
+            "category": "shop:convenience",
+            "opening_hours": "05:00-22:00",
+            "lat": 1.1209,
+            "lon": 104.1191,
+            "level": "1"
+        },
+        {
+            "id": "n_bth_taxi_01",
+            "name": "Hang Nadim Official Taxi Desk",
+            "category": "taxi",
+            "opening_hours": "05:00-22:00",
+            "lat": 1.1207,
+            "lon": 104.1192,
+            "level": "1"
+        },
+        {
+            "id": "n_bth_park_01",
+            "name": "Hang Nadim Airport Parking",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 1.1202,
+            "lon": 104.1195
+        },
+        {
+            "id": "n_bth_lounge_01",
+            "name": "Blue Sky Premier Lounge",
+            "category": "lounge",
+            "opening_hours": "04:30-20:00",
+            "lat": 1.1211,
+            "lon": 104.1186,
+            "level": "2"
+        }
+    ]
+}

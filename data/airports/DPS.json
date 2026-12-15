@@ -1,0 +1,176 @@
+{
+    "iata": "DPS",
+    "icao": "WADD",
+    "name": "I Gusti Ngurah Rai International Airport",
+    "total_count": 19,
+    "services": [
+        {
+            "id": "n_dps_term_01",
+            "name": "International Terminal",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": -8.7465,
+            "lon": 115.1665
+        },
+        {
+            "id": "n_dps_term_02",
+            "name": "Domestic Terminal",
+            "category": "terminal",
+            "opening_hours": "05:00-23:30",
+            "lat": -8.7492,
+            "lon": 115.168
+        },
+        {
+            "id": "n_dps_gate_01",
+            "name": "International Gates (1-10)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": -8.7464,
+            "lon": 115.1662,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_gate_02",
+            "name": "Domestic Gates (1-8)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": -8.7493,
+            "lon": 115.1678,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_atm_01",
+            "name": "BCA, Mandiri & BNI ATMs (International)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": -8.7468,
+            "lon": 115.1667,
+            "level": "1"
+        },
+        {
+            "id": "n_dps_fx_01",
+            "name": "Bank Mandiri Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "24/7",
+            "lat": -8.7467,
+            "lon": 115.1668,
+            "level": "1"
+        },
+        {
+            "id": "n_dps_cafe_01",
+            "name": "Starbucks Coffee (International)",
+            "category": "cafe",
+            "opening_hours": "24/7",
+            "lat": -8.7465,
+            "lon": 115.1664,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_rest_01",
+            "name": "Made's Warung (International)",
+            "category": "restaurant",
+            "opening_hours": "06:00-23:30",
+            "lat": -8.7466,
+            "lon": 115.1663,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_shop_01",
+            "name": "Dufry Bali Duty Free",
+            "category": "shop:department_store",
+            "opening_hours": "24/7",
+            "lat": -8.7464,
+            "lon": 115.1665,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_conv_01",
+            "name": "Circle K (Arrivals)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": -8.7469,
+            "lon": 115.1668,
+            "level": "1"
+        },
+        {
+            "id": "n_dps_sim_01",
+            "name": "Telkomsel & XL Tourist SIM Counters",
+            "category": "shop:telecommunication",
+            "opening_hours": "24/7",
+            "lat": -8.7468,
+            "lon": 115.1669,
+            "level": "1"
+        },
+        {
+            "id": "n_dps_taxi_01",
+            "name": "Ngurah Rai Official Taxi & Grab Lounge",
+            "category": "taxi",
+            "opening_hours": "24/7",
+            "lat": -8.747,
+            "lon": 115.167,
+            "level": "1"
+        },
+        {
+            "id": "n_dps_park_01",
+            "name": "Multi-Level Car Park (International)",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": -8.746,
+            "lon": 115.1675
+        },
+        {
+            "id": "n_dps_lounge_01",
+            "name": "Concordia Lounge (International)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": -8.7465,
+            "lon": 115.1665,
+            "level": "3"
+        },
+        {
+            "id": "n_dps_lounge_02",
+            "name": "Concordia Lounge (Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:00-23:00",
+            "lat": -8.7492,
+            "lon": 115.168,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_lounge_03",
+            "name": "Tujuwan Lounge (International)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": -8.7466,
+            "lon": 115.1664,
+            "level": "3"
+        },
+        {
+            "id": "n_dps_lounge_04",
+            "name": "Garuda Indonesia Executive Lounge (Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:00-22:30",
+            "lat": -8.7494,
+            "lon": 115.1681,
+            "level": "2"
+        },
+        {
+            "id": "n_dps_lounge_05",
+            "name": "Garuda Indonesia Executive Lounge (International)",
+            "category": "lounge",
+            "opening_hours": "06:00-01:00",
+            "lat": -8.7464,
+            "lon": 115.1666,
+            "level": "3"
+        },
+        {
+            "id": "n_dps_lounge_06",
+            "name": "Premier Lounge (International)",
+            "category": "lounge",
+            "opening_hours": "06:00-02:00",
+            "lat": -8.7467,
+            "lon": 115.1663,
+            "level": "3"
+        }
+    ]
+}

@@ -1,0 +1,346 @@
+{
+    "iata": "BKK",
+    "icao": "VTBS",
+    "name": "Suvarnabhumi Airport",
+    "total_count": 38,
+    "services": [
+        {
+            "id": "n_bkk_term_01",
+            "name": "Main Terminal Building",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 13.6928,
+            "lon": 100.7501
+        },
+        {
+            "id": "n_bkk_term_02",
+            "name": "Satellite 1 Terminal (SAT-1)",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 13.6815,
+            "lon": 100.7492
+        },
+        {
+            "id": "n_bkk_gate_01",
+            "name": "Concourse A & B Gates (Domestic)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 13.6908,
+            "lon": 100.7485,
+            "level": "2"
+        },
+        {
+            "id": "n_bkk_gate_02",
+            "name": "Concourse C-G Gates (International)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 13.6935,
+            "lon": 100.751,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_gate_03",
+            "name": "SAT-1 Gates (S101-S128)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 13.6815,
+            "lon": 100.7492,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_atm_01",
+            "name": "Kasikornbank & SCB ATM Hub (Level 2)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 13.6926,
+            "lon": 100.75,
+            "level": "2"
+        },
+        {
+            "id": "n_bkk_fx_01",
+            "name": "SuperRich Currency Exchange (Rail Link B1)",
+            "category": "bureau_de_change",
+            "opening_hours": "05:30-23:30",
+            "lat": 13.6927,
+            "lon": 100.7502,
+            "level": "B"
+        },
+        {
+            "id": "n_bkk_cafe_01",
+            "name": "Starbucks Coffee (Concourse D)",
+            "category": "cafe",
+            "opening_hours": "24/7",
+            "lat": 13.693,
+            "lon": 100.7501,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_rest_01",
+            "name": "Magic Food Point (Level 1)",
+            "category": "food_court",
+            "opening_hours": "24/7",
+            "lat": 13.6921,
+            "lon": 100.7496,
+            "level": "1"
+        },
+        {
+            "id": "n_bkk_ff_01",
+            "name": "Burger King (Concourse D)",
+            "category": "fast_food",
+            "opening_hours": "24/7",
+            "lat": 13.6932,
+            "lon": 100.7503,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_shop_01",
+            "name": "King Power Duty Free Central",
+            "category": "shop:department_store",
+            "opening_hours": "24/7",
+            "lat": 13.6931,
+            "lon": 100.7502,
+            "level": "4"
+        },
+        {
+            "id": "n_bkk_conv_01",
+            "name": "7-Eleven (Level 2 Arrivals)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 13.6925,
+            "lon": 100.7499,
+            "level": "2"
+        },
+        {
+            "id": "n_bkk_pharm_01",
+            "name": "Boots Pharmacy (Level 4)",
+            "category": "pharmacy",
+            "opening_hours": "24/7",
+            "lat": 13.6929,
+            "lon": 100.75,
+            "level": "4"
+        },
+        {
+            "id": "n_bkk_sim_01",
+            "name": "AIS, DTAC & TrueMove Tourist SIM Counters",
+            "category": "shop:telecommunication",
+            "opening_hours": "24/7",
+            "lat": 13.6924,
+            "lon": 100.7498,
+            "level": "2"
+        },
+        {
+            "id": "n_bkk_taxi_01",
+            "name": "Public Taxi Stand (Level 1 Gate 4)",
+            "category": "taxi",
+            "opening_hours": "24/7",
+            "lat": 13.692,
+            "lon": 100.7497,
+            "level": "1"
+        },
+        {
+            "id": "n_bkk_park_01",
+            "name": "BKK Parking Zones 1-4",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 13.6915,
+            "lon": 100.7515
+        },
+        {
+            "id": "n_bkk_lounge_01",
+            "name": "Thai Airways Royal First Lounge (Concourse D)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6931,
+            "lon": 100.7501,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_02",
+            "name": "Thai Airways Royal Orchid Lounge (Concourse D)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6933,
+            "lon": 100.7504,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_03",
+            "name": "Thai Airways Royal Silk Lounge (Concourse E)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6938,
+            "lon": 100.7518,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_04",
+            "name": "Miracle First Class Lounge (Concourse A)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6908,
+            "lon": 100.7485,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_05",
+            "name": "Miracle Lounge (Concourse C)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6922,
+            "lon": 100.7479,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_06",
+            "name": "Miracle Business Class Lounge (Concourse D)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6929,
+            "lon": 100.7498,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_07",
+            "name": "Miracle First Class Lounge (Concourse D)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.693,
+            "lon": 100.7499,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_08",
+            "name": "Miracle Lounge (Concourse F)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6945,
+            "lon": 100.7525,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_09",
+            "name": "Miracle First & Business Lounge (Concourse G)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6952,
+            "lon": 100.7531,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_10",
+            "name": "Miracle Lounge (SAT-1)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6815,
+            "lon": 100.7492
+        },
+        {
+            "id": "n_bkk_lounge_11",
+            "name": "Miracle Lounge (Domestic Concourse D)",
+            "category": "lounge",
+            "opening_hours": "05:00-22:00",
+            "lat": 13.6925,
+            "lon": 100.7495,
+            "level": "2"
+        },
+        {
+            "id": "n_bkk_lounge_12",
+            "name": "The Coral Cosmo Lounge (Gate C1)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.692,
+            "lon": 100.7481,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_13",
+            "name": "The Coral Finest Business Class Lounge (Gate D)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 13.6928,
+            "lon": 100.7502,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_14",
+            "name": "The Coral Domestic Departure Lounge (Concourse A)",
+            "category": "lounge",
+            "opening_hours": "05:00-22:00",
+            "lat": 13.6905,
+            "lon": 100.7488,
+            "level": "2"
+        },
+        {
+            "id": "n_bkk_lounge_15",
+            "name": "Singapore Airlines SilverKris Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6932,
+            "lon": 100.7506,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_16",
+            "name": "Cathay Pacific First and Business Class Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.695,
+            "lon": 100.7529,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_17",
+            "name": "JAL Sakura Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6934,
+            "lon": 100.7508,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_18",
+            "name": "EVA Air Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6946,
+            "lon": 100.7523,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_19",
+            "name": "The Emirates Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6954,
+            "lon": 100.7533,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_20",
+            "name": "Qatar Airways Bangkok Premium Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6935,
+            "lon": 100.751,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_21",
+            "name": "Turkish Airlines Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6936,
+            "lon": 100.7512,
+            "level": "3"
+        },
+        {
+            "id": "n_bkk_lounge_22",
+            "name": "Air France-KLM Sky Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 13.6948,
+            "lon": 100.7526,
+            "level": "3"
+        }
+    ]
+}

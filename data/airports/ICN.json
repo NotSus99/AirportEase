@@ -1,0 +1,265 @@
+{
+    "iata": "ICN",
+    "icao": "RKSI",
+    "name": "Incheon International Airport",
+    "total_count": 29,
+    "services": [
+        {
+            "id": "n_icn_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 37.4495,
+            "lon": 126.4512
+        },
+        {
+            "id": "n_icn_term_02",
+            "name": "Terminal 2",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 37.4685,
+            "lon": 126.4342
+        },
+        {
+            "id": "n_icn_term_03",
+            "name": "Concourse (Gates 101-132)",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 37.4565,
+            "lon": 126.4455
+        },
+        {
+            "id": "n_icn_gate_01",
+            "name": "Terminal 1 Gates (1-50)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 37.4495,
+            "lon": 126.4512,
+            "level": "3"
+        },
+        {
+            "id": "n_icn_gate_02",
+            "name": "Terminal 2 Gates (230-270)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 37.4685,
+            "lon": 126.4342,
+            "level": "3"
+        },
+        {
+            "id": "n_icn_atm_01",
+            "name": "KB Kookmin & Woori Bank ATMs (T1)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 37.4492,
+            "lon": 126.4515,
+            "level": "1"
+        },
+        {
+            "id": "n_icn_fx_01",
+            "name": "Shinhan Bank Currency Exchange (T2)",
+            "category": "bureau_de_change",
+            "opening_hours": "06:00-23:00",
+            "lat": 37.4683,
+            "lon": 126.4344,
+            "level": "1"
+        },
+        {
+            "id": "n_icn_cafe_01",
+            "name": "Paris Baguette Cafe (T1)",
+            "category": "cafe",
+            "opening_hours": "24/7",
+            "lat": 37.4496,
+            "lon": 126.4514,
+            "level": "3"
+        },
+        {
+            "id": "n_icn_rest_01",
+            "name": "Korean Traditional Food Court (T1)",
+            "category": "food_court",
+            "opening_hours": "06:30-22:00",
+            "lat": 37.4499,
+            "lon": 126.4516,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_shop_01",
+            "name": "Shinsegae & Lotte Duty Free (T1 & T2)",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-23:30",
+            "lat": 37.4497,
+            "lon": 126.4513,
+            "level": "3"
+        },
+        {
+            "id": "n_icn_conv_01",
+            "name": "CU Convenience Store (T1 & T2)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 37.4493,
+            "lon": 126.4516,
+            "level": "1"
+        },
+        {
+            "id": "n_icn_pharm_01",
+            "name": "W-Store Pharmacy (T1)",
+            "category": "pharmacy",
+            "opening_hours": "06:30-22:00",
+            "lat": 37.4495,
+            "lon": 126.4517,
+            "level": "3"
+        },
+        {
+            "id": "n_icn_sim_01",
+            "name": "SK Telecom, KT & LG U+ Roaming/SIM Booths",
+            "category": "shop:telecommunication",
+            "opening_hours": "06:00-22:00",
+            "lat": 37.4491,
+            "lon": 126.4515,
+            "level": "1"
+        },
+        {
+            "id": "n_icn_bus_01",
+            "name": "Incheon Airport Limousine Bus Terminal",
+            "category": "bus_station",
+            "opening_hours": "05:00-23:30",
+            "lat": 37.4488,
+            "lon": 126.4518,
+            "level": "1"
+        },
+        {
+            "id": "n_icn_park_01",
+            "name": "T1 & T2 Short/Long-Term Parking",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 37.4475,
+            "lon": 126.4525
+        },
+        {
+            "id": "n_icn_lounge_01",
+            "name": "Korean Air Prestige Lounge East (T2)",
+            "category": "lounge",
+            "opening_hours": "04:00-00:00",
+            "lat": 37.469,
+            "lon": 126.4352,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_02",
+            "name": "Korean Air Prestige Lounge West (T2)",
+            "category": "lounge",
+            "opening_hours": "06:30-22:30",
+            "lat": 37.468,
+            "lon": 126.4332,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_03",
+            "name": "Korean Air First Class Lounge (T2)",
+            "category": "lounge",
+            "opening_hours": "06:30-22:30",
+            "lat": 37.4689,
+            "lon": 126.435,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_04",
+            "name": "Korean Air Miler Club Lounge (T2)",
+            "category": "lounge",
+            "opening_hours": "06:30-22:30",
+            "lat": 37.4691,
+            "lon": 126.4351,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_05",
+            "name": "Asiana Business Lounge Central (T1)",
+            "category": "lounge",
+            "opening_hours": "05:00-00:30",
+            "lat": 37.4498,
+            "lon": 126.4518,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_06",
+            "name": "Asiana Business Lounge East (T1)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:00",
+            "lat": 37.451,
+            "lon": 126.4545,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_07",
+            "name": "Singapore Airlines SilverKris Lounge (T1)",
+            "category": "lounge",
+            "opening_hours": "06:30-23:15",
+            "lat": 37.4502,
+            "lon": 126.4525,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_08",
+            "name": "oneworld Lounge (T1)",
+            "category": "lounge",
+            "opening_hours": "07:30-23:45",
+            "lat": 37.4501,
+            "lon": 126.4523,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_09",
+            "name": "Sky Hub Lounge East (T1 Gate 11)",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 37.4512,
+            "lon": 126.4548,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_10",
+            "name": "Sky Hub Lounge West (T1 Gate 42)",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 37.448,
+            "lon": 126.4482,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_11",
+            "name": "Matina Lounge East (T1 Gate 11)",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 37.4513,
+            "lon": 126.4549,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_12",
+            "name": "Matina Lounge West (T1 Gate 43)",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 37.4479,
+            "lon": 126.448,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_13",
+            "name": "Matina Lounge (T2 Gate 252)",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 37.4686,
+            "lon": 126.4345,
+            "level": "4"
+        },
+        {
+            "id": "n_icn_lounge_14",
+            "name": "Lounge L (T2 Gate 231)",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 37.4692,
+            "lon": 126.4355,
+            "level": "4"
+        }
+    ]
+}

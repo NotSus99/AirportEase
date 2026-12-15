@@ -1,1 +1,3038 @@
-{"iata":"KUL","icao":"WMKK","name":"Kuala Lumpur International Airport (KLIA)","updated":"2026-12-04T05:48:31+00:00","total_count":366,"services":[{"id":"n11545725629","name":"Affin ATM","category":"atm","opening_hours":null,"lat":2.7533,"lon":101.7043},{"id":"n11545694133","name":"Al Rajhi ATM","category":"atm","opening_hours":null,"lat":2.7546,"lon":101.7057},{"id":"n11545694127","name":"AmBank ATM","category":"atm","opening_hours":null,"lat":2.7458,"lon":101.7151},{"id":"n11545725624","name":"Ambank ATM","category":"atm","opening_hours":null,"lat":2.7538,"lon":101.7049},{"id":"n11545725623","name":"Bank Islam ATM","category":"atm","opening_hours":null,"lat":2.7541,"lon":101.7051},{"id":"n11545725625","name":"Bank Mulamat ATM","category":"atm","opening_hours":null,"lat":2.7539,"lon":101.7048},{"id":"n11545694124","name":"CIMB ATM","category":"atm","opening_hours":null,"lat":2.7324,"lon":101.7227},{"id":"n11545694126","name":"CIMB ATM","category":"atm","opening_hours":null,"lat":2.7326,"lon":101.7219},{"id":"n11545694129","name":"CIMB ATM","category":"atm","opening_hours":null,"lat":2.7524,"lon":101.7052},{"id":"n11545725622","name":"CIMB ATM","category":"atm","opening_hours":null,"lat":2.7542,"lon":101.7051},{"id":"n11545725626","name":"CIMB ATM","category":"atm","opening_hours":null,"lat":2.7532,"lon":101.7047},{"id":"n11545725632","name":"CIMB ATM","category":"atm","opening_hours":null,"lat":2.7546,"lon":101.7047},{"id":"n4455632864","name":"CIMB Bank","category":"atm","opening_hours":null,"lat":2.7431,"lon":101.6853,"level":"3"},{"id":"n12584778736","name":"CIMB Bank","category":"atm","opening_hours":null,"lat":2.7454,"lon":101.6855},{"id":"n11545694132","name":"Hong Leong ATM","category":"atm","opening_hours":null,"lat":2.7557,"lon":101.7054},{"id":"n11545725628","name":"HSBC ATM","category":"atm","opening_hours":null,"lat":2.7536,"lon":101.7045},{"id":"n4425419965","name":"Maybank","category":"atm","opening_hours":"24/7","lat":2.7415,"lon":101.6917},{"id":"n11545694125","name":"Maybank ATM","category":"atm","opening_hours":null,"lat":2.7335,"lon":101.7215},{"id":"n11545694128","name":"Maybank ATM","category":"atm","opening_hours":null,"lat":2.7476,"lon":101.7135},{"id":"n11545694130","name":"Maybank ATM","category":"atm","opening_hours":null,"lat":2.7533,"lon":101.7062},{"id":"n11545694131","name":"Maybank ATM","category":"atm","opening_hours":null,"lat":2.7536,"lon":101.7066},{"id":"n11545725631","name":"Maybank ATM","category":"atm","opening_hours":null,"lat":2.7535,"lon":101.7041},{"id":"n11545725627","name":"RHB ATM","category":"atm","opening_hours":null,"lat":2.7542,"lon":101.7047},{"id":"n11545725630","name":"RHB ATM","category":"atm","opening_hours":null,"lat":2.7535,"lon":101.7042},{"id":"n4307211606","name":"Bones","category":"bar","opening_hours":null,"lat":2.7483,"lon":101.7137,"level":"1"},{"id":"n10252445413","name":"Boost Juice Bar","category":"bar","opening_hours":null,"lat":2.7481,"lon":101.7133,"level":"2"},{"id":"n11395317399","name":"Minum","category":"bar","opening_hours":null,"lat":2.7449,"lon":101.6828},{"id":"n4307229593","name":"Sports Bar by Bones","category":"bar","opening_hours":null,"lat":2.7479,"lon":101.7139,"level":"2"},{"id":"n14004512262","name":"Currency Exchange","category":"bureau_de_change","opening_hours":null,"lat":2.7545,"lon":101.7039},{"id":"n14004512264","name":"Currency Exchange","category":"bureau_de_change","opening_hours":null,"lat":2.7547,"lon":101.7044},{"id":"n12803410832","name":"Terminal Bas KLIA T2 (Door 2 Level 1)","category":"bus_station","opening_hours":null,"lat":2.7453,"lon":101.6847,"level":"1"},{"id":"n3029426140","name":"Airport Limo Cafe","category":"cafe","opening_hours":null,"lat":2.7579,"lon":101.7246},{"id":"n12311428471","name":"Café Mesra","category":"cafe","opening_hours":"\"During events\"","lat":2.7597,"lon":101.7358},{"id":"n4455632868","name":"Dome Cafe","category":"cafe","opening_hours":null,"lat":2.7436,"lon":101.6852,"level":"3"},{"id":"n13683589294","name":"Espresso","category":"cafe","opening_hours":null,"lat":2.7376,"lon":101.6858},{"id":"n6505403385","name":"Gloria Jean's","category":"cafe","opening_hours":null,"lat":2.7415,"lon":101.6855},{"id":"n14004512265","name":"Gloria Jean's","category":"cafe","opening_hours":null,"lat":2.7544,"lon":101.7045},{"id":"n4455632873","name":"Hui Lau Shan","category":"cafe","opening_hours":null,"lat":2.744,"lon":101.6859,"level":"3"},{"id":"n14004512257","name":"Kopi Kita","category":"cafe","opening_hours":null,"lat":2.7522,"lon":101.7057},{"id":"n11025809774","name":"Lakeside","category":"cafe","opening_hours":null,"lat":2.7573,"lon":101.7313},{"id":"n14004512271","name":"Little Canton","category":"cafe","opening_hours":null,"lat":2.7549,"lon":101.7049},{"id":"n14004512269","name":"Loka Loka","category":"cafe","opening_hours":null,"lat":2.7547,"lon":101.7051},{"id":"n12885961117","name":"Mixue","category":"cafe","opening_hours":null,"lat":2.7447,"lon":101.6844},{"id":"n5506834282","name":"O'Briens","category":"cafe","opening_hours":null,"lat":2.7484,"lon":101.7143,"level":"1"},{"id":"n5787194653","name":"OldTown White Coffee","category":"cafe","opening_hours":null,"lat":2.7519,"lon":101.7055},{"id":"n13839761420","name":"OldTown White Coffee","category":"cafe","opening_hours":null,"lat":2.7403,"lon":101.6837},{"id":"n4455632881","name":"Puffy Buffy","category":"cafe","opening_hours":null,"lat":2.7436,"lon":101.6855,"level":"3"},{"id":"n4307210116","name":"Starbucks","category":"cafe","opening_hours":null,"lat":2.7486,"lon":101.7145,"level":"1"},{"id":"n4455632884","name":"Starbucks","category":"cafe","opening_hours":null,"lat":2.7438,"lon":101.6857,"level":"3"},{"id":"n12755509303","name":"Starbucks","category":"cafe","opening_hours":null,"lat":2.7474,"lon":101.714,"level":"2"},{"id":"n11221893134","name":"The Coffee Bean & Tea Leaf","category":"cafe","opening_hours":null,"lat":2.7472,"lon":101.7141,"level":"1"},{"id":"n12076569506","name":"The Coffee Bean & Tea Leaf","category":"cafe","opening_hours":"Mo-Su 06:00-00:00","lat":2.7386,"lon":101.6875},{"id":"n13839761421","name":"The Coffee Bean & Tea Leaf","category":"cafe","opening_hours":null,"lat":2.7405,"lon":101.684},{"id":"n13839761423","name":"The Coffee Bean & Tea Leaf","category":"cafe","opening_hours":null,"lat":2.7432,"lon":101.6877},{"id":"n14004512261","name":"The Coffee Bean & Tea Leaf","category":"cafe","opening_hours":null,"lat":2.7544,"lon":101.7039},{"id":"n11400041217","name":"The Glasshouse Café & Bar","category":"cafe","opening_hours":null,"lat":2.7448,"lon":101.6826},{"id":"n4455632888","name":"The Green Market","category":"cafe","opening_hours":null,"lat":2.7435,"lon":101.6852,"level":"3"},{"id":"n11222188591","name":"The LOAF","category":"cafe","opening_hours":null,"lat":2.7479,"lon":101.7131,"level":"2"},{"id":"n12066488466","name":"Sewa Kereta KLIA T2","category":"car_rental","opening_hours":null,"lat":2.7444,"lon":101.6843},{"id":"w484132594","name":"KLIA Professional & Management College","category":"college","opening_hours":null,"lat":2.7664,"lon":101.6996},{"id":"n13142963681","name":"Sick Bay","category":"doctors","opening_hours":null,"lat":2.7485,"lon":101.7141,"level":"1"},{"id":"w1330126006","name":"SIC Driving Experience Centre","category":"driver_training","opening_hours":null,"lat":2.7646,"lon":101.7315},{"id":"n14004512260","name":"4Fingers Crispy Chicken","category":"fast_food","opening_hours":null,"lat":2.7541,"lon":101.704},{"id":"n4307210101","name":"Burger King","category":"fast_food","opening_hours":null,"lat":2.7481,"lon":101.714,"level":"2"},{"id":"n11294673123","name":"Burger King","category":"fast_food","opening_hours":null,"lat":2.7528,"lon":101.7059},{"id":"n13839761422","name":"Burger King","category":"fast_food","opening_hours":null,"lat":2.7406,"lon":101.6842},{"id":"n13839761424","name":"Burger King","category":"fast_food","opening_hours":null,"lat":2.7435,"lon":101.6883},{"id":"n14004512263","name":"Burger King","category":"fast_food","opening_hours":null,"lat":2.7543,"lon":101.7044},{"id":"n4455632867","name":"Dim Sun on the Go","category":"fast_food","opening_hours":null,"lat":2.744,"lon":101.6863,"level":"3"},{"id":"n4425419933","name":"Dunkin'","category":"fast_food","opening_hours":null,"lat":2.7412,"lon":101.6912},{"id":"n4455632869","name":"Dunkin'","category":"fast_food","opening_hours":null,"lat":2.7437,"lon":101.6855,"level":"3"},{"id":"n12514192738","name":"Dunkin'","category":"fast_food","opening_hours":null,"lat":2.7517,"lon":101.7038,"level":"4"},{"id":"n14004512268","name":"Dunkin'","category":"fast_food","opening_hours":null,"lat":2.7546,"lon":101.705},{"id":"n4307226798","name":"Flight Club","category":"fast_food","opening_hours":null,"lat":2.7488,"lon":101.713,"level":"2"},{"id":"n10252442170","name":"Flight club","category":"fast_food","opening_hours":null,"lat":2.7477,"lon":101.7136,"level":"2"},{"id":"n11222201550","name":"JUICES","category":"fast_food","opening_hours":null,"lat":2.7476,"lon":101.7136,"level":"2"},{"id":"n4455632876","name":"KFC","category":"fast_food","opening_hours":null,"lat":2.7434,"lon":101.6867,"level":"3"},{"id":"n5131854942","name":"KFC","category":"fast_food","opening_hours":null,"lat":2.7528,"lon":101.7057},{"id":"n4455632878","name":"Marrybrown","category":"fast_food","opening_hours":null,"lat":2.744,"lon":101.686,"level":"3"},{"id":"n4744547621","name":"McDonald's","category":"fast_food","opening_hours":null,"lat":2.7534,"lon":101.7046},{"id":"n11359544185","name":"McDonald's","category":"fast_food","opening_hours":null,"lat":2.7525,"lon":101.7056},{"id":"n12401216308","name":"McDonald's","category":"fast_food","opening_hours":null,"lat":2.7392,"lon":101.6886},{"id":"n10252449452","name":"Nööödles","category":"fast_food","opening_hours":"Mo-Su 07:00-22:00","lat":2.7474,"lon":101.7131,"level":"2"},{"id":"n13839761426","name":"Subway","category":"fast_food","opening_hours":null,"lat":2.7442,"lon":101.6895},{"id":"n4455632886","name":"Tasty D'Lite","category":"fast_food","opening_hours":null,"lat":2.7437,"lon":101.6854,"level":"3"},{"id":"w323392848","name":"Airport Fire Rescue Service (AFRS), KLIA Fire Station 1","category":"fire_station","opening_hours":null,"lat":2.7588,"lon":101.7106},{"id":"w497393637","name":"Airport Fire Rescue Service (AFRS), KLIA Fire Station 2","category":"fire_station","opening_hours":null,"lat":2.7276,"lon":101.713},{"id":"w502655556","name":"Airport Fire Rescue Service (AFRS), KLIA Fire Station 3","category":"fire_station","opening_hours":null,"lat":2.7246,"lon":101.6913},{"id":"w1464864202","name":"LCTP Aerotrain Foodhub","category":"food_court","opening_hours":"07:30-22:00","lat":2.7625,"lon":101.7022},{"id":"w944725592","name":"Petronas","category":"fuel","opening_hours":"24/7","lat":2.7578,"lon":101.7246},{"id":"n3171484703","name":"Gate A10","category":"gate","opening_hours":null,"lat":2.7504,"lon":101.7022,"level":"3"},{"id":"n3171479911","name":"Gate A11","category":"gate","opening_hours":null,"lat":2.7508,"lon":101.7024,"level":"3"},{"id":"n3171483813","name":"Gate A2","category":"gate","opening_hours":null,"lat":2.752,"lon":101.7045,"level":"3"},{"id":"n3171479912","name":"Gate A3","category":"gate","opening_hours":null,"lat":2.7516,"lon":101.7037,"level":"3"},{"id":"n3171484701","name":"Gate A4","category":"gate","opening_hours":null,"lat":2.7516,"lon":101.7039,"level":"3"},{"id":"n3171479908","name":"Gate A5","category":"gate","opening_hours":null,"lat":2.7514,"lon":101.7033,"level":"3"},{"id":"n3171484702","name":"Gate A6","category":"gate","opening_hours":null,"lat":2.7512,"lon":101.7033,"level":"3"},{"id":"n3171479909","name":"Gate A7","category":"gate","opening_hours":null,"lat":2.7512,"lon":101.703,"level":"3"},{"id":"n3171484700","name":"Gate A8","category":"gate","opening_hours":null,"lat":2.7508,"lon":101.7028,"level":"3"},{"id":"n3171479913","name":"Gate A9","category":"gate","opening_hours":null,"lat":2.751,"lon":101.7027,"level":"3"},{"id":"n3171487353","name":"Gate B10","category":"gate","opening_hours":null,"lat":2.7546,"lon":101.7084},{"id":"n3171494349","name":"Gate B11","category":"gate","opening_hours":null,"lat":2.755,"lon":101.7086},{"id":"n3171487354","name":"Gate B2","category":"gate","opening_hours":null,"lat":2.753,"lon":101.7061},{"id":"n3171494348","name":"Gate B3","category":"gate","opening_hours":null,"lat":2.7541,"lon":101.7073},{"id":"n3171487351","name":"Gate B4","category":"gate","opening_hours":null,"lat":2.7535,"lon":101.7067},{"id":"n3171494346","name":"Gate B5","category":"gate","opening_hours":null,"lat":2.7543,"lon":101.7076},{"id":"n3171487356","name":"Gate B6","category":"gate","opening_hours":null,"lat":2.7539,"lon":101.7073},{"id":"n3171494350","name":"Gate B7","category":"gate","opening_hours":null,"lat":2.7545,"lon":101.7079},{"id":"n3171487355","name":"Gate B8","category":"gate","opening_hours":null,"lat":2.7542,"lon":101.7079},{"id":"n3171494347","name":"Gate B9","category":"gate","opening_hours":null,"lat":2.7547,"lon":101.7082},{"id":"n3171521536","name":"Gate C1","category":"gate","opening_hours":null,"lat":2.7466,"lon":101.7124},{"id":"n3171505743","name":"Gate C11","category":"gate","opening_hours":null,"lat":2.749,"lon":101.7124},{"id":"n3171511401","name":"Gate C12","category":"gate","opening_hours":null,"lat":2.7492,"lon":101.7132},{"id":"n3171505742","name":"Gate C13","category":"gate","opening_hours":null,"lat":2.7494,"lon":101.7121},{"id":"n3171511402","name":"Gate C14","category":"gate","opening_hours":null,"lat":2.7498,"lon":101.7128},{"id":"n3171505741","name":"Gate C15","category":"gate","opening_hours":null,"lat":2.75,"lon":101.7117},{"id":"n3171511399","name":"Gate C16","category":"gate","opening_hours":null,"lat":2.7504,"lon":101.7125},{"id":"n3171506618","name":"Gate C17","category":"gate","opening_hours":null,"lat":2.7504,"lon":101.7119},{"id":"n3171505476","name":"Gate C2","category":"gate","opening_hours":null,"lat":2.7476,"lon":101.7123},{"id":"n3171510110","name":"Gate C21","category":"gate","opening_hours":null,"lat":2.7491,"lon":101.7146},{"id":"n3171513946","name":"Gate C22","category":"gate","opening_hours":null,"lat":2.7483,"lon":101.7148},{"id":"n3171510109","name":"Gate C23","category":"gate","opening_hours":null,"lat":2.7494,"lon":101.715},{"id":"n3171513948","name":"Gate C24","category":"gate","opening_hours":null,"lat":2.7487,"lon":101.7154},{"id":"n3171510111","name":"Gate C25","category":"gate","opening_hours":null,"lat":2.7498,"lon":101.7156},{"id":"n3171513947","name":"Gate C26","category":"gate","opening_hours":null,"lat":2.7491,"lon":101.7159},{"id":"n3171512367","name":"Gate C27","category":"gate","opening_hours":null,"lat":2.7497,"lon":101.716},{"id":"n3171521535","name":"Gate C3","category":"gate","opening_hours":null,"lat":2.7463,"lon":101.7118},{"id":"n3171514159","name":"Gate C31","category":"gate","opening_hours":null,"lat":2.7469,"lon":101.7147},{"id":"n3171530621","name":"Gate C32","category":"gate","opening_hours":null,"lat":2.7467,"lon":101.7139},{"id":"n3171514158","name":"Gate C33","category":"gate","opening_hours":null,"lat":2.7465,"lon":101.715},{"id":"n3171530620","name":"Gate C34","category":"gate","opening_hours":null,"lat":2.7462,"lon":101.7143},{"id":"n3171514160","name":"Gate C35","category":"gate","opening_hours":null,"lat":2.746,"lon":101.7154},{"id":"n3171530618","name":"Gate C36","category":"gate","opening_hours":null,"lat":2.7456,"lon":101.7147},{"id":"n3171533374","name":"Gate C37","category":"gate","opening_hours":null,"lat":2.7455,"lon":101.7153},{"id":"n3171530619","name":"Gate C38","category":"gate","opening_hours":null,"lat":2.7449,"lon":101.7151},{"id":"n3171505477","name":"Gate C4","category":"gate","opening_hours":null,"lat":2.7472,"lon":101.7118},{"id":"n3171505478","name":"Gate C6","category":"gate","opening_hours":null,"lat":2.7469,"lon":101.7113},{"id":"n3171552688","name":"Gate F1","category":"gate","opening_hours":null,"lat":2.7379,"lon":101.7142},{"id":"n3171556177","name":"Gate F10","category":"gate","opening_hours":null,"lat":2.733,"lon":101.711},{"id":"n3171556179","name":"Gate F11","category":"gate","opening_hours":null,"lat":2.7325,"lon":101.7114},{"id":"n3171552685","name":"Gate F2","category":"gate","opening_hours":null,"lat":2.7375,"lon":101.7136},{"id":"n3171560822","name":"Gate F21","category":"gate","opening_hours":null,"lat":2.7393,"lon":101.7159},{"id":"n3171560823","name":"Gate F22","category":"gate","opening_hours":null,"lat":2.7398,"lon":101.7166},{"id":"n3171560824","name":"Gate F23","category":"gate","opening_hours":null,"lat":2.7402,"lon":101.7172},{"id":"n3171552690","name":"Gate F3","category":"gate","opening_hours":null,"lat":2.737,"lon":101.713},{"id":"n3171552684","name":"Gate F4","category":"gate","opening_hours":null,"lat":2.7366,"lon":101.7123},{"id":"n3171552686","name":"Gate F5","category":"gate","opening_hours":null,"lat":2.7362,"lon":101.7117},{"id":"n3171552687","name":"Gate F6","category":"gate","opening_hours":null,"lat":2.7358,"lon":101.7111},{"id":"n3171552689","name":"Gate F7","category":"gate","opening_hours":null,"lat":2.7353,"lon":101.7104},{"id":"n3171556180","name":"Gate F8","category":"gate","opening_hours":null,"lat":2.7344,"lon":101.7102},{"id":"n3171556178","name":"Gate F9","category":"gate","opening_hours":null,"lat":2.7337,"lon":101.7106},{"id":"n12514220232","name":"Gate G1","category":"gate","opening_hours":null,"lat":2.7523,"lon":101.7046,"level":"4"},{"id":"n12514238101","name":"Gate G2","category":"gate","opening_hours":null,"lat":2.752,"lon":101.7045,"level":"4"},{"id":"n12514078377","name":"Gate G4","category":"gate","opening_hours":null,"lat":2.7516,"lon":101.7039,"level":"4"},{"id":"n12514224421","name":"Gate G6","category":"gate","opening_hours":null,"lat":2.7512,"lon":101.7034,"level":"4"},{"id":"n6012811944","name":"Gate J1","category":"gate","opening_hours":null,"lat":2.7436,"lon":101.6884},{"id":"n6012811937","name":"Gate J10","category":"gate","opening_hours":null,"lat":2.7437,"lon":101.6887},{"id":"n6012811949","name":"Gate J11","category":"gate","opening_hours":null,"lat":2.7447,"lon":101.69},{"id":"n6012811938","name":"Gate J12","category":"gate","opening_hours":null,"lat":2.7439,"lon":101.689},{"id":"n6012811950","name":"Gate J13","category":"gate","opening_hours":null,"lat":2.7449,"lon":101.6903},{"id":"n6012811939","name":"Gate J14","category":"gate","opening_hours":null,"lat":2.7441,"lon":101.6894},{"id":"n6012811951","name":"Gate J15","category":"gate","opening_hours":null,"lat":2.7452,"lon":101.6907},{"id":"n6012811940","name":"Gate J16","category":"gate","opening_hours":null,"lat":2.7443,"lon":101.6897},{"id":"n2857892041","name":"Gate J17","category":"gate","opening_hours":null,"lat":2.7454,"lon":101.691},{"id":"n6012811941","name":"Gate J18","category":"gate","opening_hours":null,"lat":2.7446,"lon":101.69},{"id":"n6012811942","name":"Gate J20","category":"gate","opening_hours":null,"lat":2.7448,"lon":101.6903},{"id":"n6012811943","name":"Gate J22","category":"gate","opening_hours":null,"lat":2.745,"lon":101.6906},{"id":"n6012811945","name":"Gate J3","category":"gate","opening_hours":null,"lat":2.7438,"lon":101.6887},{"id":"n6012811934","name":"Gate J4","category":"gate","opening_hours":null,"lat":2.743,"lon":101.6877},{"id":"n6012811946","name":"Gate J5","category":"gate","opening_hours":null,"lat":2.7441,"lon":101.689},{"id":"n6012811935","name":"Gate J6","category":"gate","opening_hours":null,"lat":2.7432,"lon":101.6881},{"id":"n6012811947","name":"Gate J7","category":"gate","opening_hours":null,"lat":2.7443,"lon":101.6894},{"id":"n6012811936","name":"Gate J8","category":"gate","opening_hours":null,"lat":2.7435,"lon":101.6884},{"id":"n6012811948","name":"Gate J9","category":"gate","opening_hours":null,"lat":2.7445,"lon":101.6897},{"id":"n6007214320","name":"Gate K1 / L1","category":"gate","opening_hours":null,"lat":2.7414,"lon":101.6851},{"id":"n6007214329","name":"Gate K10 / L10","category":"gate","opening_hours":null,"lat":2.7408,"lon":101.6844},{"id":"n6007214331","name":"Gate K11 / L11","category":"gate","opening_hours":null,"lat":2.7403,"lon":101.6835},{"id":"n6007214330","name":"Gate K12 / L12","category":"gate","opening_hours":null,"lat":2.7405,"lon":101.6841},{"id":"n6007214334","name":"Gate K13 / L13","category":"gate","opening_hours":null,"lat":2.7401,"lon":101.6832},{"id":"n6007214332","name":"Gate K14 / L14","category":"gate","opening_hours":null,"lat":2.7403,"lon":101.6837},{"id":"n6007214333","name":"Gate K16 / L16","category":"gate","opening_hours":null,"lat":2.7401,"lon":101.6834},{"id":"n6007214335","name":"Gate K18 / L18","category":"gate","opening_hours":null,"lat":2.7399,"lon":101.6831},{"id":"n6007214321","name":"Gate K2 / L2","category":"gate","opening_hours":null,"lat":2.7416,"lon":101.6857},{"id":"n6007214336","name":"Gate K24/K22/K20","category":"gate","opening_hours":null,"lat":2.7399,"lon":101.683},{"id":"n6007214324","name":"Gate K3 / L3","category":"gate","opening_hours":null,"lat":2.7412,"lon":101.6848},{"id":"n6007214322","name":"Gate K4 / L4","category":"gate","opening_hours":null,"lat":2.7414,"lon":101.6854},{"id":"n6007214326","name":"Gate K5 / L5","category":"gate","opening_hours":null,"lat":2.741,"lon":101.6844},{"id":"n6007214323","name":"Gate K6 / L6","category":"gate","opening_hours":null,"lat":2.7412,"lon":101.685},{"id":"n6007214328","name":"Gate K7 / L7","category":"gate","opening_hours":null,"lat":2.7407,"lon":101.6841},{"id":"n6007214325","name":"Gate K8 / L8","category":"gate","opening_hours":null,"lat":2.741,"lon":101.6847},{"id":"n6007214327","name":"Gate K9 / L9","category":"gate","opening_hours":null,"lat":2.7405,"lon":101.6838},{"id":"n12176225801","name":"Gate L20;L22","category":"gate","opening_hours":null,"lat":2.7398,"lon":101.6829},{"id":"n6004820186","name":"Gate P1","category":"gate","opening_hours":null,"lat":2.7402,"lon":101.6895},{"id":"n6004820195","name":"Gate P10","category":"gate","opening_hours":null,"lat":2.742,"lon":101.6924},{"id":"n6004820193","name":"Gate P11","category":"gate","opening_hours":null,"lat":2.7413,"lon":101.6912},{"id":"n6004820196","name":"Gate P13","category":"gate","opening_hours":null,"lat":2.7416,"lon":101.6915},{"id":"n6004820197","name":"Gate P15","category":"gate","opening_hours":null,"lat":2.7418,"lon":101.6918},{"id":"n6004820198","name":"Gate P17","category":"gate","opening_hours":null,"lat":2.742,"lon":101.6921},{"id":"n6004820199","name":"Gate P19","category":"gate","opening_hours":null,"lat":2.7422,"lon":101.6924},{"id":"n6004819584","name":"Gate P2","category":"gate","opening_hours":null,"lat":2.7402,"lon":101.6898},{"id":"n6004820200","name":"Gate P21","category":"gate","opening_hours":null,"lat":2.7424,"lon":101.6928},{"id":"n6004820188","name":"Gate P3","category":"gate","opening_hours":null,"lat":2.7404,"lon":101.6899},{"id":"n6004820187","name":"Gate P4","category":"gate","opening_hours":null,"lat":2.7407,"lon":101.6904},{"id":"n6004820189","name":"Gate P5","category":"gate","opening_hours":null,"lat":2.7407,"lon":101.6902},{"id":"n6004820192","name":"Gate P6","category":"gate","opening_hours":null,"lat":2.7411,"lon":101.6911},{"id":"n6004820190","name":"Gate P7","category":"gate","opening_hours":null,"lat":2.7409,"lon":101.6905},{"id":"n6004820194","name":"Gate P8","category":"gate","opening_hours":null,"lat":2.7416,"lon":101.6918},{"id":"n6004820191","name":"Gate P9","category":"gate","opening_hours":null,"lat":2.7411,"lon":101.6908},{"id":"n3736819822","name":"Gate Q10","category":"gate","opening_hours":null,"lat":2.7373,"lon":101.6854},{"id":"n6007179485","name":"Gate Q11","category":"gate","opening_hours":null,"lat":2.738,"lon":101.6862},{"id":"n6007156179","name":"Gate Q12","category":"gate","opening_hours":null,"lat":2.7369,"lon":101.6849},{"id":"n6007179486","name":"Gate Q13","category":"gate","opening_hours":null,"lat":2.7377,"lon":101.6859},{"id":"n6007156180","name":"Gate Q14","category":"gate","opening_hours":null,"lat":2.7365,"lon":101.6843},{"id":"n6007179487","name":"Gate Q15","category":"gate","opening_hours":null,"lat":2.7375,"lon":101.6855},{"id":"n6007179488","name":"Gate Q17","category":"gate","opening_hours":null,"lat":2.7373,"lon":101.6852},{"id":"n6007179489","name":"Gate Q19","category":"gate","opening_hours":null,"lat":2.7371,"lon":101.6849},{"id":"n6007179490","name":"Gate Q21","category":"gate","opening_hours":null,"lat":2.7369,"lon":101.6846},{"id":"n6007156181","name":"Gate Q3","category":"gate","opening_hours":null,"lat":2.7388,"lon":101.6875},{"id":"n6007156176","name":"Gate Q4","category":"gate","opening_hours":null,"lat":2.7384,"lon":101.6871},{"id":"n6007156182","name":"Gate Q5","category":"gate","opening_hours":null,"lat":2.7386,"lon":101.6872},{"id":"n6007156177","name":"Gate Q6","category":"gate","opening_hours":null,"lat":2.738,"lon":101.6866},{"id":"n6007156183","name":"Gate Q7","category":"gate","opening_hours":null,"lat":2.7384,"lon":101.6868},{"id":"n6007156178","name":"Gate Q8","category":"gate","opening_hours":null,"lat":2.7377,"lon":101.686},{"id":"n6007156184","name":"Gate Q9","category":"gate","opening_hours":null,"lat":2.7382,"lon":101.6865},{"id":"n4425419929","name":"Baskin-Robbins","category":"ice_cream","opening_hours":null,"lat":2.7408,"lon":101.6906},{"id":"n12755488792","name":"Global Lounge","category":"lounge","opening_hours":null,"lat":2.7484,"lon":101.7139,"level":"2"},{"id":"n4748257224","name":"Golden Lounge","category":"lounge","opening_hours":null,"lat":2.7471,"lon":101.7123,"level":"2"},{"id":"n4748257223","name":"Malaysia Airlines Golden Lounge (Domestic)","category":"lounge","opening_hours":null,"lat":2.7523,"lon":101.7052},{"id":"n9455348714","name":"Plaza Premium Lounge","category":"lounge","opening_hours":"08:00-02:30","lat":2.7486,"lon":101.7129,"level":"2"},{"id":"n11275328469","name":"Sama Sama Express -  The Airport Lounge","category":"lounge","opening_hours":null,"lat":2.7464,"lon":101.7115},{"id":"n11275328470","name":"Travel Club Lounge","category":"lounge","opening_hours":null,"lat":2.7498,"lon":101.7123},{"id":"n12755509893","name":"Travel Club Lounge","category":"lounge","opening_hours":null,"lat":2.7485,"lon":101.7135,"level":"2"},{"id":"w107364064","name":"A1","category":"parking","opening_hours":null,"lat":2.7595,"lon":101.729},{"id":"w144536145","name":"A2","category":"parking","opening_hours":null,"lat":2.7568,"lon":101.7281},{"id":"w23410727","name":"A3","category":"parking","opening_hours":null,"lat":2.7594,"lon":101.7267},{"id":"w1109937652","name":"Airport Luggage Trolleys","category":"parking","opening_hours":null,"lat":2.7558,"lon":101.7098},{"id":"w1109937653","name":"Airport Luggage Trolleys","category":"parking","opening_hours":null,"lat":2.7553,"lon":101.7095},{"id":"w1109937655","name":"Airport Luggage Trolleys","category":"parking","opening_hours":null,"lat":2.75,"lon":101.7013},{"id":"w1330598281","name":"Bay 1","category":"parking","opening_hours":null,"lat":2.7618,"lon":101.7307},{"id":"w1110475120","name":"Bus","category":"parking","opening_hours":null,"lat":2.7393,"lon":101.7196},{"id":"w1110475121","name":"Bus","category":"parking","opening_hours":null,"lat":2.739,"lon":101.7208},{"id":"w864542822","name":"KLIA Pick-up Waiting Area","category":"parking","opening_hours":null,"lat":2.7575,"lon":101.6976},{"id":"w323392834","name":"Long Term Car Park (LTCP)","category":"parking","opening_hours":null,"lat":2.7607,"lon":101.7009},{"id":"w1033454784","name":"Medan Kereta","category":"parking","opening_hours":null,"lat":2.745,"lon":101.6849},{"id":"w165372859","name":"PKW","category":"parking","opening_hours":null,"lat":2.7385,"lon":101.7201},{"id":"w24668242","name":"Short Term Car Park 'A'","category":"parking","opening_hours":null,"lat":2.7546,"lon":101.7021},{"id":"w24668244","name":"Short Term Car Park 'B'","category":"parking","opening_hours":null,"lat":2.755,"lon":101.7028},{"id":"w1352536504","name":"Short Term Car Park 'C'","category":"parking","opening_hours":null,"lat":2.756,"lon":101.7042},{"id":"w24668253","name":"Short Term Car Park 'D'","category":"parking","opening_hours":null,"lat":2.7565,"lon":101.7049},{"id":"n12395369195","name":"Guardian","category":"pharmacy","opening_hours":null,"lat":2.7484,"lon":101.7139,"level":"1"},{"id":"n8462953984","name":"Musolla KLIA","category":"place_of_worship","opening_hours":null,"lat":2.7551,"lon":101.7028},{"id":"n10127547941","name":"Surau","category":"place_of_worship","opening_hours":null,"lat":2.7588,"lon":101.7318},{"id":"n12287398003","name":"Mailbox (T1, Level 3, Door 8)","category":"post_box","opening_hours":null,"lat":2.7543,"lon":101.7036},{"id":"n12883610950","name":"ABC One Bistro","category":"restaurant","opening_hours":null,"lat":2.7448,"lon":101.6842},{"id":"n5219055022","name":"Ali Maju Downtown KLIA","category":"restaurant","opening_hours":null,"lat":2.7683,"lon":101.6967},{"id":"n4455632862","name":"Bibik Heritage","category":"restaurant","opening_hours":null,"lat":2.7437,"lon":101.6856,"level":"3"},{"id":"n4455632863","name":"Bumbu Desa","category":"restaurant","opening_hours":null,"lat":2.7439,"lon":101.6864,"level":"3"},{"id":"n10252373555","name":"Grandmama’s","category":"restaurant","opening_hours":"Mo-Su 06:00-02:00","lat":2.7475,"lon":101.7137,"level":"2"},{"id":"n10028854017","name":"Hadramawt","category":"restaurant","opening_hours":null,"lat":2.7436,"lon":101.6853,"level":"1"},{"id":"n11185299833","name":"Hard Rock Cafe","category":"restaurant","opening_hours":null,"lat":2.7474,"lon":101.7138,"level":"2"},{"id":"n11631780661","name":"Jibby Jow","category":"restaurant","opening_hours":null,"lat":2.7476,"lon":101.714,"level":"2"},{"id":"n4455632874","name":"Johnny Rockets","category":"restaurant","opening_hours":null,"lat":2.7441,"lon":101.6858,"level":"3"},{"id":"n11400041216","name":"Makanan","category":"restaurant","opening_hours":null,"lat":2.7449,"lon":101.6827},{"id":"n12066231070","name":"Mee Tarik Warisan Asli","category":"restaurant","opening_hours":"Mo-Su 06:00-23:45","lat":2.7451,"lon":101.685},{"id":"n4455632880","name":"Papparich Express","category":"restaurant","opening_hours":null,"lat":2.7441,"lon":101.6861,"level":"3"},{"id":"n10127497583","name":"Pizza Hut","category":"restaurant","opening_hours":"\"During events\"","lat":2.7597,"lon":101.7359},{"id":"n14004512266","name":"Snek & Co","category":"restaurant","opening_hours":null,"lat":2.7547,"lon":101.7045},{"id":"n13683552149","name":"Taste Of India","category":"restaurant","opening_hours":null,"lat":2.7385,"lon":101.6871},{"id":"n6478906285","name":"The Glasshouse","category":"restaurant","opening_hours":null,"lat":2.7349,"lon":101.7223},{"id":"w323392852","name":"Malaysia Airports Training Centre","category":"school","opening_hours":null,"lat":2.759,"lon":101.6991},{"id":"w1330598285","name":"Malaysia Aviation Academy","category":"school","opening_hours":null,"lat":2.7512,"lon":101.7383},{"id":"n4455632866","name":"Carlo Rino","category":"shop:accessories","opening_hours":null,"lat":2.743,"lon":101.6866,"level":"3"},{"id":"n4455632870","name":"Eraman Liquor & Tobacco","category":"shop:alcohol","opening_hours":null,"lat":2.7421,"lon":101.6866,"level":"3"},{"id":"n4455632871","name":"Eraman Wine and Cigar KLIA2","category":"shop:alcohol","opening_hours":null,"lat":2.7423,"lon":101.6868,"level":"3"},{"id":"n4307243590","name":"Erman Malaysia","category":"shop:alcohol","opening_hours":null,"lat":2.7469,"lon":101.7122},{"id":"n12755475554","name":"Tory Burch","category":"shop:bag","opening_hours":null,"lat":2.7473,"lon":101.7142,"level":"1"},{"id":"n12074803469","name":"Auntie Anne's","category":"shop:bakery","opening_hours":"Mo-Su 10:00-22:00","lat":2.7446,"lon":101.6854},{"id":"n12395392021","name":"Paul","category":"shop:bakery","opening_hours":null,"lat":2.7483,"lon":101.7141,"level":"2"},{"id":"n4455634589","name":"The Loaf KLIA2","category":"shop:bakery","opening_hours":null,"lat":2.7438,"lon":101.6859,"level":"3"},{"id":"n4307150802","name":"Colours & Fragrances","category":"shop:beauty","opening_hours":null,"lat":2.7476,"lon":101.7137},{"id":"n4425419934","name":"Elianto","category":"shop:beauty","opening_hours":null,"lat":2.7405,"lon":101.69},{"id":"n4307251592","name":"shu uemura","category":"shop:beauty","opening_hours":null,"lat":2.7481,"lon":101.7134},{"id":"n4455632865","name":"Caring Pharmacy","category":"shop:chemist","opening_hours":null,"lat":2.7417,"lon":101.6859,"level":"3"},{"id":"n4455632879","name":"Mylife Heathcare","category":"shop:chemist","opening_hours":null,"lat":2.7425,"lon":101.6858,"level":"3"},{"id":"n12755510669","name":"Läderach","category":"shop:chocolate","opening_hours":null,"lat":2.7488,"lon":101.7128,"level":"1"},{"id":"n4425419932","name":"Butik Sofia Iman","category":"shop:clothes","opening_hours":null,"lat":2.741,"lon":101.691},{"id":"n12074659469","name":"Felancy","category":"shop:clothes","opening_hours":null,"lat":2.7448,"lon":101.6855},{"id":"n4307150796","name":"Giorgio Armani","category":"shop:clothes","opening_hours":null,"lat":2.7478,"lon":101.7134},{"id":"n4307198996","name":"Hermès","category":"shop:clothes","opening_hours":null,"lat":2.7475,"lon":101.7139,"level":"1"},{"id":"n12755503690","name":"Hugo Boss","category":"shop:clothes","opening_hours":null,"lat":2.7484,"lon":101.7139},{"id":"n12755511823","name":"Kapten Batik","category":"shop:clothes","opening_hours":null,"lat":2.7482,"lon":101.7143,"level":"1"},{"id":"n12755508343","name":"Michael Kors","category":"shop:clothes","opening_hours":null,"lat":2.7474,"lon":101.7142,"level":"1"},{"id":"n12066243570","name":"OC (Original Classic)","category":"shop:clothes","opening_hours":"Mo-Su 10:00-22:00","lat":2.7447,"lon":101.6857},{"id":"n12755488793","name":"Victoria's Secret","category":"shop:clothes","opening_hours":null,"lat":2.7486,"lon":101.7129,"level":"1"},{"id":"n12755490430","name":"Bacha Coffee","category":"shop:coffee","opening_hours":null,"lat":2.7478,"lon":101.714},{"id":"n4307226796","name":"Chocolates at satellite","category":"shop:confectionery","opening_hours":null,"lat":2.7481,"lon":101.7141,"level":"1"},{"id":"n13713897801","name":"7-Eleven","category":"shop:convenience","opening_hours":null,"lat":2.7431,"lon":101.6878},{"id":"n4425419928","name":"Airside Shoppe","category":"shop:convenience","opening_hours":null,"lat":2.7409,"lon":101.6908},{"id":"n13839761425","name":"Airside Shoppe","category":"shop:convenience","opening_hours":null,"lat":2.7442,"lon":101.6894},{"id":"n12074721469","name":"emart24","category":"shop:convenience","opening_hours":"24/7","lat":2.7443,"lon":101.6859},{"id":"n14004512270","name":"eXPRESS","category":"shop:convenience","opening_hours":null,"lat":2.7547,"lon":101.7052},{"id":"n4455632875","name":"KK Super Mart","category":"shop:convenience","opening_hours":null,"lat":2.7431,"lon":101.6867,"level":"3"},{"id":"n4425419937","name":"myNEWS.com","category":"shop:convenience","opening_hours":null,"lat":2.7404,"lon":101.69},{"id":"n12206668378","name":"myNEWS.com","category":"shop:convenience","opening_hours":null,"lat":2.7375,"lon":101.6857},{"id":"n13839761419","name":"myNEWS.com","category":"shop:convenience","opening_hours":null,"lat":2.7402,"lon":101.6835},{"id":"w445088686","name":"Petronas","category":"shop:convenience","opening_hours":null,"lat":2.7655,"lon":101.6851},{"id":"n12755503722","name":"Bath & Body Works","category":"shop:cosmetics","opening_hours":null,"lat":2.7482,"lon":101.7132,"level":"1"},{"id":"n4455632861","name":"Beauty Express","category":"shop:cosmetics","opening_hours":null,"lat":2.7429,"lon":101.6865,"level":"3"},{"id":"n11185299831","name":"CHANEL","category":"shop:cosmetics","opening_hours":null,"lat":2.7477,"lon":101.7137,"level":"1"},{"id":"n12644693956","name":"Heinemann","category":"shop:cosmetics","opening_hours":null,"lat":2.7425,"lon":101.6859},{"id":"n4307229190","name":"MAC Cosmetics","category":"shop:cosmetics","opening_hours":null,"lat":2.7482,"lon":101.7134},{"id":"n4455632887","name":"The Body Shop","category":"shop:cosmetics","opening_hours":null,"lat":2.743,"lon":101.6866,"level":"3"},{"id":"n4455632860","name":"Be Duty Free","category":"shop:department_store","opening_hours":null,"lat":2.742,"lon":101.6869,"level":"3"},{"id":"n11221893135","name":"Metapod","category":"shop:electronics","opening_hours":null,"lat":2.7472,"lon":101.7139},{"id":"n11222432905","name":"Sony","category":"shop:electronics","opening_hours":null,"lat":2.7484,"lon":101.714,"level":"1"},{"id":"n12755506710","name":"Bvlgari","category":"shop:fashion_accessories","opening_hours":null,"lat":2.7477,"lon":101.714,"level":"1"},{"id":"n4455632872","name":"Heng Heng Local Delights","category":"shop:gift","opening_hours":null,"lat":2.7426,"lon":101.6859,"level":"3"},{"id":"n4307211608","name":"Home Gift","category":"shop:gift","opening_hours":null,"lat":2.749,"lon":101.7129},{"id":"n12514235513","name":"Little Malaysia","category":"shop:gift","opening_hours":null,"lat":2.7513,"lon":101.7034,"level":"4"},{"id":"n12755478383","name":"Little Malaysia","category":"shop:gift","opening_hours":null,"lat":2.7481,"lon":101.7141,"level":"1"},{"id":"n12755503385","name":"Little Malaysia","category":"shop:gift","opening_hours":null,"lat":2.7472,"lon":101.7139,"level":"1"},{"id":"n10127495314","name":"Merchandise","category":"shop:gift","opening_hours":"\"During events\"","lat":2.7595,"lon":101.7316},{"id":"n12395392350","name":"Rock Shop","category":"shop:gift","opening_hours":null,"lat":2.7474,"lon":101.7138,"level":"2"},{"id":"n12755456391","name":"Royal Selangor","category":"shop:gift","opening_hours":null,"lat":2.7483,"lon":101.7138},{"id":"n12755505826","name":"Sense of Malaysia","category":"shop:gift","opening_hours":null,"lat":2.7482,"lon":101.7142,"level":"1"},{"id":"n4455632883","name":"Spirit of Asia","category":"shop:gift","opening_hours":null,"lat":2.7426,"lon":101.686,"level":"3"},{"id":"n11222432906","name":"Taste of Malaysia","category":"shop:gift","opening_hours":null,"lat":2.7484,"lon":101.714,"level":"1"},{"id":"n10028853917","name":"MBG Fruit Shop","category":"shop:greengrocer","opening_hours":null,"lat":2.7441,"lon":101.6849,"level":"1"},{"id":"n4455632882","name":"Royal Selangor KLIA2","category":"shop:houseware","opening_hours":null,"lat":2.7427,"lon":101.6861,"level":"3"},{"id":"n12755507882","name":"Borneo Pearls Luxe","category":"shop:jewelry","opening_hours":null,"lat":2.7473,"lon":101.7139,"level":"1"},{"id":"n11222188592","name":"illu","category":"shop:kiosk","opening_hours":null,"lat":2.7486,"lon":101.7137,"level":"2"},{"id":"w1033454782","name":"Gateway@klia2","category":"shop:mall","opening_hours":null,"lat":2.7442,"lon":101.6854},{"id":"n4455634590","name":"WHSmith","category":"shop:newsagent","opening_hours":null,"lat":2.7429,"lon":101.6864,"level":"3"},{"id":"n14078331150","name":"WHSmith","category":"shop:newsagent","opening_hours":null,"lat":2.747,"lon":101.7142,"level":"1"},{"id":"n11222432904","name":"WHSmith EXPRESS","category":"shop:newsagent","opening_hours":null,"lat":2.7485,"lon":101.714,"level":"1"},{"id":"n12755508963","name":"Sunglass Hut","category":"shop:optician","opening_hours":null,"lat":2.7474,"lon":101.7138,"level":"1"},{"id":"n4307251591","name":"Dimensi Beauty","category":"shop:perfumery","opening_hours":null,"lat":2.7485,"lon":101.7135,"level":"1"},{"id":"n12755507881","name":"Dior","category":"shop:perfumery","opening_hours":null,"lat":2.7484,"lon":101.7133,"level":"1"},{"id":"n12755494586","name":"Perfumes & Cosmetics","category":"shop:perfumery","opening_hours":null,"lat":2.7478,"lon":101.7138,"level":"1"},{"id":"n12755509302","name":"True colors","category":"shop:perfumery","opening_hours":null,"lat":2.7475,"lon":101.7138,"level":"1"},{"id":"n12074659369","name":"Fipper","category":"shop:shoes","opening_hours":"Mo-Su 10:00-22:00","lat":2.7448,"lon":101.6854},{"id":"n11631794051","name":"Eraman Duty Free","category":"shop:supermarket","opening_hours":null,"lat":2.7475,"lon":101.7133,"level":"1"},{"id":"n9290816912","name":"Jaya Grocer","category":"shop:supermarket","opening_hours":null,"lat":2.7443,"lon":101.6848},{"id":"n6578480285","name":"U Mobile","category":"shop:telecommunication","opening_hours":null,"lat":2.7441,"lon":101.6859},{"id":"n4455632859","name":"Air Asia Ticketing KLIA2","category":"shop:ticket","opening_hours":null,"lat":2.743,"lon":101.6853,"level":"3"},{"id":"n6687281185","name":"Air Asia Weight Control (Gates L, P, Q)","category":"shop:ticket","opening_hours":null,"lat":2.7411,"lon":101.6874},{"id":"n13713897101","name":"Bus Tickets To Kuala Lumpur","category":"shop:ticket","opening_hours":null,"lat":2.7453,"lon":101.685},{"id":"n10127547928","name":"Ticket Counter","category":"shop:ticket","opening_hours":null,"lat":2.7589,"lon":101.7308},{"id":"n4307211592","name":"Cigars duty free","category":"shop:tobacco","opening_hours":null,"lat":2.7476,"lon":101.7135,"level":"1"},{"id":"n4307226797","name":"Hamleys","category":"shop:toys","opening_hours":null,"lat":2.7488,"lon":101.7132},{"id":"n10226871409","name":"Toys R Us","category":"shop:toys","opening_hours":"Mo-Su 10:00-22:00","lat":2.7437,"lon":101.6849},{"id":"n12755456292","name":"Coach","category":"shop:watches","opening_hours":null,"lat":2.7475,"lon":101.7141,"level":"1"},{"id":"n12755493069","name":"Time","category":"shop:watches","opening_hours":null,"lat":2.7484,"lon":101.7131,"level":"1"},{"id":"n4425419936","name":"Upin & Ipin Shoppe","category":"shop:yes","opening_hours":null,"lat":2.7407,"lon":101.6903},{"id":"n12885961116","name":"KLIA Terminal 2 - e-hailing (Door 5 Level 1)","category":"taxi","opening_hours":null,"lat":2.7445,"lon":101.6844},{"id":"r6848621","name":"KLIA Terminal 1 (Main Building)","category":"terminal","opening_hours":null,"lat":2.7527,"lon":101.7055},{"id":"r4504617","name":"KLIA Terminal 1 (Satellite Building)","category":"terminal","opening_hours":null,"lat":2.748,"lon":101.7137},{"id":"r13829161","name":"KLIA Terminal 2","category":"terminal","opening_hours":null,"lat":2.7413,"lon":101.6873},{"id":"w1033454787","name":"KLIA Terminal 2 (Main Building)","category":"terminal","opening_hours":null,"lat":2.7428,"lon":101.6864},{"id":"w1033454793","name":"KLIA Terminal 2 (Satellite Building)","category":"terminal","opening_hours":null,"lat":2.7396,"lon":101.6886},{"id":"w1033454803","name":"Pier J (Domestic)","category":"terminal","opening_hours":null,"lat":2.7442,"lon":101.6893},{"id":"w1033454802","name":"Pier K,L (Domestic/International)","category":"terminal","opening_hours":null,"lat":2.7408,"lon":101.6844},{"id":"w1033454789","name":"Pier P (International)","category":"terminal","opening_hours":null,"lat":2.7412,"lon":101.6911},{"id":"w1033454790","name":"Pier Q (International)","category":"terminal","opening_hours":null,"lat":2.7377,"lon":101.686},{"id":"w1033454788","name":"Skybridge","category":"terminal","opening_hours":null,"lat":2.7412,"lon":101.6875},{"id":"w297941817","name":"Terminal Bunga Raya","category":"terminal","opening_hours":null,"lat":2.749,"lon":101.699}]}
+{
+    "iata": "KUL",
+    "icao": "WMKK",
+    "name": "Kuala Lumpur International Airport (KLIA)",
+    "updated": "2026-12-04T05:48:31+00:00",
+    "total_count": 366,
+    "services": [
+        {
+            "id": "n11545725629",
+            "name": "Affin ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7533,
+            "lon": 101.7043
+        },
+        {
+            "id": "n11545694133",
+            "name": "Al Rajhi ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7546,
+            "lon": 101.7057
+        },
+        {
+            "id": "n11545694127",
+            "name": "AmBank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7458,
+            "lon": 101.7151
+        },
+        {
+            "id": "n11545725624",
+            "name": "Ambank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7538,
+            "lon": 101.7049
+        },
+        {
+            "id": "n11545725623",
+            "name": "Bank Islam ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7541,
+            "lon": 101.7051
+        },
+        {
+            "id": "n11545725625",
+            "name": "Bank Mulamat ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7539,
+            "lon": 101.7048
+        },
+        {
+            "id": "n11545694124",
+            "name": "CIMB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7324,
+            "lon": 101.7227
+        },
+        {
+            "id": "n11545694126",
+            "name": "CIMB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7326,
+            "lon": 101.7219
+        },
+        {
+            "id": "n11545694129",
+            "name": "CIMB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7524,
+            "lon": 101.7052
+        },
+        {
+            "id": "n11545725622",
+            "name": "CIMB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7542,
+            "lon": 101.7051
+        },
+        {
+            "id": "n11545725626",
+            "name": "CIMB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7532,
+            "lon": 101.7047
+        },
+        {
+            "id": "n11545725632",
+            "name": "CIMB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7546,
+            "lon": 101.7047
+        },
+        {
+            "id": "n4455632864",
+            "name": "CIMB Bank",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7431,
+            "lon": 101.6853,
+            "level": "3"
+        },
+        {
+            "id": "n12584778736",
+            "name": "CIMB Bank",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7454,
+            "lon": 101.6855
+        },
+        {
+            "id": "n11545694132",
+            "name": "Hong Leong ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7557,
+            "lon": 101.7054
+        },
+        {
+            "id": "n11545725628",
+            "name": "HSBC ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7536,
+            "lon": 101.7045
+        },
+        {
+            "id": "n4425419965",
+            "name": "Maybank",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 2.7415,
+            "lon": 101.6917
+        },
+        {
+            "id": "n11545694125",
+            "name": "Maybank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7335,
+            "lon": 101.7215
+        },
+        {
+            "id": "n11545694128",
+            "name": "Maybank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7476,
+            "lon": 101.7135
+        },
+        {
+            "id": "n11545694130",
+            "name": "Maybank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7533,
+            "lon": 101.7062
+        },
+        {
+            "id": "n11545694131",
+            "name": "Maybank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7536,
+            "lon": 101.7066
+        },
+        {
+            "id": "n11545725631",
+            "name": "Maybank ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7535,
+            "lon": 101.7041
+        },
+        {
+            "id": "n11545725627",
+            "name": "RHB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7542,
+            "lon": 101.7047
+        },
+        {
+            "id": "n11545725630",
+            "name": "RHB ATM",
+            "category": "atm",
+            "opening_hours": null,
+            "lat": 2.7535,
+            "lon": 101.7042
+        },
+        {
+            "id": "n4307211606",
+            "name": "Bones",
+            "category": "bar",
+            "opening_hours": null,
+            "lat": 2.7483,
+            "lon": 101.7137,
+            "level": "1"
+        },
+        {
+            "id": "n10252445413",
+            "name": "Boost Juice Bar",
+            "category": "bar",
+            "opening_hours": null,
+            "lat": 2.7481,
+            "lon": 101.7133,
+            "level": "2"
+        },
+        {
+            "id": "n11395317399",
+            "name": "Minum",
+            "category": "bar",
+            "opening_hours": null,
+            "lat": 2.7449,
+            "lon": 101.6828
+        },
+        {
+            "id": "n4307229593",
+            "name": "Sports Bar by Bones",
+            "category": "bar",
+            "opening_hours": null,
+            "lat": 2.7479,
+            "lon": 101.7139,
+            "level": "2"
+        },
+        {
+            "id": "n14004512262",
+            "name": "Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": null,
+            "lat": 2.7545,
+            "lon": 101.7039
+        },
+        {
+            "id": "n14004512264",
+            "name": "Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": null,
+            "lat": 2.7547,
+            "lon": 101.7044
+        },
+        {
+            "id": "n12803410832",
+            "name": "Terminal Bas KLIA T2 (Door 2 Level 1)",
+            "category": "bus_station",
+            "opening_hours": null,
+            "lat": 2.7453,
+            "lon": 101.6847,
+            "level": "1"
+        },
+        {
+            "id": "n3029426140",
+            "name": "Airport Limo Cafe",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7579,
+            "lon": 101.7246
+        },
+        {
+            "id": "n12311428471",
+            "name": "Café Mesra",
+            "category": "cafe",
+            "opening_hours": "\"During events\"",
+            "lat": 2.7597,
+            "lon": 101.7358
+        },
+        {
+            "id": "n4455632868",
+            "name": "Dome Cafe",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7436,
+            "lon": 101.6852,
+            "level": "3"
+        },
+        {
+            "id": "n13683589294",
+            "name": "Espresso",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7376,
+            "lon": 101.6858
+        },
+        {
+            "id": "n6505403385",
+            "name": "Gloria Jean's",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7415,
+            "lon": 101.6855
+        },
+        {
+            "id": "n14004512265",
+            "name": "Gloria Jean's",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7544,
+            "lon": 101.7045
+        },
+        {
+            "id": "n4455632873",
+            "name": "Hui Lau Shan",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.744,
+            "lon": 101.6859,
+            "level": "3"
+        },
+        {
+            "id": "n14004512257",
+            "name": "Kopi Kita",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7522,
+            "lon": 101.7057
+        },
+        {
+            "id": "n11025809774",
+            "name": "Lakeside",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7573,
+            "lon": 101.7313
+        },
+        {
+            "id": "n14004512271",
+            "name": "Little Canton",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7549,
+            "lon": 101.7049
+        },
+        {
+            "id": "n14004512269",
+            "name": "Loka Loka",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7547,
+            "lon": 101.7051
+        },
+        {
+            "id": "n12885961117",
+            "name": "Mixue",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7447,
+            "lon": 101.6844
+        },
+        {
+            "id": "n5506834282",
+            "name": "O'Briens",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.7143,
+            "level": "1"
+        },
+        {
+            "id": "n5787194653",
+            "name": "OldTown White Coffee",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7519,
+            "lon": 101.7055
+        },
+        {
+            "id": "n13839761420",
+            "name": "OldTown White Coffee",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7403,
+            "lon": 101.6837
+        },
+        {
+            "id": "n4455632881",
+            "name": "Puffy Buffy",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7436,
+            "lon": 101.6855,
+            "level": "3"
+        },
+        {
+            "id": "n4307210116",
+            "name": "Starbucks",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7486,
+            "lon": 101.7145,
+            "level": "1"
+        },
+        {
+            "id": "n4455632884",
+            "name": "Starbucks",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7438,
+            "lon": 101.6857,
+            "level": "3"
+        },
+        {
+            "id": "n12755509303",
+            "name": "Starbucks",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7474,
+            "lon": 101.714,
+            "level": "2"
+        },
+        {
+            "id": "n11221893134",
+            "name": "The Coffee Bean & Tea Leaf",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7472,
+            "lon": 101.7141,
+            "level": "1"
+        },
+        {
+            "id": "n12076569506",
+            "name": "The Coffee Bean & Tea Leaf",
+            "category": "cafe",
+            "opening_hours": "Mo-Su 06:00-00:00",
+            "lat": 2.7386,
+            "lon": 101.6875
+        },
+        {
+            "id": "n13839761421",
+            "name": "The Coffee Bean & Tea Leaf",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7405,
+            "lon": 101.684
+        },
+        {
+            "id": "n13839761423",
+            "name": "The Coffee Bean & Tea Leaf",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7432,
+            "lon": 101.6877
+        },
+        {
+            "id": "n14004512261",
+            "name": "The Coffee Bean & Tea Leaf",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7544,
+            "lon": 101.7039
+        },
+        {
+            "id": "n11400041217",
+            "name": "The Glasshouse Café & Bar",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7448,
+            "lon": 101.6826
+        },
+        {
+            "id": "n4455632888",
+            "name": "The Green Market",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7435,
+            "lon": 101.6852,
+            "level": "3"
+        },
+        {
+            "id": "n11222188591",
+            "name": "The LOAF",
+            "category": "cafe",
+            "opening_hours": null,
+            "lat": 2.7479,
+            "lon": 101.7131,
+            "level": "2"
+        },
+        {
+            "id": "n12066488466",
+            "name": "Sewa Kereta KLIA T2",
+            "category": "car_rental",
+            "opening_hours": null,
+            "lat": 2.7444,
+            "lon": 101.6843
+        },
+        {
+            "id": "w484132594",
+            "name": "KLIA Professional & Management College",
+            "category": "college",
+            "opening_hours": null,
+            "lat": 2.7664,
+            "lon": 101.6996
+        },
+        {
+            "id": "n13142963681",
+            "name": "Sick Bay",
+            "category": "doctors",
+            "opening_hours": null,
+            "lat": 2.7485,
+            "lon": 101.7141,
+            "level": "1"
+        },
+        {
+            "id": "w1330126006",
+            "name": "SIC Driving Experience Centre",
+            "category": "driver_training",
+            "opening_hours": null,
+            "lat": 2.7646,
+            "lon": 101.7315
+        },
+        {
+            "id": "n14004512260",
+            "name": "4Fingers Crispy Chicken",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7541,
+            "lon": 101.704
+        },
+        {
+            "id": "n4307210101",
+            "name": "Burger King",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7481,
+            "lon": 101.714,
+            "level": "2"
+        },
+        {
+            "id": "n11294673123",
+            "name": "Burger King",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7528,
+            "lon": 101.7059
+        },
+        {
+            "id": "n13839761422",
+            "name": "Burger King",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7406,
+            "lon": 101.6842
+        },
+        {
+            "id": "n13839761424",
+            "name": "Burger King",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7435,
+            "lon": 101.6883
+        },
+        {
+            "id": "n14004512263",
+            "name": "Burger King",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7543,
+            "lon": 101.7044
+        },
+        {
+            "id": "n4455632867",
+            "name": "Dim Sun on the Go",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.744,
+            "lon": 101.6863,
+            "level": "3"
+        },
+        {
+            "id": "n4425419933",
+            "name": "Dunkin'",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7412,
+            "lon": 101.6912
+        },
+        {
+            "id": "n4455632869",
+            "name": "Dunkin'",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7437,
+            "lon": 101.6855,
+            "level": "3"
+        },
+        {
+            "id": "n12514192738",
+            "name": "Dunkin'",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7517,
+            "lon": 101.7038,
+            "level": "4"
+        },
+        {
+            "id": "n14004512268",
+            "name": "Dunkin'",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7546,
+            "lon": 101.705
+        },
+        {
+            "id": "n4307226798",
+            "name": "Flight Club",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7488,
+            "lon": 101.713,
+            "level": "2"
+        },
+        {
+            "id": "n10252442170",
+            "name": "Flight club",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7477,
+            "lon": 101.7136,
+            "level": "2"
+        },
+        {
+            "id": "n11222201550",
+            "name": "JUICES",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7476,
+            "lon": 101.7136,
+            "level": "2"
+        },
+        {
+            "id": "n4455632876",
+            "name": "KFC",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7434,
+            "lon": 101.6867,
+            "level": "3"
+        },
+        {
+            "id": "n5131854942",
+            "name": "KFC",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7528,
+            "lon": 101.7057
+        },
+        {
+            "id": "n4455632878",
+            "name": "Marrybrown",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.744,
+            "lon": 101.686,
+            "level": "3"
+        },
+        {
+            "id": "n4744547621",
+            "name": "McDonald's",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7534,
+            "lon": 101.7046
+        },
+        {
+            "id": "n11359544185",
+            "name": "McDonald's",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7525,
+            "lon": 101.7056
+        },
+        {
+            "id": "n12401216308",
+            "name": "McDonald's",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7392,
+            "lon": 101.6886
+        },
+        {
+            "id": "n10252449452",
+            "name": "Nööödles",
+            "category": "fast_food",
+            "opening_hours": "Mo-Su 07:00-22:00",
+            "lat": 2.7474,
+            "lon": 101.7131,
+            "level": "2"
+        },
+        {
+            "id": "n13839761426",
+            "name": "Subway",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7442,
+            "lon": 101.6895
+        },
+        {
+            "id": "n4455632886",
+            "name": "Tasty D'Lite",
+            "category": "fast_food",
+            "opening_hours": null,
+            "lat": 2.7437,
+            "lon": 101.6854,
+            "level": "3"
+        },
+        {
+            "id": "w323392848",
+            "name": "Airport Fire Rescue Service (AFRS), KLIA Fire Station 1",
+            "category": "fire_station",
+            "opening_hours": null,
+            "lat": 2.7588,
+            "lon": 101.7106
+        },
+        {
+            "id": "w497393637",
+            "name": "Airport Fire Rescue Service (AFRS), KLIA Fire Station 2",
+            "category": "fire_station",
+            "opening_hours": null,
+            "lat": 2.7276,
+            "lon": 101.713
+        },
+        {
+            "id": "w502655556",
+            "name": "Airport Fire Rescue Service (AFRS), KLIA Fire Station 3",
+            "category": "fire_station",
+            "opening_hours": null,
+            "lat": 2.7246,
+            "lon": 101.6913
+        },
+        {
+            "id": "w1464864202",
+            "name": "LCTP Aerotrain Foodhub",
+            "category": "food_court",
+            "opening_hours": "07:30-22:00",
+            "lat": 2.7625,
+            "lon": 101.7022
+        },
+        {
+            "id": "w944725592",
+            "name": "Petronas",
+            "category": "fuel",
+            "opening_hours": "24/7",
+            "lat": 2.7578,
+            "lon": 101.7246
+        },
+        {
+            "id": "n3171484703",
+            "name": "Gate A10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7504,
+            "lon": 101.7022,
+            "level": "3"
+        },
+        {
+            "id": "n3171479911",
+            "name": "Gate A11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7508,
+            "lon": 101.7024,
+            "level": "3"
+        },
+        {
+            "id": "n3171483813",
+            "name": "Gate A2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.752,
+            "lon": 101.7045,
+            "level": "3"
+        },
+        {
+            "id": "n3171479912",
+            "name": "Gate A3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7516,
+            "lon": 101.7037,
+            "level": "3"
+        },
+        {
+            "id": "n3171484701",
+            "name": "Gate A4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7516,
+            "lon": 101.7039,
+            "level": "3"
+        },
+        {
+            "id": "n3171479908",
+            "name": "Gate A5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7514,
+            "lon": 101.7033,
+            "level": "3"
+        },
+        {
+            "id": "n3171484702",
+            "name": "Gate A6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7512,
+            "lon": 101.7033,
+            "level": "3"
+        },
+        {
+            "id": "n3171479909",
+            "name": "Gate A7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7512,
+            "lon": 101.703,
+            "level": "3"
+        },
+        {
+            "id": "n3171484700",
+            "name": "Gate A8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7508,
+            "lon": 101.7028,
+            "level": "3"
+        },
+        {
+            "id": "n3171479913",
+            "name": "Gate A9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.751,
+            "lon": 101.7027,
+            "level": "3"
+        },
+        {
+            "id": "n3171487353",
+            "name": "Gate B10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7546,
+            "lon": 101.7084
+        },
+        {
+            "id": "n3171494349",
+            "name": "Gate B11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.755,
+            "lon": 101.7086
+        },
+        {
+            "id": "n3171487354",
+            "name": "Gate B2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.753,
+            "lon": 101.7061
+        },
+        {
+            "id": "n3171494348",
+            "name": "Gate B3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7541,
+            "lon": 101.7073
+        },
+        {
+            "id": "n3171487351",
+            "name": "Gate B4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7535,
+            "lon": 101.7067
+        },
+        {
+            "id": "n3171494346",
+            "name": "Gate B5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7543,
+            "lon": 101.7076
+        },
+        {
+            "id": "n3171487356",
+            "name": "Gate B6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7539,
+            "lon": 101.7073
+        },
+        {
+            "id": "n3171494350",
+            "name": "Gate B7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7545,
+            "lon": 101.7079
+        },
+        {
+            "id": "n3171487355",
+            "name": "Gate B8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7542,
+            "lon": 101.7079
+        },
+        {
+            "id": "n3171494347",
+            "name": "Gate B9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7547,
+            "lon": 101.7082
+        },
+        {
+            "id": "n3171521536",
+            "name": "Gate C1",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7466,
+            "lon": 101.7124
+        },
+        {
+            "id": "n3171505743",
+            "name": "Gate C11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.749,
+            "lon": 101.7124
+        },
+        {
+            "id": "n3171511401",
+            "name": "Gate C12",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7492,
+            "lon": 101.7132
+        },
+        {
+            "id": "n3171505742",
+            "name": "Gate C13",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7494,
+            "lon": 101.7121
+        },
+        {
+            "id": "n3171511402",
+            "name": "Gate C14",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7498,
+            "lon": 101.7128
+        },
+        {
+            "id": "n3171505741",
+            "name": "Gate C15",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.75,
+            "lon": 101.7117
+        },
+        {
+            "id": "n3171511399",
+            "name": "Gate C16",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7504,
+            "lon": 101.7125
+        },
+        {
+            "id": "n3171506618",
+            "name": "Gate C17",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7504,
+            "lon": 101.7119
+        },
+        {
+            "id": "n3171505476",
+            "name": "Gate C2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7476,
+            "lon": 101.7123
+        },
+        {
+            "id": "n3171510110",
+            "name": "Gate C21",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7491,
+            "lon": 101.7146
+        },
+        {
+            "id": "n3171513946",
+            "name": "Gate C22",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7483,
+            "lon": 101.7148
+        },
+        {
+            "id": "n3171510109",
+            "name": "Gate C23",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7494,
+            "lon": 101.715
+        },
+        {
+            "id": "n3171513948",
+            "name": "Gate C24",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7487,
+            "lon": 101.7154
+        },
+        {
+            "id": "n3171510111",
+            "name": "Gate C25",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7498,
+            "lon": 101.7156
+        },
+        {
+            "id": "n3171513947",
+            "name": "Gate C26",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7491,
+            "lon": 101.7159
+        },
+        {
+            "id": "n3171512367",
+            "name": "Gate C27",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7497,
+            "lon": 101.716
+        },
+        {
+            "id": "n3171521535",
+            "name": "Gate C3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7463,
+            "lon": 101.7118
+        },
+        {
+            "id": "n3171514159",
+            "name": "Gate C31",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7469,
+            "lon": 101.7147
+        },
+        {
+            "id": "n3171530621",
+            "name": "Gate C32",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7467,
+            "lon": 101.7139
+        },
+        {
+            "id": "n3171514158",
+            "name": "Gate C33",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7465,
+            "lon": 101.715
+        },
+        {
+            "id": "n3171530620",
+            "name": "Gate C34",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7462,
+            "lon": 101.7143
+        },
+        {
+            "id": "n3171514160",
+            "name": "Gate C35",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.746,
+            "lon": 101.7154
+        },
+        {
+            "id": "n3171530618",
+            "name": "Gate C36",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7456,
+            "lon": 101.7147
+        },
+        {
+            "id": "n3171533374",
+            "name": "Gate C37",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7455,
+            "lon": 101.7153
+        },
+        {
+            "id": "n3171530619",
+            "name": "Gate C38",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7449,
+            "lon": 101.7151
+        },
+        {
+            "id": "n3171505477",
+            "name": "Gate C4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7472,
+            "lon": 101.7118
+        },
+        {
+            "id": "n3171505478",
+            "name": "Gate C6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7469,
+            "lon": 101.7113
+        },
+        {
+            "id": "n3171552688",
+            "name": "Gate F1",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7379,
+            "lon": 101.7142
+        },
+        {
+            "id": "n3171556177",
+            "name": "Gate F10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.733,
+            "lon": 101.711
+        },
+        {
+            "id": "n3171556179",
+            "name": "Gate F11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7325,
+            "lon": 101.7114
+        },
+        {
+            "id": "n3171552685",
+            "name": "Gate F2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7375,
+            "lon": 101.7136
+        },
+        {
+            "id": "n3171560822",
+            "name": "Gate F21",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7393,
+            "lon": 101.7159
+        },
+        {
+            "id": "n3171560823",
+            "name": "Gate F22",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7398,
+            "lon": 101.7166
+        },
+        {
+            "id": "n3171560824",
+            "name": "Gate F23",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7402,
+            "lon": 101.7172
+        },
+        {
+            "id": "n3171552690",
+            "name": "Gate F3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.737,
+            "lon": 101.713
+        },
+        {
+            "id": "n3171552684",
+            "name": "Gate F4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7366,
+            "lon": 101.7123
+        },
+        {
+            "id": "n3171552686",
+            "name": "Gate F5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7362,
+            "lon": 101.7117
+        },
+        {
+            "id": "n3171552687",
+            "name": "Gate F6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7358,
+            "lon": 101.7111
+        },
+        {
+            "id": "n3171552689",
+            "name": "Gate F7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7353,
+            "lon": 101.7104
+        },
+        {
+            "id": "n3171556180",
+            "name": "Gate F8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7344,
+            "lon": 101.7102
+        },
+        {
+            "id": "n3171556178",
+            "name": "Gate F9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7337,
+            "lon": 101.7106
+        },
+        {
+            "id": "n12514220232",
+            "name": "Gate G1",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7523,
+            "lon": 101.7046,
+            "level": "4"
+        },
+        {
+            "id": "n12514238101",
+            "name": "Gate G2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.752,
+            "lon": 101.7045,
+            "level": "4"
+        },
+        {
+            "id": "n12514078377",
+            "name": "Gate G4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7516,
+            "lon": 101.7039,
+            "level": "4"
+        },
+        {
+            "id": "n12514224421",
+            "name": "Gate G6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7512,
+            "lon": 101.7034,
+            "level": "4"
+        },
+        {
+            "id": "n6012811944",
+            "name": "Gate J1",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7436,
+            "lon": 101.6884
+        },
+        {
+            "id": "n6012811937",
+            "name": "Gate J10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7437,
+            "lon": 101.6887
+        },
+        {
+            "id": "n6012811949",
+            "name": "Gate J11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7447,
+            "lon": 101.69
+        },
+        {
+            "id": "n6012811938",
+            "name": "Gate J12",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7439,
+            "lon": 101.689
+        },
+        {
+            "id": "n6012811950",
+            "name": "Gate J13",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7449,
+            "lon": 101.6903
+        },
+        {
+            "id": "n6012811939",
+            "name": "Gate J14",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7441,
+            "lon": 101.6894
+        },
+        {
+            "id": "n6012811951",
+            "name": "Gate J15",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7452,
+            "lon": 101.6907
+        },
+        {
+            "id": "n6012811940",
+            "name": "Gate J16",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7443,
+            "lon": 101.6897
+        },
+        {
+            "id": "n2857892041",
+            "name": "Gate J17",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7454,
+            "lon": 101.691
+        },
+        {
+            "id": "n6012811941",
+            "name": "Gate J18",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7446,
+            "lon": 101.69
+        },
+        {
+            "id": "n6012811942",
+            "name": "Gate J20",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7448,
+            "lon": 101.6903
+        },
+        {
+            "id": "n6012811943",
+            "name": "Gate J22",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.745,
+            "lon": 101.6906
+        },
+        {
+            "id": "n6012811945",
+            "name": "Gate J3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7438,
+            "lon": 101.6887
+        },
+        {
+            "id": "n6012811934",
+            "name": "Gate J4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.743,
+            "lon": 101.6877
+        },
+        {
+            "id": "n6012811946",
+            "name": "Gate J5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7441,
+            "lon": 101.689
+        },
+        {
+            "id": "n6012811935",
+            "name": "Gate J6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7432,
+            "lon": 101.6881
+        },
+        {
+            "id": "n6012811947",
+            "name": "Gate J7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7443,
+            "lon": 101.6894
+        },
+        {
+            "id": "n6012811936",
+            "name": "Gate J8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7435,
+            "lon": 101.6884
+        },
+        {
+            "id": "n6012811948",
+            "name": "Gate J9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7445,
+            "lon": 101.6897
+        },
+        {
+            "id": "n6007214320",
+            "name": "Gate K1 / L1",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7414,
+            "lon": 101.6851
+        },
+        {
+            "id": "n6007214329",
+            "name": "Gate K10 / L10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7408,
+            "lon": 101.6844
+        },
+        {
+            "id": "n6007214331",
+            "name": "Gate K11 / L11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7403,
+            "lon": 101.6835
+        },
+        {
+            "id": "n6007214330",
+            "name": "Gate K12 / L12",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7405,
+            "lon": 101.6841
+        },
+        {
+            "id": "n6007214334",
+            "name": "Gate K13 / L13",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7401,
+            "lon": 101.6832
+        },
+        {
+            "id": "n6007214332",
+            "name": "Gate K14 / L14",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7403,
+            "lon": 101.6837
+        },
+        {
+            "id": "n6007214333",
+            "name": "Gate K16 / L16",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7401,
+            "lon": 101.6834
+        },
+        {
+            "id": "n6007214335",
+            "name": "Gate K18 / L18",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7399,
+            "lon": 101.6831
+        },
+        {
+            "id": "n6007214321",
+            "name": "Gate K2 / L2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7416,
+            "lon": 101.6857
+        },
+        {
+            "id": "n6007214336",
+            "name": "Gate K24/K22/K20",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7399,
+            "lon": 101.683
+        },
+        {
+            "id": "n6007214324",
+            "name": "Gate K3 / L3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7412,
+            "lon": 101.6848
+        },
+        {
+            "id": "n6007214322",
+            "name": "Gate K4 / L4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7414,
+            "lon": 101.6854
+        },
+        {
+            "id": "n6007214326",
+            "name": "Gate K5 / L5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.741,
+            "lon": 101.6844
+        },
+        {
+            "id": "n6007214323",
+            "name": "Gate K6 / L6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7412,
+            "lon": 101.685
+        },
+        {
+            "id": "n6007214328",
+            "name": "Gate K7 / L7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7407,
+            "lon": 101.6841
+        },
+        {
+            "id": "n6007214325",
+            "name": "Gate K8 / L8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.741,
+            "lon": 101.6847
+        },
+        {
+            "id": "n6007214327",
+            "name": "Gate K9 / L9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7405,
+            "lon": 101.6838
+        },
+        {
+            "id": "n12176225801",
+            "name": "Gate L20;L22",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7398,
+            "lon": 101.6829
+        },
+        {
+            "id": "n6004820186",
+            "name": "Gate P1",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7402,
+            "lon": 101.6895
+        },
+        {
+            "id": "n6004820195",
+            "name": "Gate P10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.742,
+            "lon": 101.6924
+        },
+        {
+            "id": "n6004820193",
+            "name": "Gate P11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7413,
+            "lon": 101.6912
+        },
+        {
+            "id": "n6004820196",
+            "name": "Gate P13",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7416,
+            "lon": 101.6915
+        },
+        {
+            "id": "n6004820197",
+            "name": "Gate P15",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7418,
+            "lon": 101.6918
+        },
+        {
+            "id": "n6004820198",
+            "name": "Gate P17",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.742,
+            "lon": 101.6921
+        },
+        {
+            "id": "n6004820199",
+            "name": "Gate P19",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7422,
+            "lon": 101.6924
+        },
+        {
+            "id": "n6004819584",
+            "name": "Gate P2",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7402,
+            "lon": 101.6898
+        },
+        {
+            "id": "n6004820200",
+            "name": "Gate P21",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7424,
+            "lon": 101.6928
+        },
+        {
+            "id": "n6004820188",
+            "name": "Gate P3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7404,
+            "lon": 101.6899
+        },
+        {
+            "id": "n6004820187",
+            "name": "Gate P4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7407,
+            "lon": 101.6904
+        },
+        {
+            "id": "n6004820189",
+            "name": "Gate P5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7407,
+            "lon": 101.6902
+        },
+        {
+            "id": "n6004820192",
+            "name": "Gate P6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7411,
+            "lon": 101.6911
+        },
+        {
+            "id": "n6004820190",
+            "name": "Gate P7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7409,
+            "lon": 101.6905
+        },
+        {
+            "id": "n6004820194",
+            "name": "Gate P8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7416,
+            "lon": 101.6918
+        },
+        {
+            "id": "n6004820191",
+            "name": "Gate P9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7411,
+            "lon": 101.6908
+        },
+        {
+            "id": "n3736819822",
+            "name": "Gate Q10",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7373,
+            "lon": 101.6854
+        },
+        {
+            "id": "n6007179485",
+            "name": "Gate Q11",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.738,
+            "lon": 101.6862
+        },
+        {
+            "id": "n6007156179",
+            "name": "Gate Q12",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7369,
+            "lon": 101.6849
+        },
+        {
+            "id": "n6007179486",
+            "name": "Gate Q13",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7377,
+            "lon": 101.6859
+        },
+        {
+            "id": "n6007156180",
+            "name": "Gate Q14",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7365,
+            "lon": 101.6843
+        },
+        {
+            "id": "n6007179487",
+            "name": "Gate Q15",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7375,
+            "lon": 101.6855
+        },
+        {
+            "id": "n6007179488",
+            "name": "Gate Q17",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7373,
+            "lon": 101.6852
+        },
+        {
+            "id": "n6007179489",
+            "name": "Gate Q19",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7371,
+            "lon": 101.6849
+        },
+        {
+            "id": "n6007179490",
+            "name": "Gate Q21",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7369,
+            "lon": 101.6846
+        },
+        {
+            "id": "n6007156181",
+            "name": "Gate Q3",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7388,
+            "lon": 101.6875
+        },
+        {
+            "id": "n6007156176",
+            "name": "Gate Q4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7384,
+            "lon": 101.6871
+        },
+        {
+            "id": "n6007156182",
+            "name": "Gate Q5",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7386,
+            "lon": 101.6872
+        },
+        {
+            "id": "n6007156177",
+            "name": "Gate Q6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.738,
+            "lon": 101.6866
+        },
+        {
+            "id": "n6007156183",
+            "name": "Gate Q7",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7384,
+            "lon": 101.6868
+        },
+        {
+            "id": "n6007156178",
+            "name": "Gate Q8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7377,
+            "lon": 101.686
+        },
+        {
+            "id": "n6007156184",
+            "name": "Gate Q9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 2.7382,
+            "lon": 101.6865
+        },
+        {
+            "id": "n4425419929",
+            "name": "Baskin-Robbins",
+            "category": "ice_cream",
+            "opening_hours": null,
+            "lat": 2.7408,
+            "lon": 101.6906
+        },
+        {
+            "id": "n12755488792",
+            "name": "Global Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.7139,
+            "level": "2"
+        },
+        {
+            "id": "n4748257224",
+            "name": "Golden Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 2.7471,
+            "lon": 101.7123,
+            "level": "2"
+        },
+        {
+            "id": "n4748257223",
+            "name": "Malaysia Airlines Golden Lounge (Domestic)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 2.7523,
+            "lon": 101.7052
+        },
+        {
+            "id": "n9455348714",
+            "name": "Plaza Premium Lounge",
+            "category": "lounge",
+            "opening_hours": "08:00-02:30",
+            "lat": 2.7486,
+            "lon": 101.7129,
+            "level": "2"
+        },
+        {
+            "id": "n11275328469",
+            "name": "Sama Sama Express -  The Airport Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 2.7464,
+            "lon": 101.7115
+        },
+        {
+            "id": "n11275328470",
+            "name": "Travel Club Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 2.7498,
+            "lon": 101.7123
+        },
+        {
+            "id": "n12755509893",
+            "name": "Travel Club Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 2.7485,
+            "lon": 101.7135,
+            "level": "2"
+        },
+        {
+            "id": "w107364064",
+            "name": "A1",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7595,
+            "lon": 101.729
+        },
+        {
+            "id": "w144536145",
+            "name": "A2",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7568,
+            "lon": 101.7281
+        },
+        {
+            "id": "w23410727",
+            "name": "A3",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7594,
+            "lon": 101.7267
+        },
+        {
+            "id": "w1109937652",
+            "name": "Airport Luggage Trolleys",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7558,
+            "lon": 101.7098
+        },
+        {
+            "id": "w1109937653",
+            "name": "Airport Luggage Trolleys",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7553,
+            "lon": 101.7095
+        },
+        {
+            "id": "w1109937655",
+            "name": "Airport Luggage Trolleys",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.75,
+            "lon": 101.7013
+        },
+        {
+            "id": "w1330598281",
+            "name": "Bay 1",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7618,
+            "lon": 101.7307
+        },
+        {
+            "id": "w1110475120",
+            "name": "Bus",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7393,
+            "lon": 101.7196
+        },
+        {
+            "id": "w1110475121",
+            "name": "Bus",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.739,
+            "lon": 101.7208
+        },
+        {
+            "id": "w864542822",
+            "name": "KLIA Pick-up Waiting Area",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7575,
+            "lon": 101.6976
+        },
+        {
+            "id": "w323392834",
+            "name": "Long Term Car Park (LTCP)",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7607,
+            "lon": 101.7009
+        },
+        {
+            "id": "w1033454784",
+            "name": "Medan Kereta",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.745,
+            "lon": 101.6849
+        },
+        {
+            "id": "w165372859",
+            "name": "PKW",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7385,
+            "lon": 101.7201
+        },
+        {
+            "id": "w24668242",
+            "name": "Short Term Car Park 'A'",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7546,
+            "lon": 101.7021
+        },
+        {
+            "id": "w24668244",
+            "name": "Short Term Car Park 'B'",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.755,
+            "lon": 101.7028
+        },
+        {
+            "id": "w1352536504",
+            "name": "Short Term Car Park 'C'",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.756,
+            "lon": 101.7042
+        },
+        {
+            "id": "w24668253",
+            "name": "Short Term Car Park 'D'",
+            "category": "parking",
+            "opening_hours": null,
+            "lat": 2.7565,
+            "lon": 101.7049
+        },
+        {
+            "id": "n12395369195",
+            "name": "Guardian",
+            "category": "pharmacy",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.7139,
+            "level": "1"
+        },
+        {
+            "id": "n8462953984",
+            "name": "Musolla KLIA",
+            "category": "place_of_worship",
+            "opening_hours": null,
+            "lat": 2.7551,
+            "lon": 101.7028
+        },
+        {
+            "id": "n10127547941",
+            "name": "Surau",
+            "category": "place_of_worship",
+            "opening_hours": null,
+            "lat": 2.7588,
+            "lon": 101.7318
+        },
+        {
+            "id": "n12287398003",
+            "name": "Mailbox (T1, Level 3, Door 8)",
+            "category": "post_box",
+            "opening_hours": null,
+            "lat": 2.7543,
+            "lon": 101.7036
+        },
+        {
+            "id": "n12883610950",
+            "name": "ABC One Bistro",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7448,
+            "lon": 101.6842
+        },
+        {
+            "id": "n5219055022",
+            "name": "Ali Maju Downtown KLIA",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7683,
+            "lon": 101.6967
+        },
+        {
+            "id": "n4455632862",
+            "name": "Bibik Heritage",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7437,
+            "lon": 101.6856,
+            "level": "3"
+        },
+        {
+            "id": "n4455632863",
+            "name": "Bumbu Desa",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7439,
+            "lon": 101.6864,
+            "level": "3"
+        },
+        {
+            "id": "n10252373555",
+            "name": "Grandmama’s",
+            "category": "restaurant",
+            "opening_hours": "Mo-Su 06:00-02:00",
+            "lat": 2.7475,
+            "lon": 101.7137,
+            "level": "2"
+        },
+        {
+            "id": "n10028854017",
+            "name": "Hadramawt",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7436,
+            "lon": 101.6853,
+            "level": "1"
+        },
+        {
+            "id": "n11185299833",
+            "name": "Hard Rock Cafe",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7474,
+            "lon": 101.7138,
+            "level": "2"
+        },
+        {
+            "id": "n11631780661",
+            "name": "Jibby Jow",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7476,
+            "lon": 101.714,
+            "level": "2"
+        },
+        {
+            "id": "n4455632874",
+            "name": "Johnny Rockets",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7441,
+            "lon": 101.6858,
+            "level": "3"
+        },
+        {
+            "id": "n11400041216",
+            "name": "Makanan",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7449,
+            "lon": 101.6827
+        },
+        {
+            "id": "n12066231070",
+            "name": "Mee Tarik Warisan Asli",
+            "category": "restaurant",
+            "opening_hours": "Mo-Su 06:00-23:45",
+            "lat": 2.7451,
+            "lon": 101.685
+        },
+        {
+            "id": "n4455632880",
+            "name": "Papparich Express",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7441,
+            "lon": 101.6861,
+            "level": "3"
+        },
+        {
+            "id": "n10127497583",
+            "name": "Pizza Hut",
+            "category": "restaurant",
+            "opening_hours": "\"During events\"",
+            "lat": 2.7597,
+            "lon": 101.7359
+        },
+        {
+            "id": "n14004512266",
+            "name": "Snek & Co",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7547,
+            "lon": 101.7045
+        },
+        {
+            "id": "n13683552149",
+            "name": "Taste Of India",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7385,
+            "lon": 101.6871
+        },
+        {
+            "id": "n6478906285",
+            "name": "The Glasshouse",
+            "category": "restaurant",
+            "opening_hours": null,
+            "lat": 2.7349,
+            "lon": 101.7223
+        },
+        {
+            "id": "w323392852",
+            "name": "Malaysia Airports Training Centre",
+            "category": "school",
+            "opening_hours": null,
+            "lat": 2.759,
+            "lon": 101.6991
+        },
+        {
+            "id": "w1330598285",
+            "name": "Malaysia Aviation Academy",
+            "category": "school",
+            "opening_hours": null,
+            "lat": 2.7512,
+            "lon": 101.7383
+        },
+        {
+            "id": "n4455632866",
+            "name": "Carlo Rino",
+            "category": "shop:accessories",
+            "opening_hours": null,
+            "lat": 2.743,
+            "lon": 101.6866,
+            "level": "3"
+        },
+        {
+            "id": "n4455632870",
+            "name": "Eraman Liquor & Tobacco",
+            "category": "shop:alcohol",
+            "opening_hours": null,
+            "lat": 2.7421,
+            "lon": 101.6866,
+            "level": "3"
+        },
+        {
+            "id": "n4455632871",
+            "name": "Eraman Wine and Cigar KLIA2",
+            "category": "shop:alcohol",
+            "opening_hours": null,
+            "lat": 2.7423,
+            "lon": 101.6868,
+            "level": "3"
+        },
+        {
+            "id": "n4307243590",
+            "name": "Erman Malaysia",
+            "category": "shop:alcohol",
+            "opening_hours": null,
+            "lat": 2.7469,
+            "lon": 101.7122
+        },
+        {
+            "id": "n12755475554",
+            "name": "Tory Burch",
+            "category": "shop:bag",
+            "opening_hours": null,
+            "lat": 2.7473,
+            "lon": 101.7142,
+            "level": "1"
+        },
+        {
+            "id": "n12074803469",
+            "name": "Auntie Anne's",
+            "category": "shop:bakery",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "lat": 2.7446,
+            "lon": 101.6854
+        },
+        {
+            "id": "n12395392021",
+            "name": "Paul",
+            "category": "shop:bakery",
+            "opening_hours": null,
+            "lat": 2.7483,
+            "lon": 101.7141,
+            "level": "2"
+        },
+        {
+            "id": "n4455634589",
+            "name": "The Loaf KLIA2",
+            "category": "shop:bakery",
+            "opening_hours": null,
+            "lat": 2.7438,
+            "lon": 101.6859,
+            "level": "3"
+        },
+        {
+            "id": "n4307150802",
+            "name": "Colours & Fragrances",
+            "category": "shop:beauty",
+            "opening_hours": null,
+            "lat": 2.7476,
+            "lon": 101.7137
+        },
+        {
+            "id": "n4425419934",
+            "name": "Elianto",
+            "category": "shop:beauty",
+            "opening_hours": null,
+            "lat": 2.7405,
+            "lon": 101.69
+        },
+        {
+            "id": "n4307251592",
+            "name": "shu uemura",
+            "category": "shop:beauty",
+            "opening_hours": null,
+            "lat": 2.7481,
+            "lon": 101.7134
+        },
+        {
+            "id": "n4455632865",
+            "name": "Caring Pharmacy",
+            "category": "shop:chemist",
+            "opening_hours": null,
+            "lat": 2.7417,
+            "lon": 101.6859,
+            "level": "3"
+        },
+        {
+            "id": "n4455632879",
+            "name": "Mylife Heathcare",
+            "category": "shop:chemist",
+            "opening_hours": null,
+            "lat": 2.7425,
+            "lon": 101.6858,
+            "level": "3"
+        },
+        {
+            "id": "n12755510669",
+            "name": "Läderach",
+            "category": "shop:chocolate",
+            "opening_hours": null,
+            "lat": 2.7488,
+            "lon": 101.7128,
+            "level": "1"
+        },
+        {
+            "id": "n4425419932",
+            "name": "Butik Sofia Iman",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.741,
+            "lon": 101.691
+        },
+        {
+            "id": "n12074659469",
+            "name": "Felancy",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7448,
+            "lon": 101.6855
+        },
+        {
+            "id": "n4307150796",
+            "name": "Giorgio Armani",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7478,
+            "lon": 101.7134
+        },
+        {
+            "id": "n4307198996",
+            "name": "Hermès",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7475,
+            "lon": 101.7139,
+            "level": "1"
+        },
+        {
+            "id": "n12755503690",
+            "name": "Hugo Boss",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.7139
+        },
+        {
+            "id": "n12755511823",
+            "name": "Kapten Batik",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7482,
+            "lon": 101.7143,
+            "level": "1"
+        },
+        {
+            "id": "n12755508343",
+            "name": "Michael Kors",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7474,
+            "lon": 101.7142,
+            "level": "1"
+        },
+        {
+            "id": "n12066243570",
+            "name": "OC (Original Classic)",
+            "category": "shop:clothes",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "lat": 2.7447,
+            "lon": 101.6857
+        },
+        {
+            "id": "n12755488793",
+            "name": "Victoria's Secret",
+            "category": "shop:clothes",
+            "opening_hours": null,
+            "lat": 2.7486,
+            "lon": 101.7129,
+            "level": "1"
+        },
+        {
+            "id": "n12755490430",
+            "name": "Bacha Coffee",
+            "category": "shop:coffee",
+            "opening_hours": null,
+            "lat": 2.7478,
+            "lon": 101.714
+        },
+        {
+            "id": "n4307226796",
+            "name": "Chocolates at satellite",
+            "category": "shop:confectionery",
+            "opening_hours": null,
+            "lat": 2.7481,
+            "lon": 101.7141,
+            "level": "1"
+        },
+        {
+            "id": "n13713897801",
+            "name": "7-Eleven",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7431,
+            "lon": 101.6878
+        },
+        {
+            "id": "n4425419928",
+            "name": "Airside Shoppe",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7409,
+            "lon": 101.6908
+        },
+        {
+            "id": "n13839761425",
+            "name": "Airside Shoppe",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7442,
+            "lon": 101.6894
+        },
+        {
+            "id": "n12074721469",
+            "name": "emart24",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 2.7443,
+            "lon": 101.6859
+        },
+        {
+            "id": "n14004512270",
+            "name": "eXPRESS",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7547,
+            "lon": 101.7052
+        },
+        {
+            "id": "n4455632875",
+            "name": "KK Super Mart",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7431,
+            "lon": 101.6867,
+            "level": "3"
+        },
+        {
+            "id": "n4425419937",
+            "name": "myNEWS.com",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7404,
+            "lon": 101.69
+        },
+        {
+            "id": "n12206668378",
+            "name": "myNEWS.com",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7375,
+            "lon": 101.6857
+        },
+        {
+            "id": "n13839761419",
+            "name": "myNEWS.com",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7402,
+            "lon": 101.6835
+        },
+        {
+            "id": "w445088686",
+            "name": "Petronas",
+            "category": "shop:convenience",
+            "opening_hours": null,
+            "lat": 2.7655,
+            "lon": 101.6851
+        },
+        {
+            "id": "n12755503722",
+            "name": "Bath & Body Works",
+            "category": "shop:cosmetics",
+            "opening_hours": null,
+            "lat": 2.7482,
+            "lon": 101.7132,
+            "level": "1"
+        },
+        {
+            "id": "n4455632861",
+            "name": "Beauty Express",
+            "category": "shop:cosmetics",
+            "opening_hours": null,
+            "lat": 2.7429,
+            "lon": 101.6865,
+            "level": "3"
+        },
+        {
+            "id": "n11185299831",
+            "name": "CHANEL",
+            "category": "shop:cosmetics",
+            "opening_hours": null,
+            "lat": 2.7477,
+            "lon": 101.7137,
+            "level": "1"
+        },
+        {
+            "id": "n12644693956",
+            "name": "Heinemann",
+            "category": "shop:cosmetics",
+            "opening_hours": null,
+            "lat": 2.7425,
+            "lon": 101.6859
+        },
+        {
+            "id": "n4307229190",
+            "name": "MAC Cosmetics",
+            "category": "shop:cosmetics",
+            "opening_hours": null,
+            "lat": 2.7482,
+            "lon": 101.7134
+        },
+        {
+            "id": "n4455632887",
+            "name": "The Body Shop",
+            "category": "shop:cosmetics",
+            "opening_hours": null,
+            "lat": 2.743,
+            "lon": 101.6866,
+            "level": "3"
+        },
+        {
+            "id": "n4455632860",
+            "name": "Be Duty Free",
+            "category": "shop:department_store",
+            "opening_hours": null,
+            "lat": 2.742,
+            "lon": 101.6869,
+            "level": "3"
+        },
+        {
+            "id": "n11221893135",
+            "name": "Metapod",
+            "category": "shop:electronics",
+            "opening_hours": null,
+            "lat": 2.7472,
+            "lon": 101.7139
+        },
+        {
+            "id": "n11222432905",
+            "name": "Sony",
+            "category": "shop:electronics",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.714,
+            "level": "1"
+        },
+        {
+            "id": "n12755506710",
+            "name": "Bvlgari",
+            "category": "shop:fashion_accessories",
+            "opening_hours": null,
+            "lat": 2.7477,
+            "lon": 101.714,
+            "level": "1"
+        },
+        {
+            "id": "n4455632872",
+            "name": "Heng Heng Local Delights",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7426,
+            "lon": 101.6859,
+            "level": "3"
+        },
+        {
+            "id": "n4307211608",
+            "name": "Home Gift",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.749,
+            "lon": 101.7129
+        },
+        {
+            "id": "n12514235513",
+            "name": "Little Malaysia",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7513,
+            "lon": 101.7034,
+            "level": "4"
+        },
+        {
+            "id": "n12755478383",
+            "name": "Little Malaysia",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7481,
+            "lon": 101.7141,
+            "level": "1"
+        },
+        {
+            "id": "n12755503385",
+            "name": "Little Malaysia",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7472,
+            "lon": 101.7139,
+            "level": "1"
+        },
+        {
+            "id": "n10127495314",
+            "name": "Merchandise",
+            "category": "shop:gift",
+            "opening_hours": "\"During events\"",
+            "lat": 2.7595,
+            "lon": 101.7316
+        },
+        {
+            "id": "n12395392350",
+            "name": "Rock Shop",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7474,
+            "lon": 101.7138,
+            "level": "2"
+        },
+        {
+            "id": "n12755456391",
+            "name": "Royal Selangor",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7483,
+            "lon": 101.7138
+        },
+        {
+            "id": "n12755505826",
+            "name": "Sense of Malaysia",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7482,
+            "lon": 101.7142,
+            "level": "1"
+        },
+        {
+            "id": "n4455632883",
+            "name": "Spirit of Asia",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7426,
+            "lon": 101.686,
+            "level": "3"
+        },
+        {
+            "id": "n11222432906",
+            "name": "Taste of Malaysia",
+            "category": "shop:gift",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.714,
+            "level": "1"
+        },
+        {
+            "id": "n10028853917",
+            "name": "MBG Fruit Shop",
+            "category": "shop:greengrocer",
+            "opening_hours": null,
+            "lat": 2.7441,
+            "lon": 101.6849,
+            "level": "1"
+        },
+        {
+            "id": "n4455632882",
+            "name": "Royal Selangor KLIA2",
+            "category": "shop:houseware",
+            "opening_hours": null,
+            "lat": 2.7427,
+            "lon": 101.6861,
+            "level": "3"
+        },
+        {
+            "id": "n12755507882",
+            "name": "Borneo Pearls Luxe",
+            "category": "shop:jewelry",
+            "opening_hours": null,
+            "lat": 2.7473,
+            "lon": 101.7139,
+            "level": "1"
+        },
+        {
+            "id": "n11222188592",
+            "name": "illu",
+            "category": "shop:kiosk",
+            "opening_hours": null,
+            "lat": 2.7486,
+            "lon": 101.7137,
+            "level": "2"
+        },
+        {
+            "id": "w1033454782",
+            "name": "Gateway@klia2",
+            "category": "shop:mall",
+            "opening_hours": null,
+            "lat": 2.7442,
+            "lon": 101.6854
+        },
+        {
+            "id": "n4455634590",
+            "name": "WHSmith",
+            "category": "shop:newsagent",
+            "opening_hours": null,
+            "lat": 2.7429,
+            "lon": 101.6864,
+            "level": "3"
+        },
+        {
+            "id": "n14078331150",
+            "name": "WHSmith",
+            "category": "shop:newsagent",
+            "opening_hours": null,
+            "lat": 2.747,
+            "lon": 101.7142,
+            "level": "1"
+        },
+        {
+            "id": "n11222432904",
+            "name": "WHSmith EXPRESS",
+            "category": "shop:newsagent",
+            "opening_hours": null,
+            "lat": 2.7485,
+            "lon": 101.714,
+            "level": "1"
+        },
+        {
+            "id": "n12755508963",
+            "name": "Sunglass Hut",
+            "category": "shop:optician",
+            "opening_hours": null,
+            "lat": 2.7474,
+            "lon": 101.7138,
+            "level": "1"
+        },
+        {
+            "id": "n4307251591",
+            "name": "Dimensi Beauty",
+            "category": "shop:perfumery",
+            "opening_hours": null,
+            "lat": 2.7485,
+            "lon": 101.7135,
+            "level": "1"
+        },
+        {
+            "id": "n12755507881",
+            "name": "Dior",
+            "category": "shop:perfumery",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.7133,
+            "level": "1"
+        },
+        {
+            "id": "n12755494586",
+            "name": "Perfumes & Cosmetics",
+            "category": "shop:perfumery",
+            "opening_hours": null,
+            "lat": 2.7478,
+            "lon": 101.7138,
+            "level": "1"
+        },
+        {
+            "id": "n12755509302",
+            "name": "True colors",
+            "category": "shop:perfumery",
+            "opening_hours": null,
+            "lat": 2.7475,
+            "lon": 101.7138,
+            "level": "1"
+        },
+        {
+            "id": "n12074659369",
+            "name": "Fipper",
+            "category": "shop:shoes",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "lat": 2.7448,
+            "lon": 101.6854
+        },
+        {
+            "id": "n11631794051",
+            "name": "Eraman Duty Free",
+            "category": "shop:supermarket",
+            "opening_hours": null,
+            "lat": 2.7475,
+            "lon": 101.7133,
+            "level": "1"
+        },
+        {
+            "id": "n9290816912",
+            "name": "Jaya Grocer",
+            "category": "shop:supermarket",
+            "opening_hours": null,
+            "lat": 2.7443,
+            "lon": 101.6848
+        },
+        {
+            "id": "n6578480285",
+            "name": "U Mobile",
+            "category": "shop:telecommunication",
+            "opening_hours": null,
+            "lat": 2.7441,
+            "lon": 101.6859
+        },
+        {
+            "id": "n4455632859",
+            "name": "Air Asia Ticketing KLIA2",
+            "category": "shop:ticket",
+            "opening_hours": null,
+            "lat": 2.743,
+            "lon": 101.6853,
+            "level": "3"
+        },
+        {
+            "id": "n6687281185",
+            "name": "Air Asia Weight Control (Gates L, P, Q)",
+            "category": "shop:ticket",
+            "opening_hours": null,
+            "lat": 2.7411,
+            "lon": 101.6874
+        },
+        {
+            "id": "n13713897101",
+            "name": "Bus Tickets To Kuala Lumpur",
+            "category": "shop:ticket",
+            "opening_hours": null,
+            "lat": 2.7453,
+            "lon": 101.685
+        },
+        {
+            "id": "n10127547928",
+            "name": "Ticket Counter",
+            "category": "shop:ticket",
+            "opening_hours": null,
+            "lat": 2.7589,
+            "lon": 101.7308
+        },
+        {
+            "id": "n4307211592",
+            "name": "Cigars duty free",
+            "category": "shop:tobacco",
+            "opening_hours": null,
+            "lat": 2.7476,
+            "lon": 101.7135,
+            "level": "1"
+        },
+        {
+            "id": "n4307226797",
+            "name": "Hamleys",
+            "category": "shop:toys",
+            "opening_hours": null,
+            "lat": 2.7488,
+            "lon": 101.7132
+        },
+        {
+            "id": "n10226871409",
+            "name": "Toys R Us",
+            "category": "shop:toys",
+            "opening_hours": "Mo-Su 10:00-22:00",
+            "lat": 2.7437,
+            "lon": 101.6849
+        },
+        {
+            "id": "n12755456292",
+            "name": "Coach",
+            "category": "shop:watches",
+            "opening_hours": null,
+            "lat": 2.7475,
+            "lon": 101.7141,
+            "level": "1"
+        },
+        {
+            "id": "n12755493069",
+            "name": "Time",
+            "category": "shop:watches",
+            "opening_hours": null,
+            "lat": 2.7484,
+            "lon": 101.7131,
+            "level": "1"
+        },
+        {
+            "id": "n4425419936",
+            "name": "Upin & Ipin Shoppe",
+            "category": "shop:yes",
+            "opening_hours": null,
+            "lat": 2.7407,
+            "lon": 101.6903
+        },
+        {
+            "id": "n12885961116",
+            "name": "KLIA Terminal 2 - e-hailing (Door 5 Level 1)",
+            "category": "taxi",
+            "opening_hours": null,
+            "lat": 2.7445,
+            "lon": 101.6844
+        },
+        {
+            "id": "r6848621",
+            "name": "KLIA Terminal 1 (Main Building)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7527,
+            "lon": 101.7055
+        },
+        {
+            "id": "r4504617",
+            "name": "KLIA Terminal 1 (Satellite Building)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.748,
+            "lon": 101.7137
+        },
+        {
+            "id": "r13829161",
+            "name": "KLIA Terminal 2",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7413,
+            "lon": 101.6873
+        },
+        {
+            "id": "w1033454787",
+            "name": "KLIA Terminal 2 (Main Building)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7428,
+            "lon": 101.6864
+        },
+        {
+            "id": "w1033454793",
+            "name": "KLIA Terminal 2 (Satellite Building)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7396,
+            "lon": 101.6886
+        },
+        {
+            "id": "w1033454803",
+            "name": "Pier J (Domestic)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7442,
+            "lon": 101.6893
+        },
+        {
+            "id": "w1033454802",
+            "name": "Pier K,L (Domestic/International)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7408,
+            "lon": 101.6844
+        },
+        {
+            "id": "w1033454789",
+            "name": "Pier P (International)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7412,
+            "lon": 101.6911
+        },
+        {
+            "id": "w1033454790",
+            "name": "Pier Q (International)",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7377,
+            "lon": 101.686
+        },
+        {
+            "id": "w1033454788",
+            "name": "Skybridge",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.7412,
+            "lon": 101.6875
+        },
+        {
+            "id": "w297941817",
+            "name": "Terminal Bunga Raya",
+            "category": "terminal",
+            "opening_hours": null,
+            "lat": 2.749,
+            "lon": 101.699
+        }
+    ]
+}

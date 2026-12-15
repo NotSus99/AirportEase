@@ -1,0 +1,256 @@
+{
+    "iata": "HND",
+    "icao": "RJTT",
+    "name": "Tokyo Haneda Airport",
+    "total_count": 28,
+    "services": [
+        {
+            "id": "n_hnd_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 35.5494,
+            "lon": 139.7845
+        },
+        {
+            "id": "n_hnd_term_02",
+            "name": "Terminal 2",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 35.5512,
+            "lon": 139.7885
+        },
+        {
+            "id": "n_hnd_term_03",
+            "name": "Terminal 3 (International)",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 35.5442,
+            "lon": 139.7685
+        },
+        {
+            "id": "n_hnd_gate_01",
+            "name": "Terminal 1 Gates (1-24)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 35.5494,
+            "lon": 139.7845,
+            "level": "2"
+        },
+        {
+            "id": "n_hnd_gate_02",
+            "name": "Terminal 2 Gates (51-73)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 35.5512,
+            "lon": 139.7885,
+            "level": "2"
+        },
+        {
+            "id": "n_hnd_gate_03",
+            "name": "Terminal 3 Gates (105-149)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 35.5442,
+            "lon": 139.7685,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_atm_01",
+            "name": "Seven Bank ATM (T3)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 35.5441,
+            "lon": 139.7686,
+            "level": "2"
+        },
+        {
+            "id": "n_hnd_fx_01",
+            "name": "Travelex Currency Exchange (T3)",
+            "category": "bureau_de_change",
+            "opening_hours": "24/7",
+            "lat": 35.5442,
+            "lon": 139.7687,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_cafe_01",
+            "name": "Starbucks Coffee (T3)",
+            "category": "cafe",
+            "opening_hours": "06:30-22:00",
+            "lat": 35.5444,
+            "lon": 139.7685,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_rest_01",
+            "name": "Edo Koji Dining Street (T3)",
+            "category": "food_court",
+            "opening_hours": "07:00-23:00",
+            "lat": 35.5443,
+            "lon": 139.7684,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_rest_02",
+            "name": "Rokurinsha Ramen (T3)",
+            "category": "restaurant",
+            "opening_hours": "24/7",
+            "lat": 35.5445,
+            "lon": 139.7683,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_shop_01",
+            "name": "TIAT DUTY FREE SHOP CENTRAL (T3)",
+            "category": "shop:department_store",
+            "opening_hours": "24/7",
+            "lat": 35.5444,
+            "lon": 139.7682,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_conv_01",
+            "name": "7-Eleven (T3 Arrivals)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 35.544,
+            "lon": 139.7688,
+            "level": "1"
+        },
+        {
+            "id": "n_hnd_pharm_01",
+            "name": "Matsumoto Kiyoshi (T3)",
+            "category": "pharmacy",
+            "opening_hours": "07:00-22:00",
+            "lat": 35.5443,
+            "lon": 139.7686,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_bus_01",
+            "name": "Airport Limousine Bus Terminal (T3)",
+            "category": "bus_station",
+            "opening_hours": "05:00-00:30",
+            "lat": 35.5439,
+            "lon": 139.7689,
+            "level": "1"
+        },
+        {
+            "id": "n_hnd_park_01",
+            "name": "P1-P5 Parking Garages",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 35.548,
+            "lon": 139.782
+        },
+        {
+            "id": "n_hnd_lounge_01",
+            "name": "JAL First Class Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-01:55",
+            "lat": 35.5446,
+            "lon": 139.7682,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_lounge_02",
+            "name": "JAL Sakura Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "04:30-01:55",
+            "lat": 35.5445,
+            "lon": 139.7684,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_lounge_03",
+            "name": "JAL Sakura Lounge Sky View (T3 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-12:30",
+            "lat": 35.5447,
+            "lon": 139.7686,
+            "level": "5"
+        },
+        {
+            "id": "n_hnd_lounge_04",
+            "name": "ANA Suite Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "05:00-01:00",
+            "lat": 35.5439,
+            "lon": 139.768,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_lounge_05",
+            "name": "ANA Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "05:00-01:00",
+            "lat": 35.544,
+            "lon": 139.7681,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_lounge_06",
+            "name": "ANA Lounge (T2 International)",
+            "category": "lounge",
+            "opening_hours": "05:00-00:30",
+            "lat": 35.5515,
+            "lon": 139.789,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_lounge_07",
+            "name": "Cathay Pacific Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "07:30-17:00",
+            "lat": 35.5448,
+            "lon": 139.7688,
+            "level": "6"
+        },
+        {
+            "id": "n_hnd_lounge_08",
+            "name": "Delta Sky Club (T3 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-21:00",
+            "lat": 35.545,
+            "lon": 139.769,
+            "level": "5"
+        },
+        {
+            "id": "n_hnd_lounge_09",
+            "name": "TIAT Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 35.5443,
+            "lon": 139.7683,
+            "level": "4"
+        },
+        {
+            "id": "n_hnd_lounge_10",
+            "name": "SKY LOUNGE SOUTH (T3 International)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 35.5438,
+            "lon": 139.7678,
+            "level": "3"
+        },
+        {
+            "id": "n_hnd_lounge_11",
+            "name": "POWER LOUNGE CENTRAL (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-20:30",
+            "lat": 35.5494,
+            "lon": 139.7846,
+            "level": "1"
+        },
+        {
+            "id": "n_hnd_lounge_12",
+            "name": "POWER LOUNGE NORTH (T2 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-21:30",
+            "lat": 35.5518,
+            "lon": 139.7888,
+            "level": "3"
+        }
+    ]
+}

@@ -1,0 +1,167 @@
+{
+    "iata": "HAN",
+    "icao": "VVNB",
+    "name": "Noi Bai International Airport",
+    "total_count": 18,
+    "services": [
+        {
+            "id": "n_han_term_01",
+            "name": "Terminal 1 (Domestic)",
+            "category": "terminal",
+            "opening_hours": "04:30-23:30",
+            "lat": 21.2188,
+            "lon": 105.8042
+        },
+        {
+            "id": "n_han_term_02",
+            "name": "Terminal 2 (International)",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 21.2215,
+            "lon": 105.7955
+        },
+        {
+            "id": "n_han_gate_01",
+            "name": "Terminal 2 Gates (20-36)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 21.2217,
+            "lon": 105.7952,
+            "level": "3"
+        },
+        {
+            "id": "n_han_atm_01",
+            "name": "Vietcombank & BIDV ATMs (T2)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 21.2213,
+            "lon": 105.7956,
+            "level": "1"
+        },
+        {
+            "id": "n_han_fx_01",
+            "name": "VietinBank Currency Exchange (T2)",
+            "category": "bureau_de_change",
+            "opening_hours": "24/7",
+            "lat": 21.2214,
+            "lon": 105.7957,
+            "level": "1"
+        },
+        {
+            "id": "n_han_cafe_01",
+            "name": "Highlands Coffee (T2)",
+            "category": "cafe",
+            "opening_hours": "06:00-00:00",
+            "lat": 21.2215,
+            "lon": 105.7954,
+            "level": "3"
+        },
+        {
+            "id": "n_han_ff_01",
+            "name": "Burger King (T2)",
+            "category": "fast_food",
+            "opening_hours": "06:00-01:00",
+            "lat": 21.2216,
+            "lon": 105.7953,
+            "level": "3"
+        },
+        {
+            "id": "n_han_rest_01",
+            "name": "Big Bowl Pho (T2)",
+            "category": "restaurant",
+            "opening_hours": "06:00-01:00",
+            "lat": 21.2215,
+            "lon": 105.7955,
+            "level": "3"
+        },
+        {
+            "id": "n_han_shop_01",
+            "name": "NIA Duty Free (T2)",
+            "category": "shop:department_store",
+            "opening_hours": "06:00-02:00",
+            "lat": 21.2217,
+            "lon": 105.7954,
+            "level": "3"
+        },
+        {
+            "id": "n_han_sim_01",
+            "name": "Viettel & Vinaphone SIM Kiosks (T2 Arrivals)",
+            "category": "shop:telecommunication",
+            "opening_hours": "24/7",
+            "lat": 21.2212,
+            "lon": 105.7956,
+            "level": "1"
+        },
+        {
+            "id": "n_han_bus_01",
+            "name": "Noi Bai Airport Express Bus Stop (Route 86)",
+            "category": "bus_station",
+            "opening_hours": "05:30-23:00",
+            "lat": 21.221,
+            "lon": 105.7958,
+            "level": "1"
+        },
+        {
+            "id": "n_han_park_01",
+            "name": "T1 & T2 Parking Lots",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 21.2205,
+            "lon": 105.796
+        },
+        {
+            "id": "n_han_lounge_01",
+            "name": "Vietnam Airlines Lotus Lounge (T2 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-02:00",
+            "lat": 21.2215,
+            "lon": 105.7952,
+            "level": "4"
+        },
+        {
+            "id": "n_han_lounge_02",
+            "name": "Vietnam Airlines Lotus Lounge (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:00-22:30",
+            "lat": 21.2189,
+            "lon": 105.804,
+            "level": "3"
+        },
+        {
+            "id": "n_han_lounge_03",
+            "name": "Song Hong Premium Lounge (T2 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-02:00",
+            "lat": 21.2214,
+            "lon": 105.7958,
+            "level": "4"
+        },
+        {
+            "id": "n_han_lounge_04",
+            "name": "Song Hong Business Lounge (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "04:30-23:00",
+            "lat": 21.2188,
+            "lon": 105.8045,
+            "level": "3"
+        },
+        {
+            "id": "n_han_lounge_05",
+            "name": "Bamboo Airways First Lounge (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "04:30-22:30",
+            "lat": 21.2186,
+            "lon": 105.8048,
+            "level": "3"
+        },
+        {
+            "id": "n_han_lounge_06",
+            "name": "SH Premium Lounge Ha Noi (T2)",
+            "category": "lounge",
+            "opening_hours": "06:00-02:00",
+            "lat": 21.2216,
+            "lon": 105.795,
+            "level": "4"
+        }
+    ]
+}

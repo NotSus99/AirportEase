@@ -1,1 +1,140 @@
-{"iata":"VTE","icao":"VLVT","name":"Wattay International Airport","updated":"2026-12-04T06:05:50+00:00","total_count":41,"services":[{"id":"n4370774778","name":"BCEL","category":"atm","opening_hours":null,"lat":17.9772,"lon":102.5563},{"id":"n4596486923","name":"BCEL","category":"atm","opening_hours":null,"lat":17.9757,"lon":102.5679},{"id":"n4511604080","name":"JDB ฺBnk & ATM","category":"atm","opening_hours":null,"lat":17.9821,"lon":102.5535},{"id":"n3897533335","name":"STB","category":"atm","opening_hours":null,"lat":17.9768,"lon":102.5565},{"id":"n2972446678","name":"Banque Franco-Lao Sikhay Service Unit","category":"bank","opening_hours":null,"lat":17.9767,"lon":102.5565},{"id":"n4370774777","name":"BCEL","category":"bank","opening_hours":null,"lat":17.9772,"lon":102.5564},{"id":"n3897535923","name":"STB Sikhai Service Unit","category":"bank","opening_hours":null,"lat":17.9768,"lon":102.5565},{"id":"n12345227301","name":"Happy Sweet Potato","category":"cafe","opening_hours":null,"lat":17.9884,"lon":102.5507},{"id":"n3468824503","name":"Petrolimex","category":"fuel","opening_hours":"24/7","lat":17.9892,"lon":102.55},{"id":"w1317790482","name":"Petrolimex","category":"fuel","opening_hours":null,"lat":17.9781,"lon":102.5561},{"id":"n4468059079","name":"PTT","category":"fuel","opening_hours":null,"lat":17.9887,"lon":102.5772},{"id":"n4468059081","name":"ລນລ","category":"fuel","opening_hours":null,"lat":17.9948,"lon":102.57},{"id":"n8151439614","name":"Gate D","category":"gate","opening_hours":null,"lat":17.9759,"lon":102.5688},{"id":"n8151439612","name":"Gate E","category":"gate","opening_hours":null,"lat":17.9763,"lon":102.5683},{"id":"n8151439610","name":"Gate F","category":"gate","opening_hours":null,"lat":17.9767,"lon":102.568},{"id":"w440691054","name":"Wholesale wet market","category":"marketplace","opening_hours":null,"lat":17.9779,"lon":102.5545},{"id":"n4370774776","name":"ຕະຫຼາດສີໄຄ","category":"marketplace","opening_hours":null,"lat":17.977,"lon":102.5571},{"id":"n4468059080","name":"ເຄີເຊີນ","category":"marketplace","opening_hours":null,"lat":17.9909,"lon":102.5753},{"id":"n12345226002","name":"F1 Club","category":"nightclub","opening_hours":null,"lat":17.979,"lon":102.5547},{"id":"w745988367","name":"ວັດ ວຽງທອງ","category":"place_of_worship","opening_hours":null,"lat":17.9982,"lon":102.5572},{"id":"w1464589695","name":"ວັດ ວຽງທອງ","category":"place_of_worship","opening_hours":null,"lat":17.9982,"lon":102.5585},{"id":"w1460186063","name":"ວັດ ແກ້ວປ່າ","category":"place_of_worship","opening_hours":null,"lat":17.9796,"lon":102.5535},{"id":"w1465789591","name":"ວັດປາກທ້າງເຫນືອ","category":"place_of_worship","opening_hours":null,"lat":17.988,"lon":102.5749},{"id":"n9055328840","name":"DHL","category":"post_office","opening_hours":null,"lat":17.9776,"lon":102.5661},{"id":"n5918178785","name":"OK ກັບເຂົ້າ","category":"restaurant","opening_hours":"Mo-Sa 09:00-16:00","lat":17.9839,"lon":102.5532},{"id":"n4493515099","name":"ລັດຝ້າ","category":"restaurant","opening_hours":null,"lat":17.9919,"lon":102.5648},{"id":"n14077943401","name":"ເດິ ໂຄຈູ ລິມິເຕັດ - ສີໄຄ","category":"restaurant","opening_hours":"Th-Tu 10:00-22:00","lat":17.9776,"lon":102.5567},{"id":"n5619885588","name":"Sabpanya Bilingual School","category":"school","opening_hours":null,"lat":17.9794,"lon":102.5553},{"id":"n4511604081","name":"Sanaphon","category":"school","opening_hours":null,"lat":17.9892,"lon":102.5508},{"id":"n4370777971","name":"ພິມພອນພັດທະນາ","category":"school","opening_hours":null,"lat":17.9779,"lon":102.5579},{"id":"n3897535922","name":"Mazda","category":"shop:car","opening_hours":null,"lat":17.9818,"lon":102.5545},{"id":"n4370777975","name":"Mazda","category":"shop:car","opening_hours":null,"lat":17.9825,"lon":102.5536},{"id":"n5175880930","name":"Toyota Service","category":"shop:car","opening_hours":null,"lat":17.9839,"lon":102.5524},{"id":"w451990666","name":"ສຸວັນນິ","category":"shop:furniture","opening_hours":null,"lat":17.987,"lon":102.5522},{"id":"n10296344838","name":"Han Hair","category":"shop:hairdresser","opening_hours":null,"lat":17.9764,"lon":102.5598},{"id":"n10296344835","name":"Khaek Salon","category":"shop:hairdresser","opening_hours":null,"lat":17.9762,"lon":102.5604},{"id":"n10299752165","name":"Seven Barber Shop Hairdresser","category":"shop:hairdresser","opening_hours":null,"lat":17.9828,"lon":102.5531},{"id":"n6166455960","name":"Panther moto","category":"shop:motorcycle","opening_hours":null,"lat":17.9934,"lon":102.5715},{"id":"n4370774779","name":"Mini Big-C","category":"shop:supermarket","opening_hours":null,"lat":17.9778,"lon":102.5561},{"id":"n6534755485","name":"TT Supermarket","category":"shop:supermarket","opening_hours":null,"lat":17.9792,"lon":102.5549},{"id":"r10301278","name":"ອາຄານຜູ້ໂດຍສານສາກົນ","category":"terminal","opening_hours":null,"lat":17.9758,"lon":102.5683}]}
+{
+    "iata": "VTE",
+    "icao": "VLVT",
+    "name": "Wattay International Airport",
+    "total_count": 15,
+    "services": [
+        {
+            "id": "n_vte_term_01",
+            "name": "International Terminal",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 17.9781,
+            "lon": 102.5675
+        },
+        {
+            "id": "n_vte_term_02",
+            "name": "Domestic Terminal",
+            "category": "terminal",
+            "opening_hours": "06:00-21:00",
+            "lat": 17.9768,
+            "lon": 102.5692
+        },
+        {
+            "id": "n_vte_gate_01",
+            "name": "International Gates (1-4)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 17.9784,
+            "lon": 102.5672,
+            "level": "2"
+        },
+        {
+            "id": "n_vte_gate_02",
+            "name": "Domestic Gates (1-3)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 17.977,
+            "lon": 102.5691,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_atm_01",
+            "name": "BCEL ATM (International)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 17.978,
+            "lon": 102.5676,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_fx_01",
+            "name": "BCEL Currency Exchange Counter",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-22:00",
+            "lat": 17.9781,
+            "lon": 102.5677,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_cafe_01",
+            "name": "Joma Bakery Cafe",
+            "category": "cafe",
+            "opening_hours": "06:30-21:30",
+            "lat": 17.9782,
+            "lon": 102.5675,
+            "level": "2"
+        },
+        {
+            "id": "n_vte_cafe_02",
+            "name": "Cafe Amazon (International)",
+            "category": "cafe",
+            "opening_hours": "06:30-21:00",
+            "lat": 17.978,
+            "lon": 102.5675,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_ff_01",
+            "name": "Dairy Queen (International)",
+            "category": "fast_food",
+            "opening_hours": "07:00-21:00",
+            "lat": 17.9781,
+            "lon": 102.5674,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_shop_01",
+            "name": "Lao Duty Free Shop",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-22:00",
+            "lat": 17.9783,
+            "lon": 102.5674,
+            "level": "2"
+        },
+        {
+            "id": "n_vte_sim_01",
+            "name": "Unitel & Lao Telecom SIM Booth",
+            "category": "shop:telecommunication",
+            "opening_hours": "07:00-22:00",
+            "lat": 17.978,
+            "lon": 102.5677,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_taxi_01",
+            "name": "Wattay Airport Taxi Counter",
+            "category": "taxi",
+            "opening_hours": "06:00-23:00",
+            "lat": 17.9779,
+            "lon": 102.5678,
+            "level": "1"
+        },
+        {
+            "id": "n_vte_park_01",
+            "name": "Wattay Airport Parking Area",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 17.9775,
+            "lon": 102.5682
+        },
+        {
+            "id": "n_vte_lounge_01",
+            "name": "Lao Airlines Champa Lounge (International)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:00",
+            "lat": 17.9783,
+            "lon": 102.5673,
+            "level": "2"
+        },
+        {
+            "id": "n_vte_lounge_02",
+            "name": "Lao Airlines Champa Lounge (Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-20:30",
+            "lat": 17.9769,
+            "lon": 102.569,
+            "level": "2"
+        }
+    ]
+}

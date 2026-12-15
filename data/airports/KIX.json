@@ -1,0 +1,176 @@
+{
+    "iata": "KIX",
+    "icao": "RJBB",
+    "name": "Kansai International Airport",
+    "total_count": 19,
+    "services": [
+        {
+            "id": "n_kix_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 34.435,
+            "lon": 135.2438
+        },
+        {
+            "id": "n_kix_term_02",
+            "name": "Terminal 2 (LCC)",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 34.4395,
+            "lon": 135.2285
+        },
+        {
+            "id": "n_kix_gate_01",
+            "name": "Terminal 1 Gates (1-41)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 34.435,
+            "lon": 135.2438,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_atm_01",
+            "name": "Seven Bank ATM (T1 Arrivals)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 34.4348,
+            "lon": 135.244,
+            "level": "1"
+        },
+        {
+            "id": "n_kix_fx_01",
+            "name": "KIX Currency Exchange (T1)",
+            "category": "bureau_de_change",
+            "opening_hours": "06:30-23:00",
+            "lat": 34.4349,
+            "lon": 135.2441,
+            "level": "1"
+        },
+        {
+            "id": "n_kix_cafe_01",
+            "name": "Starbucks Coffee (T1)",
+            "category": "cafe",
+            "opening_hours": "06:30-22:30",
+            "lat": 34.4351,
+            "lon": 135.2439,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_rest_01",
+            "name": "Tasty Street Dining Hall (T1)",
+            "category": "food_court",
+            "opening_hours": "07:00-22:00",
+            "lat": 34.4352,
+            "lon": 135.244,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_shop_01",
+            "name": "KIX Duty Free (T1 International)",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-00:30",
+            "lat": 34.4353,
+            "lon": 135.2434,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_conv_01",
+            "name": "Lawson (T1 & Aeroplaza)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 34.4365,
+            "lon": 135.246,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_pharm_01",
+            "name": "Cocokara Fine Pharmacy (T1)",
+            "category": "pharmacy",
+            "opening_hours": "07:00-22:00",
+            "lat": 34.4351,
+            "lon": 135.2437,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_bus_01",
+            "name": "KIX Airport Limousine Bus Depot",
+            "category": "bus_station",
+            "opening_hours": "05:30-23:45",
+            "lat": 34.4346,
+            "lon": 135.2443,
+            "level": "1"
+        },
+        {
+            "id": "n_kix_park_01",
+            "name": "P1-P6 Parking Garages",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 34.436,
+            "lon": 135.2455
+        },
+        {
+            "id": "n_kix_lounge_01",
+            "name": "KIX Lounge Kansai (T1 International)",
+            "category": "lounge",
+            "opening_hours": "06:30-00:30",
+            "lat": 34.4352,
+            "lon": 135.2435,
+            "level": "3"
+        },
+        {
+            "id": "n_kix_lounge_02",
+            "name": "KIX Lounge Premium (T1 International)",
+            "category": "lounge",
+            "opening_hours": "07:00-00:30",
+            "lat": 34.4353,
+            "lon": 135.2436,
+            "level": "3"
+        },
+        {
+            "id": "n_kix_lounge_03",
+            "name": "Lounge Kansai (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:00",
+            "lat": 34.4345,
+            "lon": 135.2442,
+            "level": "2"
+        },
+        {
+            "id": "n_kix_lounge_04",
+            "name": "Card Members Lounge Rokko (T1)",
+            "category": "lounge",
+            "opening_hours": "07:30-22:30",
+            "lat": 34.4355,
+            "lon": 135.2448,
+            "level": "3"
+        },
+        {
+            "id": "n_kix_lounge_05",
+            "name": "Card Members Lounge Annex Rokko (T1)",
+            "category": "lounge",
+            "opening_hours": "08:00-22:00",
+            "lat": 34.4356,
+            "lon": 135.2449,
+            "level": "3"
+        },
+        {
+            "id": "n_kix_lounge_06",
+            "name": "Card Members Lounge Kongo (T1)",
+            "category": "lounge",
+            "opening_hours": "08:00-22:00",
+            "lat": 34.434,
+            "lon": 135.2432,
+            "level": "3"
+        },
+        {
+            "id": "n_kix_lounge_07",
+            "name": "KIX Airport Cafe Lounge NODOKA (Aeroplaza)",
+            "category": "lounge",
+            "opening_hours": "24/7",
+            "lat": 34.4368,
+            "lon": 135.2465,
+            "level": "2"
+        }
+    ]
+}

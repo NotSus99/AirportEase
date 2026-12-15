@@ -1,0 +1,121 @@
+{
+    "iata": "SZB",
+    "icao": "WMSA",
+    "name": "Sultan Abdul Aziz Shah Airport (Subang)",
+    "total_count": 13,
+    "services": [
+        {
+            "id": "n_szb_term_01",
+            "name": "Skypark Terminal",
+            "category": "terminal",
+            "opening_hours": "05:00-23:00",
+            "lat": 3.1305,
+            "lon": 101.5495
+        },
+        {
+            "id": "n_szb_gate_01",
+            "name": "Boarding Gates A1-A8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 3.1308,
+            "lon": 101.5492,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_atm_01",
+            "name": "Maybank & CIMB ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 3.1304,
+            "lon": 101.5496,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_fx_01",
+            "name": "Travelex Money Changer",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-21:00",
+            "lat": 3.1305,
+            "lon": 101.5497,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_cafe_01",
+            "name": "Starbucks Coffee",
+            "category": "cafe",
+            "opening_hours": "06:00-22:00",
+            "lat": 3.1306,
+            "lon": 101.5495,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_cafe_02",
+            "name": "OldTown White Coffee",
+            "category": "cafe",
+            "opening_hours": "06:00-22:00",
+            "lat": 3.1307,
+            "lon": 101.5494,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_ff_01",
+            "name": "McDonald's",
+            "category": "fast_food",
+            "opening_hours": "06:00-22:30",
+            "lat": 3.1303,
+            "lon": 101.5496,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_conv_01",
+            "name": "myNEWS.com",
+            "category": "shop:convenience",
+            "opening_hours": "06:00-22:00",
+            "lat": 3.1305,
+            "lon": 101.5494,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_car_01",
+            "name": "Avis & Hertz Car Rental",
+            "category": "car_rental",
+            "opening_hours": "07:00-22:00",
+            "lat": 3.1302,
+            "lon": 101.5498,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_taxi_01",
+            "name": "Skypark Airport Taxi Counter",
+            "category": "taxi",
+            "opening_hours": "06:00-23:00",
+            "lat": 3.1301,
+            "lon": 101.5497,
+            "level": "1"
+        },
+        {
+            "id": "n_szb_park_01",
+            "name": "Subang Skypark Open Car Park",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 3.1298,
+            "lon": 101.5502
+        },
+        {
+            "id": "n_szb_lounge_01",
+            "name": "SkyLounge Xpress",
+            "category": "lounge",
+            "opening_hours": "05:30-21:00",
+            "lat": 3.1306,
+            "lon": 101.5493
+        },
+        {
+            "id": "n_szb_lounge_02",
+            "name": "Sky Lounge by Naza",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 3.1309,
+            "lon": 101.5496
+        }
+    ]
+}

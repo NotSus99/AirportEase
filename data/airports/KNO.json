@@ -1,0 +1,141 @@
+{
+    "iata": "KNO",
+    "icao": "WIMM",
+    "name": "Kualanamu International Airport",
+    "total_count": 15,
+    "services": [
+        {
+            "id": "n_kno_term_01",
+            "name": "Main Passenger Terminal",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 3.6378,
+            "lon": 98.8758
+        },
+        {
+            "id": "n_kno_gate_01",
+            "name": "Domestic Gates (1-8)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 3.6375,
+            "lon": 98.876,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_gate_02",
+            "name": "International Gates (9-12)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 3.6381,
+            "lon": 98.8756,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_atm_01",
+            "name": "Bank Mandiri, BNI & BCA ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 3.6377,
+            "lon": 98.8759,
+            "level": "1"
+        },
+        {
+            "id": "n_kno_fx_01",
+            "name": "BRI Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "06:00-22:00",
+            "lat": 3.6378,
+            "lon": 98.876,
+            "level": "1"
+        },
+        {
+            "id": "n_kno_cafe_01",
+            "name": "Starbucks Coffee",
+            "category": "cafe",
+            "opening_hours": "05:30-22:00",
+            "lat": 3.6379,
+            "lon": 98.8757,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_ff_01",
+            "name": "KFC (Departures)",
+            "category": "fast_food",
+            "opening_hours": "06:00-22:00",
+            "lat": 3.6377,
+            "lon": 98.8758,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_conv_01",
+            "name": "Alfamart & Indomaret",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 3.6376,
+            "lon": 98.8761,
+            "level": "1"
+        },
+        {
+            "id": "n_kno_sim_01",
+            "name": "Telkomsel & XL Axiata SIM Booth",
+            "category": "shop:telecommunication",
+            "opening_hours": "06:30-22:00",
+            "lat": 3.6378,
+            "lon": 98.8761,
+            "level": "1"
+        },
+        {
+            "id": "n_kno_taxi_01",
+            "name": "Blue Bird & Airport Taxi Stand",
+            "category": "taxi",
+            "opening_hours": "05:00-23:30",
+            "lat": 3.6375,
+            "lon": 98.8762,
+            "level": "1"
+        },
+        {
+            "id": "n_kno_park_01",
+            "name": "Kualanamu Parking Area",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 3.637,
+            "lon": 98.8768
+        },
+        {
+            "id": "n_kno_lounge_01",
+            "name": "Sapphire - Plaza Premium Lounge (International)",
+            "category": "lounge",
+            "opening_hours": "04:00-22:00",
+            "lat": 3.6382,
+            "lon": 98.8755,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_lounge_02",
+            "name": "Sapphire - Plaza Premium Lounge (Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:00-21:00",
+            "lat": 3.6374,
+            "lon": 98.8761,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_lounge_03",
+            "name": "Garuda Indonesia Executive Lounge",
+            "category": "lounge",
+            "opening_hours": "05:00-21:00",
+            "lat": 3.6376,
+            "lon": 98.876,
+            "level": "2"
+        },
+        {
+            "id": "n_kno_lounge_04",
+            "name": "Blue Sky Premier Lounge",
+            "category": "lounge",
+            "opening_hours": "05:00-21:00",
+            "lat": 3.6375,
+            "lon": 98.8762,
+            "level": "2"
+        }
+    ]
+}

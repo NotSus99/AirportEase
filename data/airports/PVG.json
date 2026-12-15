@@ -1,0 +1,202 @@
+{
+    "iata": "PVG",
+    "icao": "ZSPD",
+    "name": "Shanghai Pudong International Airport",
+    "total_count": 22,
+    "services": [
+        {
+            "id": "n_pvg_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 31.1485,
+            "lon": 121.8005
+        },
+        {
+            "id": "n_pvg_term_02",
+            "name": "Terminal 2",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 31.1518,
+            "lon": 121.8082
+        },
+        {
+            "id": "n_pvg_term_03",
+            "name": "Satellite Concourse S1 & S2",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 31.14,
+            "lon": 121.8075
+        },
+        {
+            "id": "n_pvg_gate_01",
+            "name": "Terminal 1 Gates (1-29)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 31.1485,
+            "lon": 121.8005,
+            "level": "2"
+        },
+        {
+            "id": "n_pvg_gate_02",
+            "name": "Terminal 2 Gates (D50-D98, C50-C98)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 31.1518,
+            "lon": 121.8082,
+            "level": "2"
+        },
+        {
+            "id": "n_pvg_atm_01",
+            "name": "Bank of China & ICBC ATMs (T2)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 31.1516,
+            "lon": 121.8083,
+            "level": "2"
+        },
+        {
+            "id": "n_pvg_fx_01",
+            "name": "Travelex Currency Exchange (T2)",
+            "category": "bureau_de_change",
+            "opening_hours": "06:30-23:30",
+            "lat": 31.1519,
+            "lon": 121.8084,
+            "level": "3"
+        },
+        {
+            "id": "n_pvg_cafe_01",
+            "name": "Starbucks Coffee (T2)",
+            "category": "cafe",
+            "opening_hours": "06:00-23:00",
+            "lat": 31.152,
+            "lon": 121.8083,
+            "level": "3"
+        },
+        {
+            "id": "n_pvg_ff_01",
+            "name": "Burger King (T2)",
+            "category": "fast_food",
+            "opening_hours": "06:00-23:30",
+            "lat": 31.1517,
+            "lon": 121.8081,
+            "level": "3"
+        },
+        {
+            "id": "n_pvg_shop_01",
+            "name": "Sunrise Duty Free (T1, T2 & S1)",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-00:30",
+            "lat": 31.1521,
+            "lon": 121.8085,
+            "level": "3"
+        },
+        {
+            "id": "n_pvg_conv_01",
+            "name": "FamilyMart (T1 & T2)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 31.1515,
+            "lon": 121.808,
+            "level": "2"
+        },
+        {
+            "id": "n_pvg_bus_01",
+            "name": "Pudong Airport Bus Terminal",
+            "category": "bus_station",
+            "opening_hours": "06:00-01:00",
+            "lat": 31.15,
+            "lon": 121.8045,
+            "level": "1"
+        },
+        {
+            "id": "n_pvg_park_01",
+            "name": "P1 & P2 Parking Garages",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 31.1502,
+            "lon": 121.8042
+        },
+        {
+            "id": "n_pvg_lounge_01",
+            "name": "China Eastern Plaza Premium Lounge No. 137 (S1 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-00:00",
+            "lat": 31.1388,
+            "lon": 121.8038,
+            "level": "4"
+        },
+        {
+            "id": "n_pvg_lounge_02",
+            "name": "China Eastern VIP Lounge No. 36 (T1 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-23:30",
+            "lat": 31.1488,
+            "lon": 121.8008,
+            "level": "3"
+        },
+        {
+            "id": "n_pvg_lounge_03",
+            "name": "China Eastern VIP Lounge No. 9 (T1 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 31.1482,
+            "lon": 121.8002,
+            "level": "3"
+        },
+        {
+            "id": "n_pvg_lounge_04",
+            "name": "Air China First & Business Class Lounge No. 71 (T2 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-00:00",
+            "lat": 31.152,
+            "lon": 121.8085,
+            "level": "4"
+        },
+        {
+            "id": "n_pvg_lounge_05",
+            "name": "China Southern Airlines VIP Lounge No. 152 (S2)",
+            "category": "lounge",
+            "opening_hours": "06:00-23:00",
+            "lat": 31.1418,
+            "lon": 121.8115,
+            "level": "4"
+        },
+        {
+            "id": "n_pvg_lounge_06",
+            "name": "Cathay Pacific Lounge (T2 International)",
+            "category": "lounge",
+            "opening_hours": "06:30-21:30",
+            "lat": 31.1522,
+            "lon": 121.8088,
+            "level": "4"
+        },
+        {
+            "id": "n_pvg_lounge_07",
+            "name": "First Class Lounge No. 69 (T2 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-01:00",
+            "lat": 31.1519,
+            "lon": 121.8084,
+            "level": "4"
+        },
+        {
+            "id": "n_pvg_lounge_08",
+            "name": "VIP Lounge No. 77 China Eastern Plaza Premium (T2)",
+            "category": "lounge",
+            "opening_hours": "06:00-00:30",
+            "lat": 31.1521,
+            "lon": 121.8086,
+            "level": "4"
+        },
+        {
+            "id": "n_pvg_lounge_09",
+            "name": "Juneyao Air VIP Lounge No. 86 (T2 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 31.1515,
+            "lon": 121.8079,
+            "level": "3"
+        }
+    ]
+}

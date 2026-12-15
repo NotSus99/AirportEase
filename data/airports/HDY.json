@@ -1,0 +1,105 @@
+{
+    "iata": "HDY",
+    "icao": "VTSS",
+    "name": "Hat Yai International Airport",
+    "total_count": 11,
+    "services": [
+        {
+            "id": "n_hdy_term_01",
+            "name": "Passenger Terminal",
+            "category": "terminal",
+            "opening_hours": "05:00-23:30",
+            "lat": 6.933,
+            "lon": 100.393
+        },
+        {
+            "id": "n_hdy_gate_01",
+            "name": "Departure Gates 1-6",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 6.9334,
+            "lon": 100.3927,
+            "level": "2"
+        },
+        {
+            "id": "n_hdy_atm_01",
+            "name": "Kasikornbank & SCB ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 6.9329,
+            "lon": 100.3931,
+            "level": "1"
+        },
+        {
+            "id": "n_hdy_fx_01",
+            "name": "Krungthai Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "06:30-21:30",
+            "lat": 6.933,
+            "lon": 100.3932,
+            "level": "1"
+        },
+        {
+            "id": "n_hdy_cafe_01",
+            "name": "Cafe Amazon",
+            "category": "cafe",
+            "opening_hours": "06:00-21:30",
+            "lat": 6.9331,
+            "lon": 100.393,
+            "level": "1"
+        },
+        {
+            "id": "n_hdy_rest_01",
+            "name": "Black Canyon Coffee & Kitchen",
+            "category": "restaurant",
+            "opening_hours": "06:30-21:00",
+            "lat": 6.9332,
+            "lon": 100.3928,
+            "level": "2"
+        },
+        {
+            "id": "n_hdy_conv_01",
+            "name": "7-Eleven",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 6.9328,
+            "lon": 100.3931,
+            "level": "1"
+        },
+        {
+            "id": "n_hdy_sim_01",
+            "name": "AIS & TrueMove H Tourist SIM Booth",
+            "category": "shop:telecommunication",
+            "opening_hours": "07:00-22:00",
+            "lat": 6.9329,
+            "lon": 100.3933,
+            "level": "1"
+        },
+        {
+            "id": "n_hdy_taxi_01",
+            "name": "Hat Yai Airport Limousine & Taxi Counter",
+            "category": "taxi",
+            "opening_hours": "06:00-23:00",
+            "lat": 6.9327,
+            "lon": 100.3933,
+            "level": "1"
+        },
+        {
+            "id": "n_hdy_park_01",
+            "name": "Hat Yai Airport Parking Lot",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 6.9322,
+            "lon": 100.3936
+        },
+        {
+            "id": "n_hdy_lounge_01",
+            "name": "The Coral Executive Lounge",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 6.9332,
+            "lon": 100.3929,
+            "level": "2"
+        }
+    ]
+}

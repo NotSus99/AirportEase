@@ -1,0 +1,230 @@
+{
+    "iata": "TPE",
+    "icao": "RCTP",
+    "name": "Taiwan Taoyuan International Airport",
+    "total_count": 25,
+    "services": [
+        {
+            "id": "n_tpe_term_01",
+            "name": "Terminal 1",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 25.0806,
+            "lon": 121.2332
+        },
+        {
+            "id": "n_tpe_term_02",
+            "name": "Terminal 2",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 25.0768,
+            "lon": 121.2298
+        },
+        {
+            "id": "n_tpe_gate_01",
+            "name": "Terminal 1 Gates (A1-A9, B1-B9)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 25.0807,
+            "lon": 121.2334,
+            "level": "3"
+        },
+        {
+            "id": "n_tpe_gate_02",
+            "name": "Terminal 2 Gates (C1-C10, D1-D10)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 25.0767,
+            "lon": 121.2296,
+            "level": "3"
+        },
+        {
+            "id": "n_tpe_atm_01",
+            "name": "Bank of Taiwan & Mega Bank ATMs (T2)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 25.0766,
+            "lon": 121.2299,
+            "level": "1"
+        },
+        {
+            "id": "n_tpe_fx_01",
+            "name": "Bank of Taiwan Currency Exchange (T2 Arrivals)",
+            "category": "bureau_de_change",
+            "opening_hours": "24/7",
+            "lat": 25.0767,
+            "lon": 121.23,
+            "level": "1"
+        },
+        {
+            "id": "n_tpe_cafe_01",
+            "name": "Starbucks Coffee (T2 Departures)",
+            "category": "cafe",
+            "opening_hours": "06:00-22:00",
+            "lat": 25.0769,
+            "lon": 121.2297,
+            "level": "3"
+        },
+        {
+            "id": "n_tpe_rest_01",
+            "name": "Terminal 2 B2 Food Court",
+            "category": "food_court",
+            "opening_hours": "06:00-22:30",
+            "lat": 25.0765,
+            "lon": 121.2298,
+            "level": "B2"
+        },
+        {
+            "id": "n_tpe_shop_01",
+            "name": "Ever Rich Duty Free (T2)",
+            "category": "shop:department_store",
+            "opening_hours": "06:00-23:30",
+            "lat": 25.0768,
+            "lon": 121.2295,
+            "level": "3"
+        },
+        {
+            "id": "n_tpe_conv_01",
+            "name": "7-Eleven (T1 & T2)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 25.0805,
+            "lon": 121.2331,
+            "level": "1"
+        },
+        {
+            "id": "n_tpe_sim_01",
+            "name": "Chunghwa Telecom & Taiwan Mobile SIM Counters",
+            "category": "shop:telecommunication",
+            "opening_hours": "06:00-00:00",
+            "lat": 25.0766,
+            "lon": 121.2301,
+            "level": "1"
+        },
+        {
+            "id": "n_tpe_bus_01",
+            "name": "Taoyuan Airport Intercity Bus Station",
+            "category": "bus_station",
+            "opening_hours": "24/7",
+            "lat": 25.0762,
+            "lon": 121.2303,
+            "level": "1"
+        },
+        {
+            "id": "n_tpe_park_01",
+            "name": "T1 & T2 Parking Lots (P1-P4)",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 25.0785,
+            "lon": 121.2315
+        },
+        {
+            "id": "n_tpe_lounge_01",
+            "name": "Cathay Pacific Lounge (Terminal 1)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0808,
+            "lon": 121.2335,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_02",
+            "name": "China Airlines Lounge (Terminal 1)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0806,
+            "lon": 121.2332,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_03",
+            "name": "Plaza Premium Lounge (Terminal 1 Zone C & D)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0805,
+            "lon": 121.233,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_04",
+            "name": "Plaza Premium Lounge The Blossom (Terminal 1)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0811,
+            "lon": 121.2338,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_05",
+            "name": "Plaza Premium Lounge The Jade (Terminal 1)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0803,
+            "lon": 121.2328,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_06",
+            "name": "China Airlines Dynasty Lounge (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0765,
+            "lon": 121.2295,
+            "level": "3"
+        },
+        {
+            "id": "n_tpe_lounge_07",
+            "name": "EVA Air The Infinity Lounge (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0768,
+            "lon": 121.2298,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_08",
+            "name": "EVA Air The Star Lounge (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0769,
+            "lon": 121.2299,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_09",
+            "name": "Plaza Premium Lounge The Crest (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0771,
+            "lon": 121.2301,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_10",
+            "name": "Plaza Premium Lounge The Terroir (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0772,
+            "lon": 121.2302,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_11",
+            "name": "Oriental Club Lounge (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.077,
+            "lon": 121.23,
+            "level": "4"
+        },
+        {
+            "id": "n_tpe_lounge_12",
+            "name": "Singapore Airlines SilverKris Lounge (Terminal 2)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.0766,
+            "lon": 121.2296,
+            "level": "4"
+        }
+    ]
+}

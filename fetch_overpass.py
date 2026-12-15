@@ -61,7 +61,7 @@ OVERPASS_ENDPOINTS = [
 ]
 STATUS_URL = "https://overpass-api.de/api/status"
 
-REGISTRY_PATH = os.getenv("AIRPORTS_PATH", "airports.json")
+REGISTRY_PATH = os.getenv("AIRPORTS_PATH", "data/airports.json")
 OUT_DIR = os.getenv("AIRPORTS_OUT_DIR", "data/airports")
 MAX_AGE_DAYS = 7
 PAUSE_BETWEEN_AIRPORTS_SEC = 5

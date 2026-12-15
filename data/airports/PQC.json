@@ -1,0 +1,137 @@
+{
+    "iata": "PQC",
+    "icao": "VVPQ",
+    "name": "Phu Quoc International Airport",
+    "total_count": 15,
+    "services": [
+        {
+            "id": "n_pqc_term_01",
+            "name": "Passenger Terminal",
+            "category": "terminal",
+            "opening_hours": "05:00-00:00",
+            "lat": 10.1699,
+            "lon": 103.9932
+        },
+        {
+            "id": "n_pqc_gate_01",
+            "name": "Domestic Gates (1-6)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 10.1696,
+            "lon": 103.993,
+            "level": "2"
+        },
+        {
+            "id": "n_pqc_gate_02",
+            "name": "International Gates (7-10)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 10.1702,
+            "lon": 103.9935,
+            "level": "2"
+        },
+        {
+            "id": "n_pqc_atm_01",
+            "name": "Vietcombank & BIDV ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 10.1698,
+            "lon": 103.9933,
+            "level": "1"
+        },
+        {
+            "id": "n_pqc_fx_01",
+            "name": "VietinBank Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "06:00-22:30",
+            "lat": 10.17,
+            "lon": 103.9934,
+            "level": "1"
+        },
+        {
+            "id": "n_pqc_cafe_01",
+            "name": "Highlands Coffee",
+            "category": "cafe",
+            "opening_hours": "06:00-22:30",
+            "lat": 10.1699,
+            "lon": 103.9931,
+            "level": "1"
+        },
+        {
+            "id": "n_pqc_rest_01",
+            "name": "Big Bowl Pho",
+            "category": "restaurant",
+            "opening_hours": "06:00-22:30",
+            "lat": 10.1701,
+            "lon": 103.9933,
+            "level": "2"
+        },
+        {
+            "id": "n_pqc_shop_01",
+            "name": "Lotte Duty Free",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-23:00",
+            "lat": 10.1703,
+            "lon": 103.9935,
+            "level": "2"
+        },
+        {
+            "id": "n_pqc_sim_01",
+            "name": "Viettel & Vinaphone SIM Counter",
+            "category": "shop:telecommunication",
+            "opening_hours": "06:30-23:00",
+            "lat": 10.1699,
+            "lon": 103.9934,
+            "level": "1"
+        },
+        {
+            "id": "n_pqc_taxi_01",
+            "name": "Mai Linh & Vinasun Taxi Stand",
+            "category": "taxi",
+            "opening_hours": "05:30-23:30",
+            "lat": 10.1697,
+            "lon": 103.9935,
+            "level": "1"
+        },
+        {
+            "id": "n_pqc_park_01",
+            "name": "Phu Quoc Airport Car Park",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 10.1693,
+            "lon": 103.9938
+        },
+        {
+            "id": "n_pqc_lounge_01",
+            "name": "The SENS Leisure Lounge",
+            "category": "lounge",
+            "opening_hours": "05:30-23:30",
+            "lat": 10.1698,
+            "lon": 103.9931
+        },
+        {
+            "id": "n_pqc_lounge_02",
+            "name": "Hoa Sim Business Lounge",
+            "category": "lounge",
+            "opening_hours": "06:00-20:00",
+            "lat": 10.1701,
+            "lon": 103.9934
+        },
+        {
+            "id": "n_pqc_lounge_03",
+            "name": "SH Premium Lounge Phu Quoc 2",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 10.1703,
+            "lon": 103.9936
+        },
+        {
+            "id": "n_pqc_lounge_04",
+            "name": "Business Class Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 10.1695,
+            "lon": 103.9929
+        }
+    ]
+}

@@ -1,0 +1,123 @@
+{
+    "iata": "KCH",
+    "icao": "WBGG",
+    "name": "Kuching International Airport",
+    "total_count": 13,
+    "services": [
+        {
+            "id": "n_kch_term_01",
+            "name": "Main Terminal Building",
+            "category": "terminal",
+            "opening_hours": "05:00-00:00",
+            "lat": 1.4873,
+            "lon": 110.3416
+        },
+        {
+            "id": "n_kch_gate_01",
+            "name": "Boarding Gates 1-9",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 1.4875,
+            "lon": 110.3414,
+            "level": "3"
+        },
+        {
+            "id": "n_kch_atm_01",
+            "name": "Maybank, CIMB & RHB ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 1.4872,
+            "lon": 110.3418,
+            "level": "1"
+        },
+        {
+            "id": "n_kch_fx_01",
+            "name": "RHB Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-21:00",
+            "lat": 1.4873,
+            "lon": 110.3418,
+            "level": "1"
+        },
+        {
+            "id": "n_kch_cafe_01",
+            "name": "Starbucks Coffee",
+            "category": "cafe",
+            "opening_hours": "06:00-22:30",
+            "lat": 1.4873,
+            "lon": 110.3416,
+            "level": "3"
+        },
+        {
+            "id": "n_kch_ff_01",
+            "name": "KFC & SugarBun",
+            "category": "fast_food",
+            "opening_hours": "06:00-22:30",
+            "lat": 1.4871,
+            "lon": 110.3417,
+            "level": "1"
+        },
+        {
+            "id": "n_kch_shop_01",
+            "name": "Eraman Duty Free",
+            "category": "shop:department_store",
+            "opening_hours": "06:00-22:30",
+            "lat": 1.4874,
+            "lon": 110.3415,
+            "level": "3"
+        },
+        {
+            "id": "n_kch_conv_01",
+            "name": "myNEWS.com",
+            "category": "shop:convenience",
+            "opening_hours": "06:00-22:30",
+            "lat": 1.4872,
+            "lon": 110.3416,
+            "level": "1"
+        },
+        {
+            "id": "n_kch_car_01",
+            "name": "Airport Car Rental Counters",
+            "category": "car_rental",
+            "opening_hours": "07:00-22:00",
+            "lat": 1.4871,
+            "lon": 110.3419,
+            "level": "1"
+        },
+        {
+            "id": "n_kch_taxi_01",
+            "name": "Kuching Airport Taxi Coupon Counter",
+            "category": "taxi",
+            "opening_hours": "06:00-23:30",
+            "lat": 1.487,
+            "lon": 110.3419,
+            "level": "1"
+        },
+        {
+            "id": "n_kch_park_01",
+            "name": "KCH Open Car Park",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 1.4865,
+            "lon": 110.3424
+        },
+        {
+            "id": "n_kch_lounge_01",
+            "name": "Malaysia Airlines Golden Lounge",
+            "category": "lounge",
+            "opening_hours": "05:00-22:30",
+            "lat": 1.4874,
+            "lon": 110.3415,
+            "level": "3"
+        },
+        {
+            "id": "n_kch_lounge_02",
+            "name": "Travel Club Lounge",
+            "category": "lounge",
+            "opening_hours": "06:00-22:00",
+            "lat": 1.4872,
+            "lon": 110.3417,
+            "level": "3"
+        }
+    ]
+}

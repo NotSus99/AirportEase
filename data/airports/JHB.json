@@ -1,0 +1,112 @@
+{
+    "iata": "JHB",
+    "icao": "WMKJ",
+    "name": "Senai International Airport",
+    "total_count": 12,
+    "services": [
+        {
+            "id": "n_jhb_term_01",
+            "name": "Main Terminal Building",
+            "category": "terminal",
+            "opening_hours": "05:30-23:30",
+            "lat": 1.6415,
+            "lon": 103.6695
+        },
+        {
+            "id": "n_jhb_gate_01",
+            "name": "Boarding Gates 1-8",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 1.6418,
+            "lon": 103.6692,
+            "level": "2"
+        },
+        {
+            "id": "n_jhb_atm_01",
+            "name": "Maybank, CIMB & RHB ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 1.6414,
+            "lon": 103.6696,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_fx_01",
+            "name": "Travelex Money Changer",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-21:30",
+            "lat": 1.6415,
+            "lon": 103.6697,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_cafe_01",
+            "name": "Starbucks Coffee",
+            "category": "cafe",
+            "opening_hours": "06:30-22:00",
+            "lat": 1.6416,
+            "lon": 103.6695,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_ff_01",
+            "name": "KFC & Marrybrown",
+            "category": "fast_food",
+            "opening_hours": "06:30-22:00",
+            "lat": 1.6414,
+            "lon": 103.6695,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_conv_01",
+            "name": "7-Eleven & myNEWS.com",
+            "category": "shop:convenience",
+            "opening_hours": "06:00-22:30",
+            "lat": 1.6415,
+            "lon": 103.6696,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_car_01",
+            "name": "Avis, Hertz & Hawk Car Rental",
+            "category": "car_rental",
+            "opening_hours": "07:00-22:00",
+            "lat": 1.6413,
+            "lon": 103.6698,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_bus_01",
+            "name": "Causeway Link Airport Shuttle Bus Stop",
+            "category": "bus_station",
+            "opening_hours": "07:00-22:30",
+            "lat": 1.6412,
+            "lon": 103.6698,
+            "level": "1"
+        },
+        {
+            "id": "n_jhb_park_01",
+            "name": "Senai Airport Open Car Park",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 1.6408,
+            "lon": 103.6704
+        },
+        {
+            "id": "n_jhb_lounge_01",
+            "name": "Plaza Premium Lounge",
+            "category": "lounge",
+            "opening_hours": "06:00-22:00",
+            "lat": 1.6415,
+            "lon": 103.6694
+        },
+        {
+            "id": "n_jhb_lounge_02",
+            "name": "Sky Lounge",
+            "category": "lounge",
+            "opening_hours": "06:00-22:00",
+            "lat": 1.6416,
+            "lon": 103.6693
+        }
+    ]
+}

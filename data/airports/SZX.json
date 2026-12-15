@@ -1,0 +1,158 @@
+{
+    "iata": "SZX",
+    "icao": "ZGSZ",
+    "name": "Shenzhen Bao'an International Airport",
+    "total_count": 17,
+    "services": [
+        {
+            "id": "n_szx_term_01",
+            "name": "Terminal 3",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 22.6255,
+            "lon": 113.8145
+        },
+        {
+            "id": "n_szx_term_02",
+            "name": "Satellite Concourse",
+            "category": "terminal",
+            "opening_hours": "06:00-23:30",
+            "lat": 22.6345,
+            "lon": 113.8095
+        },
+        {
+            "id": "n_szx_gate_01",
+            "name": "Terminal 3 Gates (1-62)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 22.6255,
+            "lon": 113.8145,
+            "level": "2"
+        },
+        {
+            "id": "n_szx_atm_01",
+            "name": "China Merchants Bank & ICBC ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 22.6254,
+            "lon": 113.8146,
+            "level": "2"
+        },
+        {
+            "id": "n_szx_fx_01",
+            "name": "Travelex Currency Exchange (T3)",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-22:30",
+            "lat": 22.6253,
+            "lon": 113.8147,
+            "level": "4"
+        },
+        {
+            "id": "n_szx_cafe_01",
+            "name": "Starbucks Coffee (T3)",
+            "category": "cafe",
+            "opening_hours": "06:30-22:30",
+            "lat": 22.6256,
+            "lon": 113.8145,
+            "level": "4"
+        },
+        {
+            "id": "n_szx_ff_01",
+            "name": "McDonald's (T3)",
+            "category": "fast_food",
+            "opening_hours": "24/7",
+            "lat": 22.6255,
+            "lon": 113.8144,
+            "level": "2"
+        },
+        {
+            "id": "n_szx_shop_01",
+            "name": "Shenzhen Duty Free (T3 International)",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-00:30",
+            "lat": 22.6251,
+            "lon": 113.8148,
+            "level": "2"
+        },
+        {
+            "id": "n_szx_conv_01",
+            "name": "7-Eleven (T3 Arrivals)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 22.6253,
+            "lon": 113.8145,
+            "level": "2"
+        },
+        {
+            "id": "n_szx_bus_01",
+            "name": "Shenzhen Airport Ground Transportation Center (GTC)",
+            "category": "bus_station",
+            "opening_hours": "06:00-01:30",
+            "lat": 22.6248,
+            "lon": 113.8145,
+            "level": "1"
+        },
+        {
+            "id": "n_szx_park_01",
+            "name": "P1-P4 Parking Lots",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 22.624,
+            "lon": 113.8145
+        },
+        {
+            "id": "n_szx_lounge_01",
+            "name": "Shenzhen Airlines King Lounge (T3 Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:30-23:00",
+            "lat": 22.6258,
+            "lon": 113.8142,
+            "level": "3"
+        },
+        {
+            "id": "n_szx_lounge_02",
+            "name": "Shenzhen Airlines King Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-00:30",
+            "lat": 22.6252,
+            "lon": 113.8148,
+            "level": "3"
+        },
+        {
+            "id": "n_szx_lounge_03",
+            "name": "China Southern Airlines Sky Pearl VIP Lounge (T3)",
+            "category": "lounge",
+            "opening_hours": "05:30-23:00",
+            "lat": 22.6256,
+            "lon": 113.8144,
+            "level": "3"
+        },
+        {
+            "id": "n_szx_lounge_04",
+            "name": "Hainan Airlines Haiyue Wing Lounge (T3)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 22.6255,
+            "lon": 113.8146,
+            "level": "3"
+        },
+        {
+            "id": "n_szx_lounge_05",
+            "name": "Shenzhen Airport VIP Lounge No. 1 (T3 Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:30-23:30",
+            "lat": 22.6257,
+            "lon": 113.8143,
+            "level": "3"
+        },
+        {
+            "id": "n_szx_lounge_06",
+            "name": "Shenzhen Airport International Business Lounge (T3)",
+            "category": "lounge",
+            "opening_hours": "06:00-01:00",
+            "lat": 22.6251,
+            "lon": 113.8149,
+            "level": "3"
+        }
+    ]
+}

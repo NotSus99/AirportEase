@@ -1,0 +1,114 @@
+{
+    "iata": "KTI",
+    "icao": "VDTI",
+    "name": "Techo International Airport",
+    "total_count": 12,
+    "services": [
+        {
+            "id": "n_kti_term_01",
+            "name": "Main Terminal Building",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 11.3523,
+            "lon": 104.9251
+        },
+        {
+            "id": "n_kti_gate_01",
+            "name": "International & Domestic Concourse Gates",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 11.3526,
+            "lon": 104.9248,
+            "level": "2"
+        },
+        {
+            "id": "n_kti_atm_01",
+            "name": "ABA Bank & ACLEDA ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 11.352,
+            "lon": 104.9253,
+            "level": "1"
+        },
+        {
+            "id": "n_kti_fx_01",
+            "name": "Canadia Bank Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "06:00-23:30",
+            "lat": 11.3521,
+            "lon": 104.9254,
+            "level": "1"
+        },
+        {
+            "id": "n_kti_cafe_01",
+            "name": "Brown Coffee & Bakery",
+            "category": "cafe",
+            "opening_hours": "05:30-23:00",
+            "lat": 11.3523,
+            "lon": 104.925,
+            "level": "2"
+        },
+        {
+            "id": "n_kti_rest_01",
+            "name": "Techo Departure Dining Hall",
+            "category": "food_court",
+            "opening_hours": "06:00-23:00",
+            "lat": 11.3524,
+            "lon": 104.9251,
+            "level": "3"
+        },
+        {
+            "id": "n_kti_shop_01",
+            "name": "Dufry Duty Free Techo",
+            "category": "shop:department_store",
+            "opening_hours": "06:00-00:00",
+            "lat": 11.3525,
+            "lon": 104.9249,
+            "level": "2"
+        },
+        {
+            "id": "n_kti_sim_01",
+            "name": "Smart & Cellcard Tourist SIM Desk",
+            "category": "shop:telecommunication",
+            "opening_hours": "06:00-00:00",
+            "lat": 11.352,
+            "lon": 104.9252,
+            "level": "1"
+        },
+        {
+            "id": "n_kti_taxi_01",
+            "name": "Techo Airport Official Taxi & Limousine Desk",
+            "category": "taxi",
+            "opening_hours": "24/7",
+            "lat": 11.3518,
+            "lon": 104.9255,
+            "level": "1"
+        },
+        {
+            "id": "n_kti_park_01",
+            "name": "Techo Airport Multi-Level Parking",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 11.3512,
+            "lon": 104.926
+        },
+        {
+            "id": "n_kti_lounge_01",
+            "name": "Plaza Premium Lounge (H1, Level 3)",
+            "category": "lounge",
+            "opening_hours": "06:00-00:00",
+            "lat": 11.3522,
+            "lon": 104.925,
+            "level": "3"
+        },
+        {
+            "id": "n_kti_lounge_02",
+            "name": "Plaza Premium First (J1, Level 3)",
+            "category": "lounge",
+            "opening_hours": "05:30-00:30",
+            "lat": 11.3524,
+            "lon": 104.9252,
+            "level": "3"
+        }
+    ]
+}

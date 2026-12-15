@@ -1,0 +1,145 @@
+{
+    "iata": "KMG",
+    "icao": "ZPPP",
+    "name": "Kunming Changshui International Airport",
+    "total_count": 16,
+    "services": [
+        {
+            "id": "n_kmg_term_01",
+            "name": "Main Terminal (F1-F3)",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 25.1018,
+            "lon": 102.929
+        },
+        {
+            "id": "n_kmg_gate_01",
+            "name": "Domestic Gates (1-46)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 25.102,
+            "lon": 102.9285,
+            "level": "2"
+        },
+        {
+            "id": "n_kmg_gate_02",
+            "name": "International Gates (47-68)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 25.1025,
+            "lon": 102.93,
+            "level": "2"
+        },
+        {
+            "id": "n_kmg_atm_01",
+            "name": "Bank of China & ICBC ATMs",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 25.1015,
+            "lon": 102.9291,
+            "level": "1"
+        },
+        {
+            "id": "n_kmg_fx_01",
+            "name": "Travelex Currency Exchange",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-22:30",
+            "lat": 25.1022,
+            "lon": 102.9296,
+            "level": "3"
+        },
+        {
+            "id": "n_kmg_cafe_01",
+            "name": "Starbucks Coffee (Departures)",
+            "category": "cafe",
+            "opening_hours": "06:30-22:30",
+            "lat": 25.1019,
+            "lon": 102.9293,
+            "level": "3"
+        },
+        {
+            "id": "n_kmg_ff_01",
+            "name": "KFC (Arrivals)",
+            "category": "fast_food",
+            "opening_hours": "24/7",
+            "lat": 25.1014,
+            "lon": 102.929,
+            "level": "1"
+        },
+        {
+            "id": "n_kmg_rest_01",
+            "name": "Qiaoxiangyuan Crossing-the-Bridge Noodles",
+            "category": "restaurant",
+            "opening_hours": "07:00-22:00",
+            "lat": 25.102,
+            "lon": 102.9294,
+            "level": "3"
+        },
+        {
+            "id": "n_kmg_shop_01",
+            "name": "China Duty Free (International)",
+            "category": "shop:department_store",
+            "opening_hours": "07:00-23:30",
+            "lat": 25.1026,
+            "lon": 102.9302,
+            "level": "2"
+        },
+        {
+            "id": "n_kmg_bus_01",
+            "name": "Kunming Airport Express Bus Terminal",
+            "category": "bus_station",
+            "opening_hours": "06:00-01:00",
+            "lat": 25.101,
+            "lon": 102.9288,
+            "level": "1"
+        },
+        {
+            "id": "n_kmg_park_01",
+            "name": "Changshui Parking Garage",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 25.1005,
+            "lon": 102.9285
+        },
+        {
+            "id": "n_kmg_lounge_01",
+            "name": "China Eastern Airlines First & Business Class Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.1019,
+            "lon": 102.9292
+        },
+        {
+            "id": "n_kmg_lounge_02",
+            "name": "China Southern Airlines Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.1021,
+            "lon": 102.9295
+        },
+        {
+            "id": "n_kmg_lounge_03",
+            "name": "Kunming Airlines Lounge",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.1016,
+            "lon": 102.9288
+        },
+        {
+            "id": "n_kmg_lounge_04",
+            "name": "Plaza Premium Lounge (Domestic)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.1024,
+            "lon": 102.9298
+        },
+        {
+            "id": "n_kmg_lounge_05",
+            "name": "Plaza Premium Lounge (International)",
+            "category": "lounge",
+            "opening_hours": null,
+            "lat": 25.1026,
+            "lon": 102.9301
+        }
+    ]
+}

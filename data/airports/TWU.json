@@ -1,0 +1,95 @@
+{
+    "iata": "TWU",
+    "icao": "WBKW",
+    "name": "Tawau Airport",
+    "total_count": 10,
+    "services": [
+        {
+            "id": "n_twu_term_01",
+            "name": "Tawau Airport Main Terminal",
+            "category": "terminal",
+            "opening_hours": "06:00-22:30",
+            "lat": 4.3133,
+            "lon": 118.1219
+        },
+        {
+            "id": "n_twu_gate_01",
+            "name": "Departure Gates 1-4",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 4.3135,
+            "lon": 118.1217,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_atm_01",
+            "name": "Maybank & CIMB ATMs",
+            "category": "atm",
+            "opening_hours": "06:00-22:30",
+            "lat": 4.3132,
+            "lon": 118.122,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_cafe_01",
+            "name": "Kopitiam & Departure Cafe",
+            "category": "cafe",
+            "opening_hours": "06:30-21:30",
+            "lat": 4.3133,
+            "lon": 118.1218,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_ff_01",
+            "name": "Marrybrown",
+            "category": "fast_food",
+            "opening_hours": "07:00-21:30",
+            "lat": 4.3131,
+            "lon": 118.122,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_conv_01",
+            "name": "Airport Convenience & Souvenir Mart",
+            "category": "shop:convenience",
+            "opening_hours": "06:30-22:00",
+            "lat": 4.3132,
+            "lon": 118.1219,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_car_01",
+            "name": "Tawau Airport Car Rental Counters",
+            "category": "car_rental",
+            "opening_hours": "07:00-21:30",
+            "lat": 4.3131,
+            "lon": 118.1221,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_taxi_01",
+            "name": "Tawau Airport Taxi Coupon Counter",
+            "category": "taxi",
+            "opening_hours": "06:30-22:30",
+            "lat": 4.313,
+            "lon": 118.1221,
+            "level": "1"
+        },
+        {
+            "id": "n_twu_park_01",
+            "name": "Tawau Airport Open Parking",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 4.3126,
+            "lon": 118.1225
+        },
+        {
+            "id": "n_twu_lounge_01",
+            "name": "Tawau Airport VIP Lounge",
+            "category": "lounge",
+            "opening_hours": "07:00-22:00",
+            "lat": 4.3133,
+            "lon": 118.1219
+        }
+    ]
+}

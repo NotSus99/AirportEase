@@ -1,0 +1,194 @@
+{
+    "iata": "XMN",
+    "icao": "ZSAM",
+    "name": "Xiamen Gaoqi International Airport",
+    "total_count": 21,
+    "services": [
+        {
+            "id": "n_xmn_term_01",
+            "name": "Terminal 3",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 24.5398,
+            "lon": 118.1285
+        },
+        {
+            "id": "n_xmn_term_02",
+            "name": "Terminal 4",
+            "category": "terminal",
+            "opening_hours": "24/7",
+            "lat": 24.5442,
+            "lon": 118.1415
+        },
+        {
+            "id": "n_xmn_gate_01",
+            "name": "Terminal 3 Gates (1-22)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 24.5398,
+            "lon": 118.1285,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_gate_02",
+            "name": "Terminal 4 Gates (401-425)",
+            "category": "gate",
+            "opening_hours": null,
+            "lat": 24.5442,
+            "lon": 118.1415,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_atm_01",
+            "name": "Bank of China ATM (T3)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 24.5397,
+            "lon": 118.1284,
+            "level": "1"
+        },
+        {
+            "id": "n_xmn_atm_02",
+            "name": "ICBC ATM (T4)",
+            "category": "atm",
+            "opening_hours": "24/7",
+            "lat": 24.5441,
+            "lon": 118.1414,
+            "level": "1"
+        },
+        {
+            "id": "n_xmn_fx_01",
+            "name": "Travelex Currency Exchange (T3)",
+            "category": "bureau_de_change",
+            "opening_hours": "07:00-22:30",
+            "lat": 24.5396,
+            "lon": 118.1286,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_cafe_01",
+            "name": "Starbucks (T3)",
+            "category": "cafe",
+            "opening_hours": "06:30-22:30",
+            "lat": 24.5399,
+            "lon": 118.1285,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_cafe_02",
+            "name": "Luckin Coffee (T4)",
+            "category": "cafe",
+            "opening_hours": "06:30-22:00",
+            "lat": 24.5443,
+            "lon": 118.1415,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_ff_01",
+            "name": "McDonald's (T3)",
+            "category": "fast_food",
+            "opening_hours": "24/7",
+            "lat": 24.5397,
+            "lon": 118.1283,
+            "level": "1"
+        },
+        {
+            "id": "n_xmn_ff_02",
+            "name": "KFC (T4)",
+            "category": "fast_food",
+            "opening_hours": "06:00-23:00",
+            "lat": 24.5441,
+            "lon": 118.1416,
+            "level": "1"
+        },
+        {
+            "id": "n_xmn_shop_01",
+            "name": "China Duty Free (CDF) T3 International",
+            "category": "shop:department_store",
+            "opening_hours": "06:30-23:30",
+            "lat": 24.5395,
+            "lon": 118.1287,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_conv_01",
+            "name": "7-Eleven (T4 Arrivals)",
+            "category": "shop:convenience",
+            "opening_hours": "24/7",
+            "lat": 24.544,
+            "lon": 118.1414,
+            "level": "1"
+        },
+        {
+            "id": "n_xmn_gift_01",
+            "name": "Huang Sheng Ji Specialty Snacks & Tea (T3)",
+            "category": "shop:gift",
+            "opening_hours": "07:00-22:00",
+            "lat": 24.5399,
+            "lon": 118.1286,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_bus_01",
+            "name": "Xiamen Airport Express Bus Station (T3 & T4)",
+            "category": "bus_station",
+            "opening_hours": "06:00-00:30",
+            "lat": 24.5394,
+            "lon": 118.1285,
+            "level": "1"
+        },
+        {
+            "id": "n_xmn_park_01",
+            "name": "T3 & T4 Parking Lots",
+            "category": "parking",
+            "opening_hours": "24/7",
+            "lat": 24.539,
+            "lon": 118.1285
+        },
+        {
+            "id": "n_xmn_lounge_01",
+            "name": "Xiamen Airlines Egret Lounge (T3 Domestic)",
+            "category": "lounge",
+            "opening_hours": "05:30-23:00",
+            "lat": 24.54,
+            "lon": 118.1282,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_lounge_02",
+            "name": "Xiamen Airlines Egret Lounge (T3 International)",
+            "category": "lounge",
+            "opening_hours": "06:00-23:30",
+            "lat": 24.5396,
+            "lon": 118.1288,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_lounge_03",
+            "name": "China Southern Airlines VIP Lounge (T4)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 24.5444,
+            "lon": 118.1412,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_lounge_04",
+            "name": "First Class Lounge No. 1 (T4 Domestic)",
+            "category": "lounge",
+            "opening_hours": "06:00-22:30",
+            "lat": 24.544,
+            "lon": 118.1418,
+            "level": "2"
+        },
+        {
+            "id": "n_xmn_lounge_05",
+            "name": "First Class Lounge No. 7 (T3 International)",
+            "category": "lounge",
+            "opening_hours": "06:30-23:30",
+            "lat": 24.5395,
+            "lon": 118.1289,
+            "level": "2"
+        }
+    ]
+}
