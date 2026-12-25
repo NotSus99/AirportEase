@@ -2,7 +2,7 @@
 
 A lightweight flight and airport information page for travellers, built as a **static website with no server**. Search by route or flight number, see a departures and arrivals board, follow a flight on a single-route map, and check the weather and the shops, lounges and facilities at the airport, all on one screen.
 
-**Live demo:** [your-username.github.io/your-repo](https://your-username.github.io/your-repo)
+**Live demo:** [https://notsus99.github.io/AirportEase/]
 
 > Built as a university capstone project. Author: SY.
 
