@@ -5,3 +5,7 @@ flights.json
 routes_cache.json
 schedule.json
 credentials (3).json
+.env
+*.env
+__pycache__/
+*.pyc
